@@ -1,0 +1,5 @@
+/* Dev-only showcase of the phone screens (/_phones/, V2_DEV=1): layout of the audit page only. */
+.pg-_phones .phk{display:flex;flex-wrap:wrap;gap:56px 40px;justify-content:center;padding:56px 40px 80px}
+.pg-_phones .phk-item{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px}
+.pg-_phones .phk-item figcaption{font-size:14px;font-weight:800;color:var(--text-2)}
+.pg-_phones .phk-pair{display:flex;justify-content:center;padding:56px 40px}

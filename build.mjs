@@ -10,6 +10,7 @@ import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { marked } from 'marked';
+import { legalV2Builds } from './build/legal-v2.mjs'; // site v2 legal pages (agent "legal")
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const CONTENT = path.join(ROOT, 'content');
@@ -958,6 +959,15 @@ async function planV2() {
       }
     }
   }
+  // --- site v2 legal hook (build/legal-v2.mjs): the legal pages of `pages` (not /contact/) in the
+  // v2 shell, same routes, texts from content/*.md. They replace the old legal pages buildLegal writes.
+  if (common[base]) {
+    builds.push(...(await legalV2Builds({
+      pages, contentDir: CONTENT, marked, UI, ROUTES, baseLang: LANGS[0], common: common[base],
+      helpers: { takeMetaLine, splitH2, wrapTables, esc, stripTags },
+    })));
+  }
+  // --- end site v2 legal hook
   const has = (route) => builds.some((b) => b.route === route);
   const redirects = has(V2_ROUTES.help) ? V2_CONTACT_REDIRECTS : [];
   return { builds, redirects, claims: has };
@@ -1064,6 +1074,7 @@ async function buildV2(plan) {
       perMonth: formatPrice(round2(PRICES.annual / 12), lang.code),
       monthly: formatPrice(PRICES.monthly, lang.code),
       save: `−${SAVE_PCT}%`,
+      savePct: String(SAVE_PCT),
       trialDays: String(TRIAL_DAYS),
     };
     const ctx = {
@@ -1078,10 +1089,12 @@ async function buildV2(plan) {
       appStore: LINKS.appStore,
       googlePlay: LINKS.googlePlay,
       mail: LINKS.mail,
+      threads: LINKS.threads,
       priceMonthly: vars.monthly,
       priceAnnualTotal: vars.annualTotal,
       pricePerMonth: vars.perMonth,
       save: vars.save,
+      savePct: vars.savePct,
       trialDays: vars.trialDays,
       footerCookies: CONSENT_ENABLED ? `<button class="ftr-btn" type="button" data-ck="settings">${esc(dict.common.footer.cookies)}</button>` : '',
     };
