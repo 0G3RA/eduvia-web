@@ -54,7 +54,7 @@
   "practice": {
     "eyebrow": "Üben",
     "titleLight": "Übe Gespräche",
-    "titleBold": "aus dem echten Leben",
+    "titleBold": "aus dem Alltag",
     "text": "Sechs Formate in einem Tab. Wähl, was du heute brauchst: frei sprechen oder den Arztbesuch proben.",
     "c1t": "Rollenspiel",
     "c1d": "Jobcenter, Arzt, Wohnungssuche. Erst hier, dann in echt.",
@@ -73,29 +73,29 @@
   "exam": {
     "eyebrow": "Prüfungsvorbereitung",
     "titleLight": "Mündliche Prüfung",
-    "titleBold": "ohne Überraschungen",
+    "titleBold": "ganz entspannt",
     "text": "Bild beschreiben, gemeinsam planen und über 1000 Redemittel. Du übst genau das, was du in der Prüfung sagen musst.",
     "p1": "Bild beschreiben",
     "p2": "Gemeinsam planen",
     "p3": "Redemittel",
-    "button": "So bereitest du dich mit Eduvia vor"
+    "button": "Vorbereitung mit Eduvia"
   },
   "recap": {
     "eyebrow": "Auswertung",
     "titleLight": "Nach dem Gespräch",
-    "titleBold": "die ganze Auswertung",
+    "titleBold": "die volle Analyse",
     "text": "Wie du klingst, in vier Bewertungen, jeder Fehler mit Erklärung und neue Wörter."
   },
   "words": {
     "eyebrow": "Wörter",
     "titleLight": "Wörter aus dem Gespräch",
-    "titleBold": "mit einem Tipp sichern",
+    "titleBold": "per Tipp sichern",
     "text": "Jedes Wort mit Artikel, Formen und dem Satz, in dem es vorkam. Danach Wiederholung nach Plan.",
     "link": "So funktioniert das Wörterbuch"
   },
   "progress": {
     "eyebrow": "Fortschritt und Tagesplan",
-    "titleLight": "Du siehst deinen Fortschritt",
+    "titleLight": "Dein Fortschritt",
     "titleBold": "jede Woche",
     "text": "Dein Niveau wächst durch Gespräche, nicht durch Tests. Auf der Startseite wartet jeden Tag ein kurzer Plan: Wörter, Aufwärmen, Wendungen und ein Gespräch.",
     "m1t": "Niveau von A1 bis C1",
@@ -161,7 +161,7 @@
     "quote": "[Zitat aus einer Bewertung. Zwei, drei Sätze in den Worten der Person.]",
     "name": "[Name]",
     "who": "[Niveau · wer das ist]",
-    "t1t": "Die Stimme wird nicht gespeichert",
+    "t1t": "Keine Sprachaufnahmen",
     "t1d": "Audio wird nur während des Gesprächs gebraucht.",
     "t2t": "Keine Werbung",
     "t2d": "Niemand verkauft deine Daten.",

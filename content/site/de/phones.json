@@ -33,7 +33,7 @@
   },
   "PhBild": {
     "s01": "Schritt 1 von 4",
-    "s02": "Person an der Kasse · <span lang=\"de\">Pl. die Kassierer</span>",
+    "s02": "Kassenkraft · <span lang=\"de\">Pl. die Kassierer</span>",
     "s03": "Sehr gut! Der Kassierer arbeitet an der Kasse. Und die Kundin, was tut sie?"
   },
   "PhFix": {
@@ -197,7 +197,7 @@
     "s12": "Beiträge",
     "s13": "Fragen",
     "s14": "So hast du geklungen",
-    "s15": "Bewertung für dieses Gespräch. Am meisten wächst die Flüssigkeit.",
+    "s15": "Gesprächswertung. Flüssigkeit wächst am stärksten.",
     "s16": "7 Funde",
     "s17": "Grammatik · 2 Mal",
     "s18": "Perfekt mit sein",

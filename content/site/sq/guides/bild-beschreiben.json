@@ -2,7 +2,7 @@
   "sample": true,
   "back": "Udhëzues",
   "chips": { "c1": "Përshkrimi i figurës", "c2": "B1" },
-  "title": "Bild beschreiben: si të përshkruash një foto në pjesën me gojë",
+  "title": "Bild beschreiben: si të përshkruash një foto",
   "lead": "Të përshkruash një foto është më e lehtë se ç'duket, nëse di si të fillosh dhe si ta mbyllësh.",
   "parts": {
     "h": "Nga çfarë përbëhet përgjigjja",

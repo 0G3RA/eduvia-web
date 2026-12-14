@@ -1,7 +1,7 @@
 {
   "metaTitle": "Fortschritt · Eduvia",
   "eyebrow": "Fortschritt",
-  "titleLight": "Du siehst deinen Fortschritt",
+  "titleLight": "Dein Fortschritt",
   "titleBold": "jede Woche",
   "lead": "Dein Niveau wächst durch Gespräche, nicht durch Tests. Eduvia zeigt, wie du klingst, welche Fehler verschwinden und wie viel du schon gesprochen hast.",
   "heroButton": "Eduvia laden",
@@ -39,7 +39,7 @@
   "plan": {
     "eyebrow": "Tagesplan",
     "titleLight": "Du öffnest die App",
-    "titleBold": "und weißt, was zu tun ist",
+    "titleBold": "und weißt, was ansteht",
     "text": "Auf der Startseite wartet ein kurzer Plan: Wörter, Aufwärmen, Wendungen, Üben und ein Gespräch. Die Schritte gehen vom Leichten bis zum Gespräch.",
     "k1": "Wörter",
     "v1": "die wichtigsten für heute",

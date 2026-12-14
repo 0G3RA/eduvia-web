@@ -78,7 +78,7 @@
     "p1": "Descrierea imaginii",
     "p2": "Să planificăm împreună",
     "p3": "Redemittel",
-    "button": "Cum te pregătești cu Eduvia"
+    "button": "Pregătește-te cu Eduvia"
   },
   "recap": {
     "eyebrow": "Analiza",
@@ -89,14 +89,14 @@
   "words": {
     "eyebrow": "Cuvinte",
     "titleLight": "Adaugă cuvinte",
-    "titleBold": "din conversație, cu o atingere",
+    "titleBold": "cu o atingere",
     "text": "Fiecare cuvânt cu articol, forme și fraza în care a apărut. Apoi recapitulare după program.",
     "link": "Cum funcționează vocabularul"
   },
   "progress": {
     "eyebrow": "Progres și planul zilei",
     "titleLight": "Îți vezi progresul",
-    "titleBold": "în fiecare săptămână",
+    "titleBold": "săptămânal",
     "text": "Nivelul crește din conversații, nu din teste. În fiecare zi te așteaptă pe ecranul principal un plan scurt: cuvinte, încălzire, fraze și conversație.",
     "m1t": "Nivel de la A1 la C1",
     "m1d": "și cât mai e până la următorul",

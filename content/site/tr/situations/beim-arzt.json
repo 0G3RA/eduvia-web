@@ -39,6 +39,6 @@
     "h": "Diğer durumlar",
     "r1": { "href": "#", "chip": "Durumlar", "title": "Jobcenter randevusu: adım adım konuşma" },
     "r2": { "href": "#", "chip": "Durumlar", "title": "Ev görme: ev sahibine sorulacaklar" },
-    "r3": { "href": "../bild-beschreiben/", "chip": "Resim anlatma", "title": "Bild beschreiben: sözlü bölümde fotoğraf nasıl anlatılır" }
+    "r3": { "href": "../bild-beschreiben/", "chip": "Resim anlatma", "title": "Bild beschreiben: fotoğraf nasıl anlatılır" }
   }
 }

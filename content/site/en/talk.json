@@ -41,7 +41,7 @@
   "words": {
     "eyebrow": "New words",
     "titleLight": "Add words",
-    "titleBold": "from talks with a tap",
+    "titleBold": "in one tap",
     "text": "Tap a word in Thorsten's line. You see the translation, article and forms, and one more tap puts the word in your vocabulary.",
     "link": "How the vocabulary works"
   },
@@ -60,7 +60,7 @@
   "next": {
     "eyebrow": "What's next",
     "titleLight": "Weak spots come back",
-    "titleBold": "in the next conversation",
+    "titleBold": "in the next talk",
     "text": "Thorsten remembers where you make mistakes and weaves those topics into new conversations until the mistake is gone.",
     "s1t": "A mistake in conversation",
     "s1d": "For example, Dativ after mit.",

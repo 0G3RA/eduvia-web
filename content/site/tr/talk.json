@@ -13,7 +13,7 @@
     "titleLight": "Kelimeler yetmediğinde",
     "titleBold": "susmaman için her şey",
     "text": "Bir sohbet 50 dakikaya kadar sürer. Takılırsan çeviri, ipucu ve daha yavaş tempo elinin altında.",
-    "c1t": "Eller serbest ya da dokunarak",
+    "c1t": "Sesli ya da dokunarak",
     "c1d": "Telefondaymış gibi serbestçe konuş ya da cevap vermek istediğinde mikrofona bas.",
     "c2t": "Sözünü kesmez",
     "c2d": "Thorsten, kelime arıyor olsan bile sözünü bitirmeni bekler.",
@@ -41,7 +41,7 @@
   "words": {
     "eyebrow": "Yeni kelimeler",
     "titleLight": "Sohbetten kelimeleri",
-    "titleBold": "tek dokunuşla ekle",
+    "titleBold": "dokunarak ekle",
     "text": "Thorsten'in cümlesindeki bir kelimeye dokun. Çevirisini, artikelini ve formlarını görürsün, tek dokunuşla da kelime sözlüğüne girer.",
     "link": "Sözlük nasıl çalışır"
   },

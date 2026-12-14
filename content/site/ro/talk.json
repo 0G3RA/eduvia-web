@@ -11,13 +11,13 @@
   "how": {
     "eyebrow": "Cum decurge conversația",
     "titleLight": "Totul ca să nu taci",
-    "titleBold": "când îți lipsesc cuvintele",
+    "titleBold": "când nu ai cuvinte",
     "text": "Conversația durează până la 50 de minute. Dacă te blochezi, ai la îndemână traducerea, indiciul și un ritm mai lent.",
-    "c1t": "Fără mâini sau cu o atingere",
+    "c1t": "Vocal sau cu o atingere",
     "c1d": "Vorbește liber, ca la telefon, sau apasă microfonul când vrei să răspunzi.",
     "c2t": "Nu te întrerupe",
     "c2d": "Thorsten așteaptă până termini de vorbit, chiar dacă îți cauți cuvintele.",
-    "c3t": "Traducere dintr-o atingere",
+    "c3t": "Traducere la o atingere",
     "c3d": "N-ai înțeles ce a spus? Traducerea apare sub replică.",
     "c4t": "Indiciu",
     "c4d": "Nu știi ce să răspunzi? Thorsten îți sugerează cum să începi.",
@@ -41,7 +41,7 @@
   "words": {
     "eyebrow": "Cuvinte noi",
     "titleLight": "Adaugă cuvinte",
-    "titleBold": "din conversație, cu o atingere",
+    "titleBold": "cu o atingere",
     "text": "Atinge un cuvânt din replica lui Thorsten. Vezi traducerea, articolul și formele, iar cu încă o atingere cuvântul e în vocabularul tău.",
     "link": "Cum funcționează vocabularul"
   },
@@ -60,7 +60,7 @@
   "next": {
     "eyebrow": "Ce urmează",
     "titleLight": "Punctele slabe revin",
-    "titleBold": "în conversația următoare",
+    "titleBold": "data viitoare",
     "text": "Thorsten ține minte unde greșești și împletește aceste teme în conversații noi, până dispare greșeala.",
     "s1t": "Greșeala în conversație",
     "s1d": "De exemplu, Dativ după mit.",

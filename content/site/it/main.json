@@ -24,7 +24,7 @@
   },
   "cycle": {
     "eyebrow": "Come funziona",
-    "title": "Ogni conversazione rende migliore la prossima",
+    "title": "Ogni dialogo migliora il prossimo",
     "s1t": "Parli",
     "s1d": "Ad alta voce, come al telefono. Su qualsiasi tema o con uno scenario.",
     "s2t": "Vedi subito l'errore",
@@ -78,12 +78,12 @@
     "p1": "Descrizione dell'immagine",
     "p2": "Pianifichiamo insieme",
     "p3": "Redemittel",
-    "button": "Come prepararsi con Eduvia"
+    "button": "Preparati con Eduvia"
   },
   "recap": {
     "eyebrow": "Analisi",
     "titleLight": "Dopo la conversazione",
-    "titleBold": "un'analisi completa",
+    "titleBold": "l'analisi completa",
     "text": "Come parli secondo quattro valutazioni, ogni errore con spiegazione e le parole nuove."
   },
   "words": {

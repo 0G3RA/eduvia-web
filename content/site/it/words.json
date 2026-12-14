@@ -2,7 +2,7 @@
   "metaTitle": "Parole · Eduvia",
   "eyebrow": "Parole",
   "titleLight": "Un vocabolario",
-  "titleBold": "dalle tue conversazioni",
+  "titleBold": "dalle conversazioni",
   "lead": "Qui ci sono le parole che sono davvero comparse nelle tue conversazioni. Con articolo, forme e la frase in cui le hai sentite.",
   "heroButton": "Scarica Eduvia",
   "heroNote": "La prima conversazione è gratis",
@@ -22,7 +22,7 @@
   "page": {
     "eyebrow": "Pagina della parola",
     "titleLight": "Ogni parola",
-    "titleBold": "con tutte le sue forme",
+    "titleBold": "in tutte le forme",
     "text": "Il nome ha articolo, plurale e casi. Il verbo ha i tre paradigmi e la coniugazione. Puoi ascoltare tutto.",
     "k1": "Nomi",
     "v1": "articolo, plurale, casi",

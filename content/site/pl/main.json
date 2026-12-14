@@ -2,7 +2,7 @@
   "metaTitle": "Eduvia: głosowy lektor niemieckiego",
   "hero": {
     "eyebrow": "Mówiony niemiecki · A1–C1",
-    "titleLight": "Zacznij mówić po niemiecku",
+    "titleLight": "Mów po niemiecku",
     "titleBold": "już dziś",
     "lead": "Rozmawiasz na głos z Thorstenem, o czym chcesz. Poprawia błędy od razu w rozmowie, a nowe słowa same trafiają do twojego słownika.",
     "storeIn": "Pobierz z",
@@ -24,7 +24,7 @@
   },
   "cycle": {
     "eyebrow": "Jak to działa",
-    "title": "Każda rozmowa sprawia, że następna jest lepsza",
+    "title": "Każda rozmowa ulepsza następną",
     "s1t": "Mówisz",
     "s1d": "Na głos, jak przez telefon. Na dowolny temat albo według scenariusza.",
     "s2t": "Widzisz błąd od razu",
@@ -54,7 +54,7 @@
   "practice": {
     "eyebrow": "Ćwiczenia",
     "titleLight": "Przećwicz rozmowy",
-    "titleBold": "z prawdziwego życia",
+    "titleBold": "z codzienności",
     "text": "Sześć formatów w jednej karcie. Wybierz, czego dziś potrzebujesz: swobodnie pogadać czy przećwiczyć wizytę u lekarza.",
     "c1t": "Odgrywanie ról",
     "c1d": "Jobcenter, lekarz, wynajem mieszkania. Najpierw tutaj, potem naprawdę.",
@@ -73,12 +73,12 @@
   "exam": {
     "eyebrow": "Przygotowanie do Prüfung",
     "titleLight": "Część ustna",
-    "titleBold": "bez niespodzianek",
+    "titleBold": "bez stresu",
     "text": "Opis obrazka, wspólne planowanie i ponad 1000 Redemittel. Ćwiczysz dokładnie to, co trzeba będzie powiedzieć na egzaminie.",
     "p1": "Opis obrazka",
     "p2": "Zaplanujmy razem",
     "p3": "Redemittel",
-    "button": "Jak się przygotować z Eduvią"
+    "button": "Przygotuj się z Eduvią"
   },
   "recap": {
     "eyebrow": "Omówienie",
@@ -89,7 +89,7 @@
   "words": {
     "eyebrow": "Słówka",
     "titleLight": "Słowa z rozmowy",
-    "titleBold": "jednym dotknięciem",
+    "titleBold": "po dotknięciu",
     "text": "Każde słowo z rodzajnikiem, formami i zdaniem, w którym padło. Potem powtórki według planu.",
     "link": "Jak działa słownik"
   },

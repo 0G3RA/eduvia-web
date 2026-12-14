@@ -17,7 +17,7 @@
     "c1d": "Sprich frei wie am Telefon oder drück auf das Mikrofon, wenn du antworten willst.",
     "c2t": "Er unterbricht nicht",
     "c2d": "Thorsten wartet, bis du fertig bist, auch wenn du ein Wort suchst.",
-    "c3t": "Übersetzung mit einem Tipp",
+    "c3t": "Übersetzung per Tipp",
     "c3d": "Nicht verstanden, was er gesagt hat? Die Übersetzung erscheint unter dem Satz.",
     "c4t": "Tipp",
     "c4d": "Du weißt nicht, was du antworten sollst? Thorsten schlägt vor, wie du anfangen kannst.",
@@ -41,14 +41,14 @@
   "words": {
     "eyebrow": "Neue Wörter",
     "titleLight": "Wörter aus dem Gespräch",
-    "titleBold": "mit einem Tipp sichern",
+    "titleBold": "per Tipp sichern",
     "text": "Tippe auf ein Wort in Thorstens Satz. Du siehst Übersetzung, Artikel und Formen, und mit einem Tipp ist das Wort in deinem Wörterbuch.",
     "link": "So funktioniert das Wörterbuch"
   },
   "recap": {
     "eyebrow": "Nach dem Gespräch",
     "titleLight": "Nach dem Gespräch",
-    "titleBold": "die ganze Auswertung",
+    "titleBold": "die volle Analyse",
     "text": "Vier Bewertungen, wie du klingst, jeder Fehler mit Erklärung, bessere Formulierungen und neue Wörter. Die Auswertung kommt in wenigen Sekunden.",
     "r1n": "So klingst du",
     "r1v": "Grammatik, Wortschatz, Flüssigkeit, Verstehen",

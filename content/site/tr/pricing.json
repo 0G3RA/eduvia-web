@@ -63,7 +63,7 @@
     "r11": "Thorsten zayıf yanlarını sohbete yerleştirir"
   },
   "faq": {
-    "title": "Ödeme hakkında",
+    "title": "Ödeme",
     "link": "Tüm sorular ve destek",
     "q1": "Deneme süresi nasıl işler?",
     "a1": "Yıllık planda yeni aboneler için {trialDays} gün ücretsiz. Daha önce iptal etmezsen ardından yıllık {annualTotal} tahsil edilir.",

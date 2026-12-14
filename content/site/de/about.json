@@ -2,7 +2,7 @@
   "metaTitle": "Über das Projekt · Eduvia",
   "eyebrow": "Über das Projekt",
   "titleLight": "Gebaut von einem Lerner,",
-  "titleBold": "nicht von einem Konzern",
+  "titleBold": "nicht vom Konzern",
   "lead": "Ein einzelner Entwickler schreibt die App. Er lernt selbst Deutsch in Deutschland und bereitet sich selbst auf die Prüfung vor.",
   "photo": "Foto von Oleh",
   "story": {
@@ -29,7 +29,7 @@
     "eyebrow": "Grundsätze",
     "titleLight": "Wie wir mit dir",
     "titleBold": "und deinen Daten umgehen",
-    "t1": "Die Stimme wird nicht gespeichert",
+    "t1": "Keine Sprachaufnahmen",
     "d1": "Audio wird nur für das Gespräch gebraucht. Nach der Verarbeitung wird es gelöscht.",
     "t2": "Keine Werbung",
     "d2": "Eduvia lebt von Abos. Niemand verkauft deine Daten.",
@@ -37,9 +37,9 @@
     "d3": "Das Abo kostet genau so viel, dass du fast ohne Grenzen sprechen kannst.",
     "t4": "Ein eigenes Fehlermodell",
     "d4": "Es ist speziell auf Deutsch trainiert und bemerkt deshalb, was allgemeine Chats übersehen.",
-    "t5": "Erklärungen in deiner Sprache",
+    "t5": "In deiner Sprache erklärt",
     "d5": "10 Sprachen, darunter Ukrainisch, Englisch und Türkisch.",
-    "t6": "Aus Feedback werden Funktionen",
+    "t6": "Wünsche werden Funktionen",
     "d6": "Version 2 entstand aus den Wünschen von über 200 Menschen."
   }
 }

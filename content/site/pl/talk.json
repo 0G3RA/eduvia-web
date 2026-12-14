@@ -17,7 +17,7 @@
     "c1d": "Mów swobodnie, jak przez telefon, albo naciskaj mikrofon, gdy chcesz odpowiedzieć.",
     "c2t": "Nie przerywa",
     "c2d": "Thorsten czeka, aż skończysz, nawet jeśli szukasz słowa.",
-    "c3t": "Tłumaczenie jednym dotknięciem",
+    "c3t": "Tłumaczenie dotykiem",
     "c3d": "Nie wiesz, co powiedział? Tłumaczenie pojawi się pod kwestią.",
     "c4t": "Podpowiedź",
     "c4d": "Nie wiesz, co odpowiedzieć? Thorsten podsunie, od czego zacząć.",
@@ -41,7 +41,7 @@
   "words": {
     "eyebrow": "Nowe słowa",
     "titleLight": "Słowa z rozmowy",
-    "titleBold": "jednym dotknięciem",
+    "titleBold": "po dotknięciu",
     "text": "Dotknij słowa w kwestii Thorstena. Zobaczysz tłumaczenie, rodzajnik i formy, a jednym dotknięciem słowo trafi do twojego słownika.",
     "link": "Jak działa słownik"
   },

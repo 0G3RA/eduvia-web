@@ -2,7 +2,7 @@
   "metaTitle": "Für Schulen und Lehrkräfte · Eduvia",
   "eyebrow": "Für Schulen und Lehrkräfte",
   "titleLight": "Sprechpraxis",
-  "titleBold": "zwischen den Stunden",
+  "titleBold": "neben dem Kurs",
   "lead": "Im Unterricht reicht die Zeit nicht, damit jeder spricht. Mit Eduvia sprechen die Lernenden zu Hause und kommen schon aufgewärmt in den Kurs.",
   "gets": {
     "eyebrow": "Was die Lernenden bekommen",
@@ -10,13 +10,13 @@
     "titleBold": "nicht einmal pro Woche",
     "t1": "Sprechen ohne Angst",
     "d1": "Vor Thorsten ist ein Fehler nicht peinlich. Er korrigiert ruhig und sofort.",
-    "t2": "Themen aus dem Lehrbuch",
+    "t2": "Themen aus dem Buch",
     "d2": "Rollenspiele aus dem Alltag: Arzt, Jobcenter, Wohnung, Arbeit.",
-    "t3": "Vorbereitung auf den mündlichen Teil",
+    "t3": "Vorbereitung aufs Sprechen",
     "d3": "Bild beschreiben, gemeinsam planen und Redemittel.",
-    "t4": "Auswertung nach jedem Gespräch",
+    "t4": "Feedback nach jedem Gespräch",
     "d4": "Die Lernenden sehen ihre Fehler und können die Auswertung der Lehrkraft zeigen.",
-    "t5": "Erklärungen in der Muttersprache",
+    "t5": "In der Muttersprache erklärt",
     "d5": "10 Sprachen, darunter Ukrainisch, Türkisch und Russisch.",
     "t6": "Jedes Niveau",
     "d6": "Von A1 bis C1. Thorsten passt sich selbst an."
@@ -34,8 +34,8 @@
   },
   "contact": {
     "eyebrow": "Kontakt",
-    "titleLight": "Möchten Sie es",
-    "titleBold": "mit einer Gruppe testen?",
+    "titleLight": "Möchten Sie es testen",
+    "titleBold": "in der Gruppe?",
     "text": "Schreiben Sie uns, wie viele Lernende Sie haben. Wir vereinbaren einen Promo-Code für die Gruppe und schicken eine kurze Anleitung für die Lernenden."
   },
   "form": {

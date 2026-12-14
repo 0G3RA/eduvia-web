@@ -3,7 +3,7 @@
   "hero": {
     "eyebrow": "Ćwiczenia",
     "titleLight": "Przećwicz rozmowy",
-    "titleBold": "z prawdziwego życia",
+    "titleBold": "z codzienności",
     "lead": "Sześć formatów w jednej karcie. Wybierz, czego dziś potrzebujesz: swobodnie pogadać, przećwiczyć wizytę u lekarza czy nauczyć się gotowych zwrotów.",
     "button": "Pobierz Eduvię",
     "note": "Pierwsza rozmowa bezpłatna"
@@ -29,7 +29,7 @@
   "free": {
     "eyebrow": "Swobodna rozmowa",
     "titleLight": "O weekendzie, pracy",
-    "titleBold": "czy wiadomościach",
+    "titleBold": "czy newsach",
     "text": "Zaczynasz mówić, a Thorsten podchwytuje temat. Właśnie tu ludzie spędzają najwięcej czasu.",
     "link": "Wszystko o rozmowie"
   },

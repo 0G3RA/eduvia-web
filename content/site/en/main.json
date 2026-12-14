@@ -24,7 +24,7 @@
   },
   "cycle": {
     "eyebrow": "How it works",
-    "title": "Every conversation makes the next one better",
+    "title": "Each talk makes the next one better",
     "s1t": "You speak",
     "s1d": "Out loud, like on a phone call. About any topic or in a scenario.",
     "s2t": "You see the mistake right away",
@@ -73,12 +73,12 @@
   "exam": {
     "eyebrow": "Prüfung prep",
     "titleLight": "The speaking part",
-    "titleBold": "without surprises",
+    "titleBold": "no surprises",
     "text": "Describing a picture, planning together and over 1000 Redemittel. You practice exactly what you will have to say in the exam.",
     "p1": "Describing a picture",
     "p2": "Let's plan together",
     "p3": "Redemittel",
-    "button": "How to prepare with Eduvia"
+    "button": "Prepare with Eduvia"
   },
   "recap": {
     "eyebrow": "Breakdown",
@@ -89,7 +89,7 @@
   "words": {
     "eyebrow": "Words",
     "titleLight": "Add words",
-    "titleBold": "from talks with a tap",
+    "titleBold": "in one tap",
     "text": "Every word with its article, forms and the phrase it came up in. Then reviews on a schedule.",
     "link": "How the vocabulary works"
   },

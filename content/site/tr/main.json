@@ -89,14 +89,14 @@
   "words": {
     "eyebrow": "Kelimeler",
     "titleLight": "Sohbetten kelimeleri",
-    "titleBold": "tek dokunuşla ekle",
+    "titleBold": "dokunarak ekle",
     "text": "Her kelime artikeli, formları ve geçtiği cümleyle. Sonra planlı tekrar.",
     "link": "Sözlük nasıl çalışır"
   },
   "progress": {
     "eyebrow": "İlerleme ve günlük plan",
     "titleLight": "İlerlemeni",
-    "titleBold": "her hafta görürsün",
+    "titleBold": "her hafta gör",
     "text": "Seviye testlerden değil, sohbetlerden yükselir. Ana sayfada her gün kısa bir plan seni bekler: kelimeler, ısınma, ifadeler ve sohbet.",
     "m1t": "A1'den C1'e seviye",
     "m1d": "ve bir sonrakine ne kadar kaldığı",
