@@ -1,0 +1,209 @@
+<section class="hero g-lilac">
+{{> hero-glows}}
+{{> header}}
+<div class="hero-in" id="main">
+<div class="mn-hero-t">
+<span class="eyebrow eyebrow--hero"><span class="dot" aria-hidden="true"></span>{{page.hero.eyebrow}}</span>
+<h1 class="tt mn-h1"><span class="tt-l">{{page.hero.titleLight}}</span><span class="tt-b">{{page.hero.titleBold}}</span></h1>
+<p class="lead">{{page.hero.lead}}</p>
+<div class="mn-stores" id="download">
+<a class="mn-store" href="{{$.appStore}}"><span class="mn-store-in"><span class="mn-store-s">{{page.hero.storeIn}}</span><span class="mn-store-n">{{page.hero.appStore}}</span></span></a>
+<a class="mn-store" href="{{$.googlePlay}}"><span class="mn-store-in"><span class="mn-store-s">{{page.hero.storeIn}}</span><span class="mn-store-n">{{page.hero.googlePlay}}</span></span></a>
+</div>
+<div class="mn-qr">
+<div class="mn-qr-slot" data-picture-slot="contain">{{page.hero.qr}}</div>
+<div><div class="mn-qr-t">{{page.hero.qrTitle}}</div><div class="mn-qr-s">{{page.hero.qrText}}</div></div>
+</div>
+</div>
+{{phone-pair PhFix PhTalk}}
+</div>
+</section>
+
+<section class="mn-stats-sec">
+<div class="mn-stats">
+<div class="mn-stat"><div class="mn-num">{{page.stats.n1}}</div><div class="mn-stat-t">{{page.stats.t1}}</div></div>
+<div class="mn-stat"><div class="mn-num">{{page.stats.n2}}</div><div class="mn-stat-t">{{page.stats.t2}}</div></div>
+<div class="mn-stat"><div class="mn-num">{{page.stats.n3}}</div><div class="mn-stat-t">{{page.stats.t3}}</div></div>
+<div class="mn-stat"><div class="mn-num">{{page.stats.n4}}</div><div class="mn-stat-t">{{page.stats.t4}}</div></div>
+</div>
+</section>
+
+<section class="sec">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.cycle.eyebrow}}</span>
+<h2 class="mn-h2-one mn-h2-cycle">{{page.cycle.title}}</h2>
+<ol class="mn-steps">
+<li class="mn-step"><span class="mn-step-n">1</span><span class="mn-step-t">{{page.cycle.s1t}}</span><span class="mn-step-d">{{page.cycle.s1d}}</span></li>
+<li class="mn-step"><span class="mn-step-n">2</span><span class="mn-step-t">{{page.cycle.s2t}}</span><span class="mn-step-d">{{page.cycle.s2d}}</span></li>
+<li class="mn-step"><span class="mn-step-n">3</span><span class="mn-step-t">{{page.cycle.s3t}}</span><span class="mn-step-d">{{page.cycle.s3d}}</span></li>
+<li class="mn-step"><span class="mn-step-n">4</span><span class="mn-step-t">{{page.cycle.s4t}}</span><span class="mn-step-d">{{page.cycle.s4d}}</span></li>
+<li class="mn-step mn-step--dark"><span class="mn-step-n">5</span><span class="mn-step-t">{{page.cycle.s5t}}</span><span class="mn-step-d">{{page.cycle.s5d}}</span></li>
+</ol>
+</section>
+
+<section class="sec">
+<div class="mn-row">
+<div class="mn-media g-peach mn-media--talk"><div class="mn-glow" aria-hidden="true"></div><div class="mn-media-ph">{{phone PhFix}}</div></div>
+<div class="mn-text mn-text--r">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.talk.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.talk.titleLight}}</span><span class="tt-b">{{page.talk.titleBold}}</span></h2>
+<p class="para">{{page.talk.text}}</p>
+<div class="mn-list">
+<div class="mn-li"><span class="mn-li-n">{{page.talk.r1n}}</span><span class="mn-li-v">{{page.talk.r1v}}</span></div>
+<div class="mn-li"><span class="mn-li-n">{{page.talk.r2n}}</span><span class="mn-li-v">{{page.talk.r2v}}</span></div>
+<div class="mn-li"><span class="mn-li-n">{{page.talk.r3n}}</span><span class="mn-li-v">{{page.talk.r3v}}</span></div>
+<div class="mn-li"><span class="mn-li-n">{{page.talk.r4n}}</span><span class="mn-li-v">{{page.talk.r4v}}</span></div>
+</div>
+<a class="link-arw" href="{{$.to.talk}}">{{page.talk.link}}{{> i-arrow}}</a>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="mn-shead">
+<div>
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.practice.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.practice.titleLight}}</span><span class="tt-b">{{page.practice.titleBold}}</span></h2>
+</div>
+<p class="mn-side">{{page.practice.text}}</p>
+</div>
+<div class="mn-pgrid">
+<div class="mn-pcard g-sand"><div class="mn-pcard-t"><h3 class="mn-pcard-h">{{page.practice.c1t}}</h3><p class="mn-pcard-d">{{page.practice.c1d}}</p></div><div class="mn-pcard-ph">{{phone PhScenes}}</div></div>
+<div class="mn-pcard g-green"><div class="mn-pcard-t"><h3 class="mn-pcard-h">{{page.practice.c2t}}</h3><p class="mn-pcard-d">{{page.practice.c2d}}</p></div><div class="mn-pcard-ph">{{phone PhBild}}</div></div>
+<div class="mn-pcard g-sky"><div class="mn-pcard-t"><h3 class="mn-pcard-h">{{page.practice.c3t}}</h3><p class="mn-pcard-d">{{page.practice.c3d}}</p></div><div class="mn-pcard-ph">{{phone PhPlan}}</div></div>
+</div>
+<div class="mn-fgrid">
+<div class="mn-fcard"><h3 class="mn-fcard-h">{{page.practice.f1t}}</h3><p class="mn-fcard-d">{{page.practice.f1d}}</p></div>
+<div class="mn-fcard"><h3 class="mn-fcard-h">{{page.practice.f2t}}</h3><p class="mn-fcard-d">{{page.practice.f2d}}</p></div>
+<div class="mn-fcard"><h3 class="mn-fcard-h">{{page.practice.f3t}}</h3><p class="mn-fcard-d">{{page.practice.f3d}}</p></div>
+</div>
+<a class="link-arw mn-link28" href="{{$.to.practice}}">{{page.practice.link}}{{> i-arrow}}</a>
+</section>
+
+<section class="sec">
+<div class="mn-exam">
+<div class="mn-exam-t">
+<span class="eyebrow eyebrow--dark"><span class="dot" aria-hidden="true"></span>{{page.exam.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.exam.titleLight}}</span><span class="tt-b">{{page.exam.titleBold}}</span></h2>
+<p class="para mn-exam-p">{{page.exam.text}}</p>
+<div class="mn-pills"><span>{{page.exam.p1}}</span><span>{{page.exam.p2}}</span><span>{{page.exam.p3}}</span></div>
+<a class="mn-btn-white" href="{{$.to.exam}}">{{page.exam.button}}<span class="arw arw--44">{{> i-arrow}}</span></a>
+</div>
+<div class="mn-exam-ph" aria-hidden="true">
+<div class="mn-exam-back">{{phone PhRede}}</div>
+<div class="mn-exam-front">{{phone PhBild}}</div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="mn-duo">
+<div class="mn-dcard g-sky">
+<div class="mn-dcard-t">
+<span class="mn-dcard-e">{{page.recap.eyebrow}}</span>
+<h2 class="tt mn-dcard-h"><span class="tt-l">{{page.recap.titleLight}}</span><span class="tt-b">{{page.recap.titleBold}}</span></h2>
+<p class="mn-dcard-p">{{page.recap.text}}</p>
+</div>
+<div class="mn-dcard-ph">{{phone PhRecap}}</div>
+</div>
+<div class="mn-dcard g-mint">
+<div class="mn-dcard-t">
+<span class="mn-dcard-e">{{page.words.eyebrow}}</span>
+<h2 class="tt mn-dcard-h"><span class="tt-l">{{page.words.titleLight}}</span><span class="tt-b">{{page.words.titleBold}}</span></h2>
+<p class="mn-dcard-p">{{page.words.text}}</p>
+</div>
+<div class="mn-dcard-ph">{{phone PhWord}}</div>
+</div>
+</div>
+<div class="mn-duo-links"><a class="link-arw" href="{{$.to.words}}">{{page.words.link}}{{> i-arrow}}</a></div>
+</section>
+
+<section class="sec">
+<div class="mn-row">
+<div class="mn-text mn-text--l">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.progress.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.progress.titleLight}}</span><span class="tt-b">{{page.progress.titleBold}}</span></h2>
+<p class="para">{{page.progress.text}}</p>
+<div class="mn-minis">
+<div class="mn-mini"><div class="mn-mini-t">{{page.progress.m1t}}</div><div class="mn-mini-d">{{page.progress.m1d}}</div></div>
+<div class="mn-mini"><div class="mn-mini-t">{{page.progress.m2t}}</div><div class="mn-mini-d">{{page.progress.m2d}}</div></div>
+<div class="mn-mini"><div class="mn-mini-t">{{page.progress.m3t}}</div><div class="mn-mini-d">{{page.progress.m3d}}</div></div>
+<div class="mn-mini"><div class="mn-mini-t">{{page.progress.m4t}}</div><div class="mn-mini-d">{{page.progress.m4d}}</div></div>
+</div>
+<a class="link-arw" href="{{$.to.progress}}">{{page.progress.link}}{{> i-arrow}}</a>
+</div>
+<div class="mn-prog g-peach" aria-hidden="true">
+<div class="mn-glow mn-glow--r"></div>
+<div class="mn-prog-back">{{phone PhHome}}</div>
+<div class="mn-prog-front">{{phone PhProgress}}</div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="mn-founder">
+<div class="mn-photo" data-picture-slot>{{page.founder.photo}}</div>
+<div class="mn-founder-t">
+<span class="mn-founder-e">{{page.founder.eyebrow}}</span>
+<p class="mn-quote">{{page.founder.quote}}</p>
+<div class="mn-sign">
+<span class="mn-sign-n">{{page.founder.name}}</span>
+<span class="mn-sign-a">{{page.founder.about}}</span>
+<a class="mn-sign-l" href="{{$.to.about}}">{{page.founder.link}}{{> i-arrow}}</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="mn-shead">
+<div>
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.pricing.eyebrow}}</span>
+<h2 class="mn-h2-one">{{page.pricing.title}}</h2>
+</div>
+<p class="mn-side">{{page.pricing.text}}</p>
+</div>
+<div class="mn-prices">
+<div class="mn-price">
+<span class="mn-price-n">{{page.pricing.free.name}}</span>
+<div class="mn-price-v mn-price-v--solo">{{page.pricing.free.price}}</div>
+<span class="mn-price-s">{{page.pricing.free.sub}}</span>
+<div class="mn-price-l"><span>{{page.pricing.free.f1}}</span><span>{{page.pricing.free.f2}}</span><span>{{page.pricing.free.f3}}</span><span>{{page.pricing.free.f4}}</span></div>
+<a class="mn-btn-soft" href="#download">{{page.pricing.free.button}}</a>
+</div>
+<div class="mn-price mn-price--pro">
+<div class="mn-price-head"><span class="mn-price-n">{{page.pricing.annual.name}}</span><span class="mn-badge">{{page.pricing.annual.badge}}</span></div>
+<div class="mn-price-line"><span class="mn-price-v">{{page.pricing.annual.price}}</span><span class="mn-price-per">{{page.pricing.annual.per}}</span></div>
+<span class="mn-price-s">{{page.pricing.annual.sub}}</span>
+<div class="mn-price-l"><span>{{page.pricing.annual.f1}}</span><span>{{page.pricing.annual.f2}}</span><span>{{page.pricing.annual.f3}}</span><span>{{page.pricing.annual.f4}}</span></div>
+<a class="mn-btn-w56" href="#download">{{page.pricing.annual.button}}<span class="arw arw--42">{{> i-arrow}}</span></a>
+</div>
+<div class="mn-price">
+<span class="mn-price-n">{{page.pricing.monthly.name}}</span>
+<div class="mn-price-line"><span class="mn-price-v">{{page.pricing.monthly.price}}</span><span class="mn-price-per">{{page.pricing.monthly.per}}</span></div>
+<span class="mn-price-s">{{page.pricing.monthly.sub}}</span>
+<div class="mn-price-l"><span>{{page.pricing.monthly.f1}}</span><span>{{page.pricing.monthly.f2}}</span></div>
+<a class="mn-btn-soft" href="{{$.to.pricing}}">{{page.pricing.monthly.button}}</a>
+</div>
+</div>
+<p class="mn-note">{{page.pricing.renewNote}}</p>
+</section>
+
+<section class="sec">
+<div class="mn-shead">
+<div>
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.reviews.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.reviews.titleLight}}</span><span class="tt-b">{{page.reviews.titleBold}}</span></h2>
+</div>
+<a class="link-arw mn-link0" href="{{$.to.help}}">{{page.reviews.link}}{{> i-arrow}}</a>
+</div>
+<div class="mn-reviews">
+<figure class="mn-review"><blockquote>{{page.reviews.quote}}</blockquote><figcaption><span class="mn-ava" data-picture-slot></span><span><span class="mn-rv-n">{{page.reviews.name}}</span><span class="mn-rv-w">{{page.reviews.who}}</span></span></figcaption></figure>
+<figure class="mn-review"><blockquote>{{page.reviews.quote}}</blockquote><figcaption><span class="mn-ava" data-picture-slot></span><span><span class="mn-rv-n">{{page.reviews.name}}</span><span class="mn-rv-w">{{page.reviews.who}}</span></span></figcaption></figure>
+<figure class="mn-review"><blockquote>{{page.reviews.quote}}</blockquote><figcaption><span class="mn-ava" data-picture-slot></span><span><span class="mn-rv-n">{{page.reviews.name}}</span><span class="mn-rv-w">{{page.reviews.who}}</span></span></figcaption></figure>
+</div>
+<div class="mn-trust">
+<div class="mn-tile"><div class="mn-tile-t">{{page.reviews.t1t}}</div><div class="mn-tile-d">{{page.reviews.t1d}}</div></div>
+<div class="mn-tile"><div class="mn-tile-t">{{page.reviews.t2t}}</div><div class="mn-tile-d">{{page.reviews.t2d}}</div></div>
+<div class="mn-tile"><div class="mn-tile-t">{{page.reviews.t3t}}</div><div class="mn-tile-d">{{page.reviews.t3d}}</div></div>
+</div>
+</section>

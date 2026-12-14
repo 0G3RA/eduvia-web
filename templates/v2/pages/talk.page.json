@@ -1,0 +1,6 @@
+{
+  "route": "/talk/",
+  "title": "{{page.metaTitle}}",
+  "description": "{{page.hero.lead}}",
+  "cta": true
+}

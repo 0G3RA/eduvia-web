@@ -1,0 +1,92 @@
+<section class="hero g-lilac">
+{{> hero-glows}}
+{{> header}}
+<div class="hero-in" id="main">
+<div class="tk-hero-t">
+<span class="eyebrow eyebrow--hero"><span class="dot" aria-hidden="true"></span>{{page.hero.eyebrow}}</span>
+<h1 class="tt h1-inner"><span class="tt-l">{{page.hero.titleLight}}</span><span class="tt-b">{{page.hero.titleBold}}</span></h1>
+<p class="lead">{{page.hero.lead}}</p>
+<a class="btn-hero" href="{{$.dl}}">{{page.hero.button}}<span class="arw">{{> i-arrow}}</span></a>
+<p class="tk-note">{{page.hero.note}}</p>
+</div>
+{{phone-pair PhFix PhTalk}}
+</div>
+</section>
+
+<section class="sec">
+<div class="tk-shead">
+<div>
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.how.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.how.titleLight}}</span><span class="tt-b">{{page.how.titleBold}}</span></h2>
+</div>
+<p class="tk-side">{{page.how.text}}</p>
+</div>
+<div class="tk-grid">
+<div class="tk-card"><h3 class="tk-card-h">{{page.how.c1t}}</h3><p class="tk-card-d">{{page.how.c1d}}</p></div>
+<div class="tk-card"><h3 class="tk-card-h">{{page.how.c2t}}</h3><p class="tk-card-d">{{page.how.c2d}}</p></div>
+<div class="tk-card"><h3 class="tk-card-h">{{page.how.c3t}}</h3><p class="tk-card-d">{{page.how.c3d}}</p></div>
+<div class="tk-card"><h3 class="tk-card-h">{{page.how.c4t}}</h3><p class="tk-card-d">{{page.how.c4d}}</p></div>
+<div class="tk-card"><h3 class="tk-card-h">{{page.how.c5t}}</h3><p class="tk-card-d">{{page.how.c5d}}</p></div>
+<div class="tk-card"><h3 class="tk-card-h">{{page.how.c6t}}</h3><p class="tk-card-d">{{page.how.c6d}}</p></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="tk-row">
+<div class="tk-media g-peach"><div class="tk-glow" aria-hidden="true"></div><div class="tk-media-ph">{{phone PhFix}}</div></div>
+<div class="tk-text tk-text--r">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.fix.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.fix.titleLight}}</span><span class="tt-b">{{page.fix.titleBold}}</span></h2>
+<p class="para">{{page.fix.text}}</p>
+<div class="tk-list">
+<div class="tk-li"><span class="tk-li-n">{{page.fix.r1n}}</span><span class="tk-li-v">{{page.fix.r1v}}</span></div>
+<div class="tk-li"><span class="tk-li-n">{{page.fix.r2n}}</span><span class="tk-li-v">{{page.fix.r2v}}</span></div>
+<div class="tk-li"><span class="tk-li-n">{{page.fix.r3n}}</span><span class="tk-li-v">{{page.fix.r3v}}</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="tk-row">
+<div class="tk-text tk-text--l">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.words.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.words.titleLight}}</span><span class="tt-b">{{page.words.titleBold}}</span></h2>
+<p class="para">{{page.words.text}}</p>
+<a class="link-arw" href="{{$.to.words}}">{{page.words.link}}{{> i-arrow}}</a>
+</div>
+<div class="tk-media g-mint"><div class="tk-glow" aria-hidden="true"></div><div class="tk-media-ph">{{phone PhWord}}</div></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="tk-row">
+<div class="tk-media g-sky"><div class="tk-glow" aria-hidden="true"></div><div class="tk-media-ph">{{phone PhRecap}}</div></div>
+<div class="tk-text tk-text--r">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.recap.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.recap.titleLight}}</span><span class="tt-b">{{page.recap.titleBold}}</span></h2>
+<p class="para">{{page.recap.text}}</p>
+<div class="tk-list">
+<div class="tk-li"><span class="tk-li-n">{{page.recap.r1n}}</span><span class="tk-li-v">{{page.recap.r1v}}</span></div>
+<div class="tk-li"><span class="tk-li-n">{{page.recap.r2n}}</span><span class="tk-li-v">{{page.recap.r2v}}</span></div>
+<div class="tk-li"><span class="tk-li-n">{{page.recap.r3n}}</span><span class="tk-li-v">{{page.recap.r3v}}</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="tk-shead">
+<div>
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.next.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.next.titleLight}}</span><span class="tt-b">{{page.next.titleBold}}</span></h2>
+</div>
+<p class="tk-side">{{page.next.text}}</p>
+</div>
+<ol class="tk-steps">
+<li class="tk-step"><span class="tk-step-n">1</span><span class="tk-step-t">{{page.next.s1t}}</span><span class="tk-step-d">{{page.next.s1d}}</span></li>
+<li class="tk-step"><span class="tk-step-n">2</span><span class="tk-step-t">{{page.next.s2t}}</span><span class="tk-step-d">{{page.next.s2d}}</span></li>
+<li class="tk-step"><span class="tk-step-n">3</span><span class="tk-step-t">{{page.next.s3t}}</span><span class="tk-step-d">{{page.next.s3d}}</span></li>
+<li class="tk-step"><span class="tk-step-n">4</span><span class="tk-step-t">{{page.next.s4t}}</span><span class="tk-step-d">{{page.next.s4d}}</span></li>
+</ol>
+</section>
