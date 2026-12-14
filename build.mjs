@@ -886,9 +886,9 @@ async function build404(partials) {
 //   assets/v2/pages/<name>.css            page CSS, scoped under body.pg-<name>; bundled
 // The layout (templates/v2/layout.html) adds the final CTA (when "cta": true), the footer, the
 // mobile menu and the cookie banner. Partials live in templates/v2/partials, phone screens in
-// templates/v2/phones (see README "Сайт v2"). Ukrainian only for now (owner, 14.12): a language
-// is built only when content/site/<code>/ has every key the Ukrainian files have; until then
-// the other languages keep the old landing.
+// templates/v2/phones (see README "Сайт v2"). A language is built when content/site/<code>/ has
+// every key of the Ukrainian common.json and phones.json, each page when its JSON has every key of
+// the Ukrainian one; until then that language keeps the old landing.
 const V2_TEMPLATES = path.join(TEMPLATES, 'v2');
 const V2_CONTENT = path.join(CONTENT, 'site');
 const V2_ASSETS = path.join(ROOT, 'assets', 'v2');
@@ -907,6 +907,7 @@ const V2_CONTACT_REDIRECTS = [
 const V2_HELP_ANCHOR = '#contact';
 const V2_NO_SITEMAP = new Set();
 const V2_ALTERNATES = new Map();
+const V2_FALLBACKS = new Set(); // "<lang>:<route key>" links that fell back to the Ukrainian page
 
 const v2Localize = (code, route) => (code === LANGS[0].code || route.endsWith('.html') ? route : `/${code}${route}`);
 const v2KeysOf = (o, p = '') => Object.entries(o).flatMap(([k, v]) => (v && typeof v === 'object' ? v2KeysOf(v, `${p}${k}.`) : [`${p}${k}`]));
@@ -922,6 +923,10 @@ async function planV2() {
   const langs = LANGS.filter((l) => existsSync(path.join(V2_CONTENT, l.code, 'common.json')));
   const common = {};
   for (const l of langs) common[l.code] = await readJson(path.join(V2_CONTENT, l.code, 'common.json'));
+  // UI texts of the phone screens (templates/v2/phones), used as {{phones.<Screen>.<key>}}; required
+  // in full like common.json, since every page may show a phone.
+  const phones = {};
+  for (const l of langs) phones[l.code] = (await readJson(path.join(V2_CONTENT, l.code, 'phones.json'))) || {};
   const missingKeys = (have, want) => {
     const h = new Set(v2KeysOf(have || {}));
     return v2KeysOf(want || {}).filter((k) => !h.has(k));
@@ -946,6 +951,8 @@ async function planV2() {
       if (l.code !== base) {
         const miss = missingKeys(common[l.code], common[base]);
         if (miss.length) { console.log(`skip v2 ${name} ${l.code}: common.json lacks ${miss.length} keys, e.g. ${miss.slice(0, 3).join(', ')}`); continue; }
+        const missPh = missingKeys(phones[l.code], phones[base]);
+        if (missPh.length) { console.log(`skip v2 ${name} ${l.code}: phones.json lacks ${missPh.length} keys, e.g. ${missPh.slice(0, 3).join(', ')}`); continue; }
       }
       for (const it of await items(l.code)) {
         const ref = baseItems.find((b) => b.slug === it.slug);
@@ -955,15 +962,22 @@ async function planV2() {
           if (miss.length) { console.log(`skip v2 ${name}${it.slug ? `/${it.slug}` : ''} ${l.code}: ${miss.length} keys missing, e.g. ${miss.slice(0, 3).join(', ')}`); continue; }
         }
         const baseRoute = it.slug ? m.route.replace('{slug}', it.slug) : m.route;
-        builds.push({ name, manifest: m, lang: l, baseRoute, route: v2Localize(l.code, baseRoute), dict: { common: common[l.code], page: it.dict || {} } });
+        builds.push({ name, manifest: m, lang: l, baseRoute, route: v2Localize(l.code, baseRoute), dict: { common: common[l.code], phones: phones[l.code], page: it.dict || {} } });
       }
     }
   }
   // --- site v2 legal hook (build/legal-v2.mjs): the legal pages of `pages` (not /contact/) in the
   // v2 shell, same routes, texts from content/*.md. They replace the old legal pages buildLegal writes.
   if (common[base]) {
+    // The legal shell speaks the document's language (en/de) once that language's v2 texts are
+    // complete, else Ukrainian.
+    const complete = (code) => code === base || (common[code] && !missingKeys(common[code], common[base]).length && !missingKeys(phones[code], phones[base]).length);
+    const shellFor = (docLang) => {
+      const l = langs.find((x) => x.code === docLang);
+      return l && complete(l.code) ? { lang: l, common: common[l.code] } : { lang: LANGS[0], common: common[base] };
+    };
     builds.push(...(await legalV2Builds({
-      pages, contentDir: CONTENT, marked, UI, ROUTES, baseLang: LANGS[0], common: common[base],
+      pages, contentDir: CONTENT, marked, UI, ROUTES, baseLang: LANGS[0], common: common[base], shellFor,
       helpers: { takeMetaLine, splitH2, wrapTables, esc, stripTags },
     })));
   }
@@ -1060,7 +1074,14 @@ async function buildV2(plan) {
     // page, which is served for any missing path and so links root-absolute.
     const prefix = absolute ? '/' : '../'.repeat(depth);
     const u = (sitePath) => (absolute ? sitePath : prefix + sitePath.replace(/^\//, '') || './');
-    const to = (key) => u(v2Localize(lang.code, V2_ROUTES[key]));
+    // A v2 page of this language, or the Ukrainian one while that page is not built in this
+    // language yet (the home always exists: the old landing until v2 takes it over).
+    const to = (key) => {
+      const r = v2Localize(lang.code, V2_ROUTES[key]);
+      if (key === 'home' || lang.code === LANGS[0].code || plan.claims(r)) return u(r);
+      V2_FALLBACKS.add(`${lang.code}:${key}`);
+      return u(V2_ROUTES[key]);
+    };
     const legal = ROUTES[lang.legal];
     // Language menu: this page in another language when it is built there, else that
     // language's landing (the old one until v2 is translated).
@@ -1085,6 +1106,7 @@ async function buildV2(plan) {
       dl: route === v2Localize(lang.code, '/') ? '#download' : to('download'),
       dlPage: to('download'),
       langChip: lang.chip,
+      htmlLang: lang.html,
       langLinks,
       appStore: LINKS.appStore,
       googlePlay: LINKS.googlePlay,
@@ -1123,7 +1145,7 @@ async function buildV2(plan) {
       u,
       fonts,
       alternates,
-      og: { locale: lang.og, image: m.ogImage ? `${SITE}${m.ogImage}` : `${SITE}/assets/img/uk/screen-quick-fix.jpg` },
+      og: { locale: lang.og, image: m.ogImage ? `${SITE}${m.ogImage}` : `${SITE}/assets/img/${existsSync(path.join(ROOT, 'assets', 'img', lang.code, 'screen-quick-fix.jpg')) ? lang.code : LANGS[0].code}/screen-quick-fix.jpg` },
       noindex: Boolean(m.noindex || m.dev),
       langRedirect: route === '/' ? langRedirectScript(BUILT_LANGS.map((l) => l.code)) : '',
       cssHref: `${u('/assets/v2/site.css')}?v=${cssVersion}`,
@@ -1141,6 +1163,8 @@ async function buildV2(plan) {
     await writeFile(outPath, html);
     console.log(`built v2 ${out}${replaced ? ' (replaces the old page)' : ''}`);
   }
+
+  if (V2_FALLBACKS.size) console.log(`v2 links to Ukrainian pages (not built in that language yet): ${[...V2_FALLBACKS].sort().join(', ')}`);
 
   for (const r of plan.redirects) {
     const depth = r.from.split('/').length - 2;

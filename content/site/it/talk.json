@@ -1,0 +1,74 @@
+{
+  "metaTitle": "Conversazione con Thorsten · Eduvia",
+  "hero": {
+    "eyebrow": "Conversazione con Thorsten",
+    "titleLight": "Parli ad alta voce.",
+    "titleBold": "Di qualsiasi cosa",
+    "lead": "Come una chiamata a un amico che parla tedesco. Thorsten ascolta, risponde e si adatta al tuo livello, dall'A1 al C1.",
+    "button": "Scarica Eduvia",
+    "note": "La prima conversazione è gratis"
+  },
+  "how": {
+    "eyebrow": "Come si svolge la conversazione",
+    "titleLight": "Tutto per non restare in silenzio",
+    "titleBold": "quando mancano le parole",
+    "text": "La conversazione dura fino a 50 minuti. Se ti blocchi, hai a portata di mano traduzione, suggerimento e un ritmo più lento.",
+    "c1t": "Mani libere o con un tocco",
+    "c1d": "Parla liberamente, come al telefono, oppure tocca il microfono quando vuoi rispondere.",
+    "c2t": "Non ti interrompe",
+    "c2d": "Thorsten aspetta che tu finisca di parlare, anche se stai cercando una parola.",
+    "c3t": "Traduzione con un tocco",
+    "c3d": "Non hai capito cosa ha detto? La traduzione appare sotto la battuta.",
+    "c4t": "Suggerimento",
+    "c4d": "Non sai cosa rispondere? Thorsten ti propone come iniziare.",
+    "c5t": "Velocità del parlato",
+    "c5d": "Scegli il ritmo che ti è comodo da ascoltare.",
+    "c6t": "Sottotitoli",
+    "c6d": "Ogni battuta di Thorsten è visibile come testo. Puoi toccare ogni parola."
+  },
+  "fix": {
+    "eyebrow": "Nel momento dell'errore",
+    "titleLight": "Un errore?",
+    "titleBold": "Lo correggiamo subito",
+    "text": "Vedi cosa non va, la forma giusta e la regola in una sola riga. L'errore entra subito nel ripasso.",
+    "r1n": "Correzione rapida",
+    "r1v": "errore, forma giusta, regola",
+    "r2n": "Suona più naturale",
+    "r2v": "come lo direbbe un tedesco",
+    "r3n": "Più segnalazioni",
+    "r3v": "le scorri tutte, non solo la prima"
+  },
+  "words": {
+    "eyebrow": "Parole nuove",
+    "titleLight": "Parole dalla conversazione",
+    "titleBold": "con un tocco",
+    "text": "Tocca una parola nella battuta di Thorsten. Vedi traduzione, articolo e forme, e con un tocco la parola è nel tuo vocabolario.",
+    "link": "Come funziona il vocabolario"
+  },
+  "recap": {
+    "eyebrow": "Dopo la conversazione",
+    "titleLight": "Dopo la conversazione",
+    "titleBold": "un'analisi completa",
+    "text": "Quattro valutazioni di come parli, ogni errore con spiegazione, formulazioni migliori e parole nuove. L'analisi arriva in pochi secondi.",
+    "r1n": "Come parli",
+    "r1v": "grammatica, lessico, fluidità, comprensione",
+    "r2n": "Errori",
+    "r2v": "con regola ed esempio",
+    "r3n": "Parole nuove",
+    "r3v": "già nel vocabolario"
+  },
+  "next": {
+    "eyebrow": "E poi",
+    "titleLight": "I punti deboli tornano",
+    "titleBold": "nella conversazione successiva",
+    "text": "Thorsten ricorda dove sbagli e inserisce questi temi nelle nuove conversazioni, finché l'errore non sparisce.",
+    "s1t": "Errore in conversazione",
+    "s1d": "Per esempio, Dativ dopo mit.",
+    "s2t": "Analisi e regola",
+    "s2d": "Vedi qual è la forma giusta e perché.",
+    "s3t": "Nuova conversazione",
+    "s3d": "Thorsten fa domande in cui ti servirà quella regola.",
+    "s4t": "L'errore sparisce",
+    "s4d": "Nei progressi vedi che non si ripete più."
+  }
+}

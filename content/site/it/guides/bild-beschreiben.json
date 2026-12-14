@@ -1,0 +1,46 @@
+{
+  "sample": true,
+  "back": "Guide",
+  "chips": { "c1": "Descrizione dell'immagine", "c2": "B1" },
+  "title": "Bild beschreiben: come descrivere una foto alla prova orale",
+  "lead": "Descrivere una foto è più facile di quanto sembri, se sai da dove partire e come chiudere.",
+  "parts": {
+    "h": "Di cosa è fatta la risposta",
+    "text": "Una buona descrizione ha tre parti. Prima dici cosa c'è nella foto in generale. Poi descrivi i dettagli: chi sta dove e cosa fa. Alla fine aggiungi la tua opinione o la tua esperienza.",
+    "s1": { "title": "Il quadro generale", "text": "Dove siamo e cosa succede." },
+    "s2": { "title": "I dettagli", "text": "Persone, oggetti, azioni." },
+    "s3": { "title": "La tua opinione", "text": "Un'ipotesi o la tua esperienza." }
+  },
+  "phrases": {
+    "h": "Frasi comode per iniziare",
+    "p1": { "de": "Auf dem Foto sehe ich …", "uk": "Nella foto vedo …" },
+    "p2": { "de": "Im Vordergrund steht …", "uk": "In primo piano c'è …" },
+    "p3": { "de": "Im Hintergrund sieht man …", "uk": "Sullo sfondo si vede …" },
+    "p4": { "de": "Links / rechts ist …", "uk": "A sinistra / a destra c'è …" },
+    "p5": { "de": "Ich vermute, dass …", "uk": "Suppongo che …" },
+    "p6": { "de": "Das Foto erinnert mich an …", "uk": "La foto mi ricorda …" }
+  },
+  "example": {
+    "h": "Esempio di descrizione",
+    "de": "Auf dem Foto sehe ich einen Supermarkt. Im Vordergrund steht eine Kundin an der Kasse. Der Kassierer sitzt links und scannt die Waren. Auf dem Förderband liegen Brot, Milch und Äpfel. Ich vermute, dass die Frau für ihre Familie einkauft. Ich gehe auch meistens am Samstag einkaufen.",
+    "uk": "Nella foto vedo un supermercato. In primo piano c'è una cliente alla cassa. Il cassiere è seduto a sinistra e passa i prodotti allo scanner. Sul nastro ci sono pane, latte e mele. Suppongo che la donna faccia la spesa per la sua famiglia. Anch'io di solito vado a fare la spesa il sabato."
+  },
+  "mistakes": {
+    "h": "Dove si sbaglia più spesso",
+    "m1": "Si elencano gli oggetti con parole singole invece che con frasi.",
+    "m2": "Ci si dimentica della terza parte: la propria opinione o esperienza.",
+    "m3": "Si sbaglia il caso: si dice <span lang=\"de\"><b>auf dem</b> Foto</span> e <span lang=\"de\"><b>im</b> Vordergrund</span>, perché qui ci vuole il Dativ."
+  },
+  "practice": {
+    "eyebrow": "Pratica in Eduvia",
+    "title": "Descrivi questa foto ad alta voce",
+    "text": "Nel formato «Descrivi l'immagine» tocchi gli oggetti, vedi le parole e descrivi la foto a Thorsten. Lui corregge subito gli errori.",
+    "button": "Allenati in Eduvia"
+  },
+  "more": {
+    "h": "Continua a leggere",
+    "r1": { "href": "#", "chip": "Pianificazione", "title": "Gemeinsam etwas planen: come mettersi d'accordo con il partner" },
+    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel per dire la tua opinione ed essere in disaccordo" },
+    "r3": { "href": "../beim-arzt/", "chip": "Situazioni", "title": "Dal medico: cosa dire e cosa chiedere" }
+  }
+}

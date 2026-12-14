@@ -5,9 +5,10 @@
 //
 // The pages go through the ordinary v2 loop of build.mjs (buildV2) as builds with the template
 // templates/v2/pages/legal.html and the dictionary page.* made here, so they get the v2 head,
-// header, footer, mobile menu and cookie banner like every other v2 page. The shell is the
-// Ukrainian v2 shell (owner, G-1: v2 is Ukrainian for now); the document parts carry their own
-// lang (en or de).
+// header, footer, mobile menu and cookie banner like every other v2 page. The shell (common.json
+// texts, html lang, fonts, header links) is the document's language (en or de) when build.mjs has
+// complete v2 texts for it (shellFor), else the Ukrainian v2 shell; the document parts carry their
+// own lang (en or de) either way.
 //
 // Kept from the old legal shell on purpose:
 //   - routes and EN/DE pairs (/privacy/, /privacy/de/, /terms/, /terms/de/, /delete-account/,
@@ -28,7 +29,7 @@ const GRADIENT = { privacy: 'g-sky', terms: 'g-lilac', delete: 'g-peach', impres
 // Shell strings that the old UI table does not have (board texts, not legal text).
 const ONLY_GERMAN = 'Nur auf Deutsch verfügbar';
 
-export async function legalV2Builds({ pages, contentDir, marked, UI, ROUTES, baseLang, common, helpers }) {
+export async function legalV2Builds({ pages, contentDir, marked, UI, ROUTES, baseLang, common, shellFor, helpers }) {
   const { takeMetaLine, splitH2, wrapTables, esc, stripTags } = helpers;
   const builds = [];
   for (const page of pages) {
@@ -67,6 +68,7 @@ export async function legalV2Builds({ pages, contentDir, marked, UI, ROUTES, bas
       ? `<nav class="lg-switch" aria-label="${esc(ui.langSwitch)}"><a href="${up(page.switch.en)}" hreflang="en" lang="en"${page.lang === 'en' ? ' aria-current="page"' : ''}>EN</a><a href="${up(page.switch.de)}" hreflang="de" lang="de"${page.lang === 'de' ? ' aria-current="page"' : ''}>DE</a></nav>`
       : '';
 
+    const shell = shellFor ? shellFor(page.lang) : { lang: baseLang, common };
     builds.push({
       name: 'legal',
       manifest: {
@@ -77,13 +79,13 @@ export async function legalV2Builds({ pages, contentDir, marked, UI, ROUTES, bas
         noPixel: true,
         template: 'legal',
       },
-      // Ukrainian shell (common.json, routes, fonts); og:locale and the footer's legal links
+      // Shell language (common.json, routes, fonts); og:locale and the footer's legal links
       // follow the document's language.
-      lang: { ...baseLang, og: page.lang === 'de' ? 'de_DE' : 'en_US', legal: page.lang },
+      lang: { ...shell.lang, og: page.lang === 'de' ? 'de_DE' : 'en_US', legal: page.lang },
       baseRoute: route,
       route,
       dict: {
-        common,
+        common: shell.common,
         page: {
           lang: page.lang,
           kind,

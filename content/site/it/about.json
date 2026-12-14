@@ -1,0 +1,45 @@
+{
+  "metaTitle": "Il progetto · Eduvia",
+  "eyebrow": "Il progetto",
+  "titleLight": "Eduvia l'ha creata uno studente",
+  "titleBold": "non una multinazionale",
+  "lead": "La sviluppa un solo programmatore, che studia tedesco in Germania e si prepara anche lui alla Prüfung.",
+  "photo": "Foto di Oleh",
+  "story": {
+    "eyebrow": "La storia",
+    "title": "Mi dicevano di parlare di più. Non avevo nessuno con cui parlare.",
+    "p1": "Sono Oleh, uno sviluppatore ucraino, e vivo in Germania. Al corso di integrazione l'insegnante ripeteva sempre: esercitati a parlare. Ma non avevo nessuno con cui farlo.",
+    "p2": "Così mi sono creato un interlocutore. L'ho mostrato ai compagni di corso e agli insegnanti, e mi hanno chiesto quando si sarebbe potuto scaricare. Così è nata Eduvia.",
+    "link": "Diario di sviluppo su Threads"
+  },
+  "path": {
+    "eyebrow": "Il percorso",
+    "titleLight": "Dall'idea",
+    "titleBold": "alla versione 2",
+    "t1": "Luglio 2026",
+    "d1": "Inizio dello sviluppo. Le prime conversazioni con Thorsten.",
+    "t2": "Settembre 2026",
+    "d2": "Uscita su App Store.",
+    "t3": "Ottobre 2026",
+    "d3": "Uscita su Google Play. Un modello proprio per trovare gli errori.",
+    "t4": "Dicembre 2026",
+    "d4": "Versione 2: nuovo design e formati di pratica."
+  },
+  "values": {
+    "eyebrow": "Principi",
+    "titleLight": "Come trattiamo",
+    "titleBold": "te e i tuoi dati",
+    "t1": "La voce non viene salvata",
+    "d1": "L'audio serve solo per la conversazione. Dopo l'elaborazione viene eliminato.",
+    "t2": "Senza pubblicità",
+    "d2": "Eduvia vive di abbonamenti. Nessuno vende i tuoi dati.",
+    "t3": "Un prezzo onesto",
+    "d3": "L'abbonamento costa quanto basta per poter parlare quasi senza limiti.",
+    "t4": "Un modello proprio per gli errori",
+    "d4": "È addestrato proprio sul tedesco, per questo nota ciò che le chat generiche lasciano passare.",
+    "t5": "Spiegazioni nella tua lingua",
+    "d5": "10 lingue, tra cui ucraino, inglese e turco.",
+    "t6": "I feedback diventano funzioni",
+    "d6": "La versione 2 nasce dalle richieste di oltre 200 persone."
+  }
+}

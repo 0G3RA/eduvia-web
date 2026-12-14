@@ -1,6 +1,6 @@
 {
   "route": "/help/",
-  "title": "Питання і підтримка · Eduvia",
+  "title": "{{page.metaTitle}}",
   "description": "{{page.lead}}",
   "cta": true,
   "noPixel": true

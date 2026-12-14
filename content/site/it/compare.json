@@ -1,0 +1,60 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Confronto",
+    "titleLight": "Eduvia o ChatGPT",
+    "titleBold": "per il tedesco",
+    "lead": "Una chat sa parlare tedesco. Eduvia è fatta perché da quelle conversazioni ti resti qualcosa."
+  },
+  "table": {
+    "eduvia": "Eduvia",
+    "chat": "Una normale chat con l'IA",
+    "r1": {
+      "name": "Errori",
+      "eduvia": "Li mostra subito in conversazione: cosa non va, la forma giusta e la regola.",
+      "chat": "Corregge se glielo chiedi. Spesso risponde al contenuto e lascia passare l'errore."
+    },
+    "r2": {
+      "name": "Parole nuove",
+      "eduvia": "Entrano nel vocabolario con forme e la frase della conversazione. Poi il ripasso programmato.",
+      "chat": "Restano nella chat. Le schede devi gestirle a parte."
+    },
+    "r3": {
+      "name": "Punti deboli",
+      "eduvia": "Ricorda i tuoi errori e inserisce quei temi nelle conversazioni successive.",
+      "chat": "A ogni conversazione devi rispiegare cosa allenare."
+    },
+    "r4": {
+      "name": "Formati della Prüfung",
+      "eduvia": "Descrizione dell'immagine, Pianifichiamo insieme, Redemittel, giochi di ruolo.",
+      "chat": "Puoi costruirli da solo, se conosci il formato e sai scrivere i prompt."
+    },
+    "r5": {
+      "name": "Progressi",
+      "eduvia": "Livello, valutazioni settimanali e andamento degli errori per regola.",
+      "chat": "Nessuno."
+    },
+    "r6": {
+      "name": "Flessibilità",
+      "eduvia": "Solo tedesco e solo pratica di conversazione.",
+      "chat": "Qualsiasi lingua e qualsiasi compito: testi, traduzioni, spiegazioni."
+    }
+  },
+  "fit": {
+    "eyebrow": "Cosa fa per chi",
+    "titleLight": "Una risposta onesta",
+    "titleBold": "senza pubblicità",
+    "c1": {
+      "title": "Scegli Eduvia se",
+      "text": "Vuoi parlare ad alta voce ogni giorno, vedere i tuoi errori e prepararti alla prova orale."
+    },
+    "c2": {
+      "title": "Scegli una chat se",
+      "text": "Devi tradurre una lettera, farti spiegare una regola o controllare un testo."
+    },
+    "c3": {
+      "title": "Si possono usare insieme",
+      "text": "La chat per testi e spiegazioni, Eduvia per la conversazione e la memoria degli errori."
+    }
+  }
+}

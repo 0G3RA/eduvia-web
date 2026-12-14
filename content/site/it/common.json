@@ -1,0 +1,83 @@
+{
+  "skip": "Vai al contenuto",
+  "header": {
+    "navLabel": "Navigazione principale",
+    "home": "Eduvia, vai alla home",
+    "talk": "Conversazione",
+    "practice": "Pratica",
+    "words": "Parole",
+    "progress": "Progressi",
+    "exam": "Prüfung",
+    "guides": "Guide",
+    "pricing": "Prezzi",
+    "langLabel": "Lingua del sito",
+    "langCurrent": "Lingua del sito: italiano",
+    "download": "Scarica",
+    "menu": "Menu"
+  },
+  "menu": {
+    "label": "Menu",
+    "close": "Chiudi il menu",
+    "schools": "Per scuole e insegnanti",
+    "about": "Il progetto",
+    "help": "Domande e assistenza",
+    "download": "Scarica Eduvia"
+  },
+  "footer": {
+    "brand": "eduvia",
+    "tagline": "L'app in cui ti eserciti a parlare tedesco ad alta voce.",
+    "app": "App",
+    "eduvia": "Eduvia",
+    "legal": "Note legali",
+    "talk": "Conversazione",
+    "practice": "Pratica",
+    "words": "Parole",
+    "progress": "Progressi",
+    "exam": "Preparazione alla Prüfung",
+    "pricing": "Prezzi",
+    "guides": "Guide",
+    "schools": "Per scuole e insegnanti",
+    "about": "Il progetto",
+    "help": "Domande e assistenza",
+    "privacy": "Privacy",
+    "terms": "Termini",
+    "delete": "Elimina account",
+    "impressum": "Impressum",
+    "notices": "Licenze di componenti di terze parti",
+    "cookies": "Cookie",
+    "copy": "© 2026 Eduvia",
+    "langs": "UA · EN · DE · RU · TR · IT · SQ · PL · RO · SR"
+  },
+  "cta": {
+    "light": "Il tuo tedesco.",
+    "bold": "La tua voce.",
+    "text": "La prima conversazione è gratis. Bastano un telefono e cinque minuti.",
+    "appStore": "App Store",
+    "googlePlay": "Google Play"
+  },
+  "cookies": {
+    "title": "Usiamo i cookie",
+    "text": "Salviamo solo la tua scelta sui cookie. Con il tuo consenso, il Meta Pixel misura i nostri annunci su Facebook e Instagram; i dati vanno a Meta, anche negli Stati Uniti. Rifiutare non comporta alcuno svantaggio e puoi cambiare la scelta in qualsiasi momento in fondo alla pagina.",
+    "policy": "Informativa sulla privacy",
+    "acceptAll": "Accetta tutti",
+    "necessaryOnly": "Solo necessari",
+    "configure": "Configura",
+    "settingsTitle": "Impostazioni dei cookie",
+    "necessary": "Necessari",
+    "necessaryDesc": "La tua scelta sui cookie, salvata nel browser. Sempre attivi.",
+    "analytics": "Marketing (Meta Pixel)",
+    "analyticsDesc": "Misura i risultati dei nostri annunci su Facebook e Instagram. Meta riceve i dati, anche negli Stati Uniti.",
+    "save": "Salva la scelta",
+    "close": "Chiudi"
+  },
+  "formStates": {
+    "okEyebrow": "Inviato",
+    "okTitle": "Grazie, abbiamo ricevuto il messaggio",
+    "okText": "Ti risponderemo all'email indicata. Di solito ci vogliono uno o due giorni.",
+    "okButton": "Vai alla home",
+    "errEyebrow": "Invio non riuscito",
+    "errTitle": "Qualcosa è andato storto",
+    "errText": "Controlla la connessione e riprova. Il testo del messaggio è rimasto nel modulo.",
+    "errButton": "Riprova"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "metaTitle": "Preparazione alla Prüfung · Eduvia",
+  "eyebrow": "Preparazione alla Prüfung",
+  "titleLight": "La prova orale",
+  "titleBold": "senza sorprese",
+  "lead": "All'esame devi parlare ad alta voce con una persona vera. Con Eduvia alleni proprio questo: descrivi foto, ti metti d'accordo e rispondi alle domande.",
+  "heroButton": "Scarica Eduvia",
+  "heroNote": "La prima conversazione è gratis",
+  "tasks": {
+    "eyebrow": "Cosa puoi allenare",
+    "titleLight": "I compiti che ti aspettano",
+    "titleBold": "alla prova orale",
+    "text": "I formati si basano sui compiti tipici dell'esame orale di tedesco.",
+    "t1": "Presentarsi",
+    "d1": "Nella conversazione libera e nelle domande veloci: chi sei, da dove vieni, cosa fai.",
+    "t2": "Descrizione dell'immagine",
+    "d2": "Foto vere, parole al tocco e una conversazione con Thorsten su ciò che vedi.",
+    "t3": "Pianificazione insieme",
+    "d3": "Pianifichiamo insieme: proponi, reagisci, ti metti d'accordo.",
+    "t4": "Redemittel",
+    "d4": "Frasi pronte per descrivere, dare un'opinione, essere d'accordo e proporre.",
+    "t5": "Dialoghi di vita reale",
+    "d5": "Gioco di ruolo: medico, Jobcenter, affitto, lavoro.",
+    "t6": "Analisi degli errori",
+    "d6": "Dopo ogni conversazione vedi cosa migliorare prima dell'esame."
+  },
+  "bild": {
+    "eyebrow": "Descrizione dell'immagine",
+    "titleLight": "Ein Foto",
+    "titleBold": "beschreiben",
+    "text": "Prima ti prepari: tocchi gli oggetti nella foto e raccogli le parole. Poi descrivi la foto a Thorsten e rispondi alle sue domande.",
+    "link": "Di più sul formato"
+  },
+  "plan": {
+    "eyebrow": "Pianificazione insieme",
+    "titleLight": "Gemeinsam",
+    "titleBold": "etwas planen",
+    "text": "Thorsten fa il tuo partner d'esame. Organizzate una festa, un viaggio o un regalo e dovete trovare un accordo.",
+    "link": "Di più sul formato"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Le frasi con cui",
+    "titleBold": "inizia la risposta",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Oltre 1000 frasi a piccole dosi, con allenamento in conversazione.",
+    "link": "Di più sul formato"
+  },
+  "limits": {
+    "eyebrow": "Onestamente, i limiti",
+    "title": "Cosa Eduvia non ha ancora",
+    "p1": "Una modalità esame dedicata, con voto sulla scala dell'esame, per ora non c'è.",
+    "p2": "Eduvia allena la prova orale. Scrittura, lettura e ascolto vanno preparati a parte.",
+    "p3": "Eduvia non è legata agli enti d'esame e non garantisce il risultato. Ti dà la pratica che di solito manca."
+  }
+}

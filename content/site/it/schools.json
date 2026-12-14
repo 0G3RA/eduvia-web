@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Per scuole e insegnanti · Eduvia",
+  "eyebrow": "Per scuole e insegnanti",
+  "titleLight": "Pratica di conversazione",
+  "titleBold": "tra una lezione e l'altra",
+  "lead": "In classe non c'è tempo perché tutti parlino. Con Eduvia gli studenti parlano a casa e arrivano a lezione già sciolti.",
+  "gets": {
+    "eyebrow": "Cosa ottengono gli studenti",
+    "titleLight": "Parlano ogni giorno",
+    "titleBold": "non una volta a settimana",
+    "t1": "Parlare senza paura",
+    "d1": "Sbagliare davanti a Thorsten non mette in imbarazzo. Corregge con calma e subito.",
+    "t2": "I temi del manuale",
+    "d2": "Giochi di ruolo di vita reale: medico, Jobcenter, casa, lavoro.",
+    "t3": "Preparazione alla prova orale",
+    "d3": "Descrizione dell'immagine, pianificazione insieme e Redemittel.",
+    "t4": "Analisi dopo ogni conversazione",
+    "d4": "Lo studente vede i suoi errori e può mostrare l'analisi all'insegnante.",
+    "t5": "Spiegazioni nella lingua madre",
+    "d5": "10 lingue, tra cui ucraino, turco e russo.",
+    "t6": "Qualsiasi livello",
+    "d6": "Dall'A1 al C1. Thorsten si adatta da solo."
+  },
+  "how": {
+    "eyebrow": "Come funziona in un corso",
+    "titleLight": "Tre passi",
+    "titleBold": "senza configurazioni",
+    "t1": "Gli studenti installano l'app",
+    "d1": "iOS o Android. La prima conversazione è gratis.",
+    "t2": "Voi date il tema",
+    "d2": "Per esempio: «A casa fate il gioco di ruolo Dal medico».",
+    "t3": "In classe ne parlate",
+    "d3": "Gli studenti portano l'analisi e le domande sui loro errori."
+  },
+  "contact": {
+    "eyebrow": "Contatto",
+    "titleLight": "Volete provarla",
+    "titleBold": "con un gruppo?",
+    "text": "Scriveteci quanti studenti avete. Ci accordiamo su un codice promo per il gruppo e vi mandiamo una breve guida per gli studenti."
+  },
+  "form": {
+    "school": "Scuola o corso",
+    "email": "Email",
+    "message": "Quanti studenti avete e di che livello",
+    "send": "Invia"
+  }
+}

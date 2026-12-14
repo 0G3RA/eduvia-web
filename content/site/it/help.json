@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Domande e assistenza · Eduvia",
+  "eyebrow": "Domande e assistenza",
+  "titleLight": "Domande",
+  "titleBold": "e risposte",
+  "lead": "Le domande più frequenti su Eduvia. Se qui non trovi la risposta, scrivici qui sotto.",
+  "faq": {
+    "title": "Sull'app",
+    "q1": "Cosa ha in più rispetto a una normale chat con l'IA?",
+    "a1": "Eduvia mostra l'errore subito in conversazione, aggiunge le parole nuove al vocabolario e riporta i punti deboli nelle conversazioni successive. Una chat non lo fa da sola.",
+    "q2": "Cosa c'è di gratis?",
+    "a2": "La prima conversazione con l'analisi, il vocabolario con le schede e i Redemittel. Le conversazioni successive le sblocca Eduvia Pro.",
+    "q3": "Serve il microfono?",
+    "a3": "Sì. Eduvia è fatta per parlare ad alta voce, quindi l'app ti chiederà l'accesso al microfono.",
+    "q4": "Da quale livello posso iniziare?",
+    "a4": "Da qualsiasi livello. Nella prima conversazione Thorsten stabilisce il tuo livello e poi parla in modo che tu capisca.",
+    "q5": "Eduvia prepara alla Prüfung?",
+    "a5": "Alla prova orale sì: ci sono Descrizione dell'immagine, Pianifichiamo insieme e Redemittel. Una modalità esame dedicata per ora non c'è.",
+    "q6": "In quali lingue sono le spiegazioni?",
+    "a6": "In dieci: ucraino, inglese, tedesco, russo, turco, italiano, albanese, polacco, rumeno e serbo.",
+    "q7": "Quanto dura una conversazione?",
+    "a7": "Quanto vuoi, fino a 50 minuti alla volta.",
+    "q8": "La mia voce viene salvata?",
+    "a8": "No. L'audio si usa solo durante la conversazione. Viene salvato il testo della conversazione, finché non elimini l'account.",
+    "q9": "Come si annulla l'abbonamento?",
+    "a9": "Nelle impostazioni di App Store o Google Play. Eliminare l'account non annulla l'abbonamento.",
+    "q10": "Come si elimina l'account?",
+    "a10": "Nell'app: Profilo, poi «Elimina account». Oppure invia una richiesta dalla pagina «Elimina account»."
+  },
+  "support": {
+    "eyebrow": "Assistenza",
+    "titleLight": "Non hai trovato la risposta?",
+    "titleBold": "Scrivici",
+    "text": "Risponde lo sviluppatore in persona, di solito entro uno o due giorni. Scrivi in una qualsiasi delle dieci lingue del sito.",
+    "deleteLink": "Elimina account"
+  },
+  "form": {
+    "name": "Nome (facoltativo)",
+    "email": "Email, per poterti rispondere",
+    "message": "Messaggio",
+    "send": "Invia",
+    "note": "Nome, email e testo vengono conservati per 60 giorni, per poterti rispondere.",
+    "noteMore": "Non salviamo l'indirizzo IP. Dettagli nella sezione 3.10 ",
+    "notePolicy": "dell'Informativa sulla privacy",
+    "controller": "Titolare del trattamento: Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland. Email: "
+  }
+}
