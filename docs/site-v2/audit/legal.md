@@ -88,3 +88,7 @@
 2. Meta Pixel тепер не вантажиться на жодній legal-сторінці (раніше на Privacy/Terms міг після згоди). Так
    і задумано?
 3. «Nur auf Deutsch verfügbar» у герої Impressum узято з борда (не з md). Лишити?
+4. Документи посилаються на контактну сторінку, яка тепер редиректить на Help (українська форма):
+   `privacy.en.md` 3.10 і Changelog 1.2 (`/contact`), `privacy.de.md` 3.10 і Änderungsprotokoll 1.2
+   (`/contact/de/`), `impressum.md` «Kontaktformular» (`/contact/de/`). Текст md не змінено; чи оновлювати
+   документи (і чи прийнятна українська форма як «Kontaktformular» в Impressum за § 5 DDG), вирішує власник.
