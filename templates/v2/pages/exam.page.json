@@ -1,0 +1,6 @@
+{
+  "route": "/exam/",
+  "title": "Підготовка до прюфунгу · Eduvia",
+  "description": "{{page.lead}}",
+  "cta": true
+}

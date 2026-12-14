@@ -1,0 +1,6 @@
+{
+  "route": "/progress/",
+  "title": "Прогрес · Eduvia",
+  "description": "{{page.lead}}",
+  "cta": true
+}

@@ -1,0 +1,6 @@
+{
+  "route": "/words/",
+  "title": "Слова · Eduvia",
+  "description": "{{page.lead}}",
+  "cta": true
+}

@@ -1,0 +1,49 @@
+<section class="hero g-mint">
+{{> hero-glows}}
+{{> header}}
+<div class="hero-in" id="main">
+<div class="pp-hero-t">
+<span class="eyebrow eyebrow--hero"><span class="dot" aria-hidden="true"></span>{{page.eyebrow}}</span>
+<h1 class="tt h1-inner"><span class="tt-l">{{page.titleLight}}</span><span class="tt-b">{{page.titleBold}}</span></h1>
+<p class="lead">{{page.lead}}</p>
+<a class="btn-hero" href="{{$.dl}}">{{page.heroButton}}<span class="arw">{{> i-arrow}}</span></a>
+<p class="pp-note">{{page.heroNote}}</p>
+</div>
+{{phone-pair PhWord PhVerb}}
+</div>
+</section>
+<section class="sec">
+<div class="pp-shead"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.how.eyebrow}}</span><h2 class="tt h2-sec"><span class="tt-l">{{page.how.titleLight}}</span><span class="tt-b">{{page.how.titleBold}}</span></h2></div></div>
+<ol class="pp-steps">
+<li class="pp-step"><span class="pp-num" aria-hidden="true">1</span><span class="pp-st">{{page.how.t1}}</span><span class="pp-sd">{{page.how.d1}}</span></li>
+<li class="pp-step"><span class="pp-num" aria-hidden="true">2</span><span class="pp-st">{{page.how.t2}}</span><span class="pp-sd">{{page.how.d2}}</span></li>
+<li class="pp-step"><span class="pp-num" aria-hidden="true">3</span><span class="pp-st">{{page.how.t3}}</span><span class="pp-sd">{{page.how.d3}}</span></li>
+<li class="pp-step"><span class="pp-num" aria-hidden="true">4</span><span class="pp-st">{{page.how.t4}}</span><span class="pp-sd">{{page.how.d4}}</span></li>
+</ol>
+</section>
+<section class="sec">
+<div class="pp-row">
+<div class="pp-media g-peach"><div class="pp-glow" aria-hidden="true"></div><div class="pp-phw">{{phone PhVerb}}</div></div>
+<div class="pp-txt pp-txt--r">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.page.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.page.titleLight}}</span><span class="tt-b">{{page.page.titleBold}}</span></h2>
+<p class="para">{{page.page.text}}</p>
+<dl class="pp-list">
+<div class="pp-li"><dt class="pp-k">{{page.page.k1}}</dt><dd class="pp-v">{{page.page.v1}}</dd></div>
+<div class="pp-li"><dt class="pp-k">{{page.page.k2}}</dt><dd class="pp-v">{{page.page.v2}}</dd></div>
+<div class="pp-li"><dt class="pp-k">{{page.page.k3}}</dt><dd class="pp-v">{{page.page.v3}}</dd></div>
+</dl>
+</div>
+</div>
+</section>
+<section class="sec">
+<div class="pp-shead"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.more.eyebrow}}</span><h2 class="tt h2-sec"><span class="tt-l">{{page.more.titleLight}}</span><span class="tt-b">{{page.more.titleBold}}</span></h2></div></div>
+<div class="pp-grid">
+<div class="pp-card"><h3 class="pp-ct">{{page.more.t1}}</h3><p class="pp-cd">{{page.more.d1}}</p></div>
+<div class="pp-card"><h3 class="pp-ct">{{page.more.t2}}</h3><p class="pp-cd">{{page.more.d2}}</p></div>
+<div class="pp-card"><h3 class="pp-ct">{{page.more.t3}}</h3><p class="pp-cd">{{page.more.d3}}</p></div>
+<div class="pp-card"><h3 class="pp-ct">{{page.more.t4}}</h3><p class="pp-cd">{{page.more.d4}}</p></div>
+<div class="pp-card"><h3 class="pp-ct">{{page.more.t5}}</h3><p class="pp-cd">{{page.more.d5}}</p></div>
+<div class="pp-card"><h3 class="pp-ct">{{page.more.t6}}</h3><p class="pp-cd">{{page.more.d6}}</p></div>
+</div>
+</section>
