@@ -1,0 +1,55 @@
+{
+  "metaTitle": "Prüfungsvorbereitung · Eduvia",
+  "eyebrow": "Prüfungsvorbereitung",
+  "titleLight": "Mündliche Prüfung",
+  "titleBold": "ohne Überraschungen",
+  "lead": "In der Prüfung sprichst du laut mit einem echten Menschen. Genau das übst du in Eduvia: Du beschreibst Fotos, einigst dich und beantwortest Fragen.",
+  "heroButton": "Eduvia laden",
+  "heroNote": "Erstes Gespräch kostenlos",
+  "tasks": {
+    "eyebrow": "Was du üben kannst",
+    "titleLight": "Aufgaben aus dem",
+    "titleBold": "mündlichen Teil",
+    "text": "Die Formate beruhen auf typischen Aufgaben der mündlichen Deutschprüfung.",
+    "t1": "Über sich sprechen",
+    "d1": "Im freien Gespräch und bei den schnellen Fragen: wer du bist, woher du kommst, was du machst.",
+    "t2": "Bild beschreiben",
+    "d2": "Echte Fotos, Wörter per Tipp und ein Gespräch mit Thorsten über das Bild.",
+    "t3": "Gemeinsam etwas planen",
+    "d3": "Gemeinsam planen: Du schlägst vor, reagierst, einigst dich.",
+    "t4": "Redemittel",
+    "d4": "Fertige Wendungen für Beschreibung, Meinung, Zustimmung und Vorschlag.",
+    "t5": "Dialoge aus dem Alltag",
+    "d5": "Rollenspiel: Arzt, Jobcenter, Wohnung, Arbeit.",
+    "t6": "Fehleranalyse",
+    "d6": "Nach jedem Gespräch siehst du, was du bis zur Prüfung verbessern solltest."
+  },
+  "bild": {
+    "eyebrow": "Bild beschreiben",
+    "titleLight": "Ein Foto",
+    "titleBold": "beschreiben",
+    "text": "Zuerst bereitest du dich vor: Du tippst auf Gegenstände im Foto und sammelst Wörter. Dann beschreibst du Thorsten das Foto und beantwortest seine Fragen.",
+    "link": "Mehr zum Format"
+  },
+  "plan": {
+    "eyebrow": "Gemeinsam planen",
+    "titleLight": "Gemeinsam",
+    "titleBold": "etwas planen",
+    "text": "Thorsten spielt deinen Partner in der Prüfung. Ihr plant ein Fest, eine Reise oder ein Geschenk und müsst euch einigen.",
+    "link": "Mehr zum Format"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Wendungen, mit denen",
+    "titleBold": "deine Antwort beginnt",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Über 1000 Wendungen in Portionen, mit Training im Gespräch.",
+    "link": "Mehr zum Format"
+  },
+  "limits": {
+    "eyebrow": "Ehrlich über Grenzen",
+    "title": "Was es in Eduvia noch nicht gibt",
+    "p1": "Einen eigenen Prüfungsmodus mit Bewertung nach der Prüfungsskala gibt es noch nicht.",
+    "p2": "Eduvia trainiert den mündlichen Teil. Schreiben, Lesen und Hören übst du separat.",
+    "p3": "Eduvia gehört zu keinem Prüfungsanbieter und garantiert kein Ergebnis. Es gibt dir die Übung, die meistens fehlt."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Fragen und Support · Eduvia",
+  "eyebrow": "Fragen und Support",
+  "titleLight": "Fragen",
+  "titleBold": "und Antworten",
+  "lead": "Die häufigsten Fragen zu Eduvia. Wenn die Antwort hier fehlt, schreib uns unten.",
+  "faq": {
+    "title": "Zur App",
+    "q1": "Was ist besser als bei einem gewöhnlichen KI-Chat?",
+    "a1": "Eduvia zeigt den Fehler sofort im Gespräch, nimmt neue Wörter ins Wörterbuch auf und bringt Schwachstellen in den nächsten Gesprächen zurück. Ein Chat macht das nicht von selbst.",
+    "q2": "Was ist kostenlos?",
+    "a2": "Das erste Gespräch mit Auswertung, das Wörterbuch mit Karten und die Redemittel. Weitere Gespräche schaltet Eduvia Pro frei.",
+    "q3": "Brauche ich ein Mikrofon?",
+    "a3": "Ja. Eduvia ist zum lauten Sprechen gemacht, deshalb fragt die App nach Zugriff auf das Mikrofon.",
+    "q4": "Ab welchem Niveau kann ich anfangen?",
+    "a4": "Ab jedem. Im ersten Gespräch bestimmt Thorsten dein Niveau und spricht danach so, dass du ihn verstehst.",
+    "q5": "Bereitet Eduvia auf die Prüfung vor?",
+    "a5": "Auf den mündlichen Teil, ja: Es gibt Bild beschreiben, Gemeinsam planen und Redemittel. Einen eigenen Prüfungsmodus gibt es noch nicht.",
+    "q6": "In welchen Sprachen gibt es Erklärungen?",
+    "a6": "In zehn: Ukrainisch, Englisch, Deutsch, Russisch, Türkisch, Italienisch, Albanisch, Polnisch, Rumänisch und Serbisch.",
+    "q7": "Wie lange dauert ein Gespräch?",
+    "a7": "So lange du willst, bis zu 50 Minuten am Stück.",
+    "q8": "Wird meine Stimme gespeichert?",
+    "a8": "Nein. Audio wird nur während des Gesprächs verwendet. Gespeichert wird der Text des Gesprächs, bis du dein Konto löschst.",
+    "q9": "Wie kündige ich das Abo?",
+    "a9": "In den Einstellungen von App Store oder Google Play. Wenn du dein Konto löschst, wird das Abo nicht gekündigt.",
+    "q10": "Wie lösche ich mein Konto?",
+    "a10": "In der App: Profil, dann „Konto löschen“. Oder schick eine Anfrage über die Seite „Konto löschen“."
+  },
+  "support": {
+    "eyebrow": "Support",
+    "titleLight": "Keine Antwort gefunden?",
+    "titleBold": "Schreib uns",
+    "text": "Es antwortet der Entwickler selbst, meist innerhalb von ein bis zwei Tagen. Schreib in einer der zehn Sprachen der Seite.",
+    "deleteLink": "Konto löschen"
+  },
+  "form": {
+    "name": "Name (optional)",
+    "email": "E-Mail, damit wir antworten können",
+    "message": "Nachricht",
+    "send": "Senden",
+    "note": "Name, E-Mail und Text werden 60 Tage gespeichert, damit wir antworten können.",
+    "noteMore": "Deine IP-Adresse speichern wir nicht. Details in Abschnitt 3.10 der ",
+    "notePolicy": "Datenschutzerklärung",
+    "controller": "Verantwortlich: Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland. E-Mail: "
+  }
+}

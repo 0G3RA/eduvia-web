@@ -1,0 +1,22 @@
+{
+  "metaTitle": "Seite nicht gefunden · Eduvia",
+  "metaDescription": "Diese Seite gibt es nicht. Geh zurück zur Startseite von Eduvia oder wähl, wohin du willst.",
+  "code": "404",
+  "titleLight": "Ein Fehler?",
+  "titleBold": "Sofort korrigiert",
+  "text": "Diese Seite gibt es nicht. Geh zurück zur Startseite oder wähl, wohin du willst.",
+  "home": "Zur Startseite",
+  "cardLabel": "Korrektur",
+  "cardTitle": "Adresse · diese Seite gibt es nicht",
+  "openedLabel": "Geöffnet",
+  "openedHost": "geteduvia.com/",
+  "openedPath": "diese-seite",
+  "rightLabel": "Richtig",
+  "rightHost": "geteduvia.com",
+  "ruleLabel": "Regel",
+  "ruleText": "Die Seite ist umgezogen, oder in der Adresse steckt ein Tippfehler. Das passiert sogar auf C1.",
+  "practice": "Üben",
+  "guides": "Ratgeber",
+  "pricing": "Preise",
+  "help": "Support"
+}

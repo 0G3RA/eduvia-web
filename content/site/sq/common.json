@@ -1,0 +1,83 @@
+{
+  "skip": "Kalo te përmbajtja",
+  "header": {
+    "navLabel": "Navigimi kryesor",
+    "home": "Eduvia, te faqja kryesore",
+    "talk": "Bisedë",
+    "practice": "Praktikë",
+    "words": "Fjalët",
+    "progress": "Progresi",
+    "exam": "Prüfung",
+    "guides": "Udhëzues",
+    "pricing": "Çmimet",
+    "langLabel": "Gjuha e faqes",
+    "langCurrent": "Gjuha e faqes: shqip",
+    "download": "Shkarko",
+    "menu": "Menyja"
+  },
+  "menu": {
+    "label": "Menyja",
+    "close": "Mbyll menynë",
+    "schools": "Për shkolla dhe mësues",
+    "about": "Për projektin",
+    "help": "Pyetje dhe mbështetje",
+    "download": "Shkarko Eduvia"
+  },
+  "footer": {
+    "brand": "eduvia",
+    "tagline": "Aplikacioni ku praktikon gjermanishten e folur me zë.",
+    "app": "Aplikacioni",
+    "eduvia": "Eduvia",
+    "legal": "Ligjore",
+    "talk": "Bisedë",
+    "practice": "Praktikë",
+    "words": "Fjalët",
+    "progress": "Progresi",
+    "exam": "Përgatitje për Prüfung",
+    "pricing": "Çmimet",
+    "guides": "Udhëzues",
+    "schools": "Për shkolla dhe mësues",
+    "about": "Për projektin",
+    "help": "Pyetje dhe mbështetje",
+    "privacy": "Privatësia",
+    "terms": "Kushtet",
+    "delete": "Fshi llogarinë",
+    "impressum": "Impressum",
+    "notices": "Licencat e komponentëve të palëve të treta",
+    "cookies": "Cookies",
+    "copy": "© 2026 Eduvia",
+    "langs": "UA · EN · DE · RU · TR · IT · SQ · PL · RO · SR"
+  },
+  "cta": {
+    "light": "Gjermanishtja jote.",
+    "bold": "Zëri yt.",
+    "text": "Biseda e parë është falas. Mjafton një telefon dhe pesë minuta.",
+    "appStore": "App Store",
+    "googlePlay": "Google Play"
+  },
+  "cookies": {
+    "title": "Ne përdorim cookies",
+    "text": "Ruajmë vetëm zgjedhjen tënde për cookies. Me pëlqimin tënd, Meta Pixel mat reklamat tona në Facebook dhe Instagram; të dhënat i merr Meta, edhe në SHBA. Refuzimi nuk ka asnjë pasojë dhe zgjedhjen mund ta ndryshosh kurdo në fund të faqes.",
+    "policy": "Politika e privatësisë",
+    "acceptAll": "Prano të gjitha",
+    "necessaryOnly": "Vetëm të domosdoshmet",
+    "configure": "Cilësimet",
+    "settingsTitle": "Cilësimet e cookies",
+    "necessary": "Të domosdoshme",
+    "necessaryDesc": "Zgjedhja jote për cookies, në hapësirën e shfletuesit. Gjithmonë aktive.",
+    "analytics": "Marketing (Meta Pixel)",
+    "analyticsDesc": "Mat si funksionojnë reklamat tona në Facebook dhe Instagram. Të dhënat i merr Meta, edhe në SHBA.",
+    "save": "Ruaj zgjedhjen",
+    "close": "Mbyll"
+  },
+  "formStates": {
+    "okEyebrow": "U dërgua",
+    "okTitle": "Faleminderit, mesazhi na erdhi",
+    "okText": "Do të përgjigjemi në emailin që dhe. Zakonisht kjo zgjat një deri në dy ditë.",
+    "okButton": "Te faqja kryesore",
+    "errEyebrow": "Dërgimi dështoi",
+    "errTitle": "Diçka shkoi keq",
+    "errText": "Kontrollo internetin dhe provo përsëri. Tekstin e mesazhit e ruajtëm në formular.",
+    "errButton": "Provo përsëri"
+  }
+}

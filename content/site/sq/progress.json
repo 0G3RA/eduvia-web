@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Progresi · Eduvia",
+  "eyebrow": "Progresi",
+  "titleLight": "Sheh progresin tënd",
+  "titleBold": "çdo javë",
+  "lead": "Niveli rritet nga bisedat, jo nga testet. Eduvia tregon si tingëllon, cilat gabime po zhduken dhe sa ke folur deri tani.",
+  "heroButton": "Shkarko Eduvia",
+  "heroNote": "Biseda e parë është falas",
+  "tab": {
+    "eyebrow": "Çfarë sheh në skedë",
+    "titleLight": "Një masë e vetme",
+    "titleBold": "në të gjitha ekranet",
+    "text": "Të gjitha shifrat llogariten nga bisedat e tua. Ndërro mes javës, muajit ose gjithë kohës.",
+    "t1": "Niveli",
+    "d1": "Nga A1 te C1 dhe përqindja deri te tjetri.",
+    "t2": "Si tingëllon",
+    "d2": "Gramatika, fjalori, rrjedhshmëria dhe të kuptuarit gjatë javës.",
+    "t3": "Kjo javë",
+    "d3": "Seria e ditëve, koha e bisedave dhe numri i bisedave.",
+    "t4": "Gabimet",
+    "d4": "Të renditura sipas rregullave, me trendin javë pas jave.",
+    "t5": "Fjalë dhe fraza",
+    "d5": "Sa ke në fjalor dhe sa ke mësuar.",
+    "t6": "Historiku i bisedave",
+    "d6": "Çdo analizë mund ta hapësh përsëri."
+  },
+  "errors": {
+    "eyebrow": "Gabimet",
+    "titleLight": "Të gjitha gabimet e tua",
+    "titleBold": "sipas rregullave",
+    "text": "Rasat, nyjet, rendi i fjalëve. Për çdo rregull sheh nëse gabimi është i ri, përsëritet apo po zhduket.",
+    "k1": "Kategoritë",
+    "v1": "rasat, foljet, nyjet dhe të tjera",
+    "k2": "Faqja e rregullit",
+    "v2": "shpjegimi dhe shembujt e tu",
+    "k3": "Trendi",
+    "v3": "sa herë në javë"
+  },
+  "plan": {
+    "eyebrow": "Plani i ditës",
+    "titleLight": "Hap aplikacionin",
+    "titleBold": "dhe di çfarë të bësh",
+    "text": "Në faqen kryesore të pret një plan i shkurtër: fjalë, ngrohje, fraza, praktikë dhe bisedë. Hapat shkojnë nga më e thjeshta te biseda.",
+    "k1": "Fjalët",
+    "v1": "kryesoret për sot",
+    "k2": "Pyetje të shpejta dhe Redemittel",
+    "v2": "ngrohje para bisedës",
+    "k3": "Praktikë dhe bisedë",
+    "v3": "pjesa kryesore e ditës"
+  }
+}

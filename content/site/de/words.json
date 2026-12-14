@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Wörter · Eduvia",
+  "eyebrow": "Wörter",
+  "titleLight": "Ein Wörterbuch",
+  "titleBold": "aus deinen Gesprächen",
+  "lead": "Hier sind die Wörter, die in deinen Gesprächen wirklich vorkamen. Mit Artikel, Formen und dem Satz, in dem du sie gehört hast.",
+  "heroButton": "Eduvia laden",
+  "heroNote": "Erstes Gespräch kostenlos",
+  "how": {
+    "eyebrow": "So funktioniert's",
+    "titleLight": "Vom Gespräch",
+    "titleBold": "ins Gedächtnis",
+    "t1": "Ein Wort taucht im Gespräch auf",
+    "d1": "Thorsten hat ein neues Wort benutzt oder es dir vorgeschlagen.",
+    "t2": "Du fügst es mit einem Tipp hinzu",
+    "d2": "Oder es kommt nach der Auswertung von selbst dazu.",
+    "t3": "Du wiederholst nach Plan",
+    "d3": "Die Karten kommen dann, wenn du das Wort langsam vergisst.",
+    "t4": "Du benutzt es wieder",
+    "d4": "Thorsten bringt das Wort in den nächsten Gesprächen zurück."
+  },
+  "page": {
+    "eyebrow": "Seite eines Wortes",
+    "titleLight": "Jedes Wort",
+    "titleBold": "mit allen Formen",
+    "text": "Ein Nomen hat Artikel, Plural und Fälle. Ein Verb hat drei Stammformen und die Konjugation. Alles kannst du dir anhören.",
+    "k1": "Nomen",
+    "v1": "Artikel, Plural, Fälle",
+    "k2": "Verben",
+    "v2": "Präsens, Präteritum, Perfekt",
+    "k3": "Beispiel",
+    "v3": "ein Satz aus deinem Gespräch"
+  },
+  "more": {
+    "eyebrow": "Was es im Tab noch gibt",
+    "titleLight": "Stapel, Artikel",
+    "titleBold": "und eigene Wörter",
+    "t1": "Stapel",
+    "d1": "Fertige Wortsammlungen nach Themen und Niveaus. Du fügst hinzu, was du brauchst.",
+    "t2": "Artikel",
+    "d2": "Eigenes Training für der, die, das mit Wörtern aus deinem Wörterbuch.",
+    "t3": "Eigene Wörter",
+    "d3": "Füg ein Wort von Hand hinzu, und Eduvia ergänzt Formen und Übersetzung selbst.",
+    "t4": "Wiederholung",
+    "d4": "Karteikarte, Auswahl aus Antworten oder Wort eintippen.",
+    "t5": "Für heute",
+    "d5": "Du siehst, wie viele Wörter auf die Wiederholung warten.",
+    "t6": "Suche",
+    "d6": "Finde jedes Wort in deinem Wörterbuch."
+  }
+}

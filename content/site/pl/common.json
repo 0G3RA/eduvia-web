@@ -1,0 +1,83 @@
+{
+  "skip": "Przejdź do treści",
+  "header": {
+    "navLabel": "Główna nawigacja",
+    "home": "Eduvia, strona główna",
+    "talk": "Rozmowa",
+    "practice": "Ćwiczenia",
+    "words": "Słówka",
+    "progress": "Postępy",
+    "exam": "Prüfung",
+    "guides": "Poradniki",
+    "pricing": "Cennik",
+    "langLabel": "Język strony",
+    "langCurrent": "Język strony: polski",
+    "download": "Pobierz",
+    "menu": "Menu"
+  },
+  "menu": {
+    "label": "Menu",
+    "close": "Zamknij menu",
+    "schools": "Dla szkół i nauczycieli",
+    "about": "O projekcie",
+    "help": "Pytania i pomoc",
+    "download": "Pobierz Eduvię"
+  },
+  "footer": {
+    "brand": "eduvia",
+    "tagline": "Aplikacja, w której ćwiczysz mówienie po niemiecku na głos.",
+    "app": "Aplikacja",
+    "eduvia": "Eduvia",
+    "legal": "Informacje prawne",
+    "talk": "Rozmowa",
+    "practice": "Ćwiczenia",
+    "words": "Słówka",
+    "progress": "Postępy",
+    "exam": "Przygotowanie do Prüfung",
+    "pricing": "Cennik",
+    "guides": "Poradniki",
+    "schools": "Dla szkół i nauczycieli",
+    "about": "O projekcie",
+    "help": "Pytania i pomoc",
+    "privacy": "Prywatność",
+    "terms": "Regulamin",
+    "delete": "Usuń konto",
+    "impressum": "Impressum",
+    "notices": "Licencje komponentów zewnętrznych",
+    "cookies": "Cookies",
+    "copy": "© 2026 Eduvia",
+    "langs": "UA · EN · DE · RU · TR · IT · SQ · PL · RO · SR"
+  },
+  "cta": {
+    "light": "Twój niemiecki.",
+    "bold": "Twój głos.",
+    "text": "Pierwsza rozmowa jest bezpłatna. Wystarczy telefon i pięć minut.",
+    "appStore": "App Store",
+    "googlePlay": "Google Play"
+  },
+  "cookies": {
+    "title": "Używamy cookies",
+    "text": "Zapisujemy tylko twój wybór dotyczący cookies. Za twoją zgodą Meta Pixel mierzy skuteczność naszych reklam na Facebooku i Instagramie; dane otrzymuje Meta, również w USA. Odmowa nie ma żadnych konsekwencji, a wybór możesz zmienić w każdej chwili na dole strony.",
+    "policy": "Polityka prywatności",
+    "acceptAll": "Akceptuj wszystkie",
+    "necessaryOnly": "Tylko niezbędne",
+    "configure": "Dostosuj",
+    "settingsTitle": "Ustawienia cookies",
+    "necessary": "Niezbędne",
+    "necessaryDesc": "Twój wybór dotyczący cookies, zapisany w przeglądarce. Zawsze włączone.",
+    "analytics": "Marketing (Meta Pixel)",
+    "analyticsDesc": "Mierzy skuteczność naszych reklam na Facebooku i Instagramie. Meta otrzymuje dane, również w USA.",
+    "save": "Zapisz wybór",
+    "close": "Zamknij"
+  },
+  "formStates": {
+    "okEyebrow": "Wysłano",
+    "okTitle": "Dziękujemy, wiadomość dotarła",
+    "okText": "Odpowiemy na podany e-mail. Zwykle trwa to dzień lub dwa.",
+    "okButton": "Na stronę główną",
+    "errEyebrow": "Nie udało się wysłać",
+    "errTitle": "Coś poszło nie tak",
+    "errText": "Sprawdź internet i spróbuj jeszcze raz. Treść wiadomości została w formularzu.",
+    "errButton": "Spróbuj ponownie"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "metaTitle": "Eduvia: Sprach-Tutor für Deutsch",
+  "hero": {
+    "eyebrow": "Gesprochenes Deutsch · A1–C1",
+    "titleLight": "Sprich Deutsch",
+    "titleBold": "schon heute",
+    "lead": "Du sprichst laut mit Thorsten, über alles Mögliche. Er korrigiert Fehler direkt im Gespräch, und neue Wörter landen von selbst in deinem Wörterbuch.",
+    "storeIn": "Laden im",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "qr": "QR-Code",
+    "qrTitle": "Oder richte die Handykamera darauf",
+    "qrText": "Erstes Gespräch kostenlos · Erklärungen in 10 Sprachen"
+  },
+  "stats": {
+    "n1": "50 Min.",
+    "t1": "ein Gespräch ohne Unterbrechung",
+    "n2": "200+",
+    "t2": "Situationen aus dem Alltag, von A1 bis C1",
+    "n3": "1000+",
+    "t3": "Redemittel für Gespräch und Prüfung",
+    "n4": "10",
+    "t4": "Sprachen, in denen Thorsten erklärt"
+  },
+  "cycle": {
+    "eyebrow": "So funktioniert's",
+    "title": "Jedes Gespräch macht das nächste besser",
+    "s1t": "Du sprichst",
+    "s1d": "Laut, wie am Telefon. Über jedes Thema oder nach einem Szenario.",
+    "s2t": "Du siehst den Fehler sofort",
+    "s2d": "Thorsten zeigt, wie es richtig heißt, und erklärt kurz die Regel.",
+    "s3t": "Du bekommst eine Auswertung",
+    "s3d": "Nach dem Gespräch: Bewertungen, alle Fehler und bessere Formulierungen.",
+    "s4t": "Wörter kommen ins Wörterbuch",
+    "s4d": "Neue Wörter aus dem Gespräch sind schon auf Karten, mit Formen und Beispiel.",
+    "s5t": "Schwächen kommen zurück",
+    "s5d": "Im nächsten Gespräch baut Thorsten ein, wo du Fehler machst."
+  },
+  "talk": {
+    "eyebrow": "Gespräch mit Thorsten",
+    "titleLight": "Ein Fehler?",
+    "titleBold": "Sofort korrigiert",
+    "text": "Thorsten wartet nicht bis zum Ende des Gesprächs. Du siehst, was falsch war, die richtige Variante und die Regel in einer Zeile. Dann sprichst du weiter.",
+    "r1n": "Schnelle Korrektur",
+    "r1v": "Fehler, richtig, Regel",
+    "r2n": "Klingt natürlicher",
+    "r2v": "wie Deutsche es sagen würden",
+    "r3n": "Neues Wort",
+    "r3v": "ein Tipp, und es ist im Wörterbuch",
+    "r4n": "Übersetzung und Tipp",
+    "r4v": "wenn du nicht weißt, was du sagen sollst",
+    "link": "Alles zum Gespräch"
+  },
+  "practice": {
+    "eyebrow": "Üben",
+    "titleLight": "Übe Gespräche",
+    "titleBold": "aus dem echten Leben",
+    "text": "Sechs Formate in einem Tab. Wähl, was du heute brauchst: frei sprechen oder den Arztbesuch proben.",
+    "c1t": "Rollenspiel",
+    "c1d": "Jobcenter, Arzt, Wohnungssuche. Erst hier, dann in echt.",
+    "c2t": "Bild beschreiben",
+    "c2d": "Dir fehlt ein Wort? Tippe aufs Foto, und es hilft dir.",
+    "c3t": "Gemeinsam planen",
+    "c3d": "Du schlägst vor, fragst nach, einigst dich. Satz für Satz.",
+    "f1t": "Freies Gespräch",
+    "f1d": "Über das Wochenende, die Arbeit oder Nachrichten. Ohne Plan und ohne Timer.",
+    "f2t": "Schnelle Fragen",
+    "f2d": "Ein kurzes Aufwärmen für ein paar Minuten, um ins Sprechen zu kommen.",
+    "f3t": "Redemittel",
+    "f3d": "Fertige Wendungen in Portionen: hören, nachsprechen, im Gespräch benutzen.",
+    "link": "Alle Formate zum Üben"
+  },
+  "exam": {
+    "eyebrow": "Prüfungsvorbereitung",
+    "titleLight": "Mündliche Prüfung",
+    "titleBold": "ohne Überraschungen",
+    "text": "Bild beschreiben, gemeinsam planen und über 1000 Redemittel. Du übst genau das, was du in der Prüfung sagen musst.",
+    "p1": "Bild beschreiben",
+    "p2": "Gemeinsam planen",
+    "p3": "Redemittel",
+    "button": "So bereitest du dich mit Eduvia vor"
+  },
+  "recap": {
+    "eyebrow": "Auswertung",
+    "titleLight": "Nach dem Gespräch",
+    "titleBold": "die ganze Auswertung",
+    "text": "Wie du klingst, in vier Bewertungen, jeder Fehler mit Erklärung und neue Wörter."
+  },
+  "words": {
+    "eyebrow": "Wörter",
+    "titleLight": "Wörter aus dem Gespräch",
+    "titleBold": "mit einem Tipp sichern",
+    "text": "Jedes Wort mit Artikel, Formen und dem Satz, in dem es vorkam. Danach Wiederholung nach Plan.",
+    "link": "So funktioniert das Wörterbuch"
+  },
+  "progress": {
+    "eyebrow": "Fortschritt und Tagesplan",
+    "titleLight": "Du siehst deinen Fortschritt",
+    "titleBold": "jede Woche",
+    "text": "Dein Niveau wächst durch Gespräche, nicht durch Tests. Auf der Startseite wartet jeden Tag ein kurzer Plan: Wörter, Aufwärmen, Wendungen und ein Gespräch.",
+    "m1t": "Niveau von A1 bis C1",
+    "m1d": "und wie viel bis zum nächsten fehlt",
+    "m2t": "So klingst du",
+    "m2d": "Grammatik, Wortschatz, Flüssigkeit, Verstehen",
+    "m3t": "Fehler nach Regeln",
+    "m3d": "du siehst, was verschwindet und was sich wiederholt",
+    "m4t": "Tage in Folge",
+    "m4d": "und wie viele Stunden du schon gesprochen hast",
+    "link": "Was der Fortschritt zeigt"
+  },
+  "founder": {
+    "photo": "Foto von Oleh",
+    "eyebrow": "Wer dahintersteckt",
+    "quote": "Im Kurs sollte ich mehr sprechen, aber ich hatte niemanden zum Reden. Deshalb habe ich Eduvia gebaut: zuerst für mich, jetzt nutzen sie meine Mitschüler und Lehrkräfte.",
+    "name": "Oleh, Entwickler von Eduvia",
+    "about": "lebt in Deutschland und bereitet sich selbst auf die Prüfung vor",
+    "link": "Über das Projekt"
+  },
+  "pricing": {
+    "eyebrow": "Preise",
+    "title": "Starte kostenlos",
+    "text": "Das erste Gespräch mit Thorsten und die Auswertung danach sind kostenlos. Dann entscheidest du, ob du Eduvia Pro brauchst.",
+    "free": {
+      "name": "Kostenlos",
+      "price": "0 €",
+      "sub": "ohne Karte und ohne Frist",
+      "f1": "Das erste Gespräch und seine Auswertung",
+      "f2": "Wörterbuch und Karten",
+      "f3": "Redemittel",
+      "f4": "Fortschritt und Gesprächsverlauf",
+      "button": "Download"
+    },
+    "annual": {
+      "name": "Pro jährlich",
+      "badge": "{trialDays} Tage kostenlos",
+      "price": "{annualTotal}",
+      "per": "pro Jahr",
+      "sub": "etwa {perMonth} pro Monat, {savePct} % günstiger",
+      "f1": "Alle Gespräche mit Thorsten bis 50 Min.",
+      "f2": "Rollenspiel, Bild beschreiben, Gemeinsam planen",
+      "f3": "Korrekturen und neue Wörter im Gespräch",
+      "f4": "Thorsten baut deine Schwachstellen ein",
+      "button": "Kostenlos testen"
+    },
+    "monthly": {
+      "name": "Pro monatlich",
+      "price": "{monthly}",
+      "per": "pro Monat",
+      "sub": "jederzeit kündbar",
+      "f1": "Alles aus Pro jährlich",
+      "f2": "Ohne Testzeitraum",
+      "button": "Tarife vergleichen"
+    },
+    "renewNote": "Das Abo verlängert sich automatisch, bis du es im App Store oder bei Google Play kündigst."
+  },
+  "reviews": {
+    "eyebrow": "Bewertungen",
+    "titleLight": "Was die sagen,",
+    "titleBold": "die schon sprechen",
+    "link": "Fragen und Antworten",
+    "quote": "[Zitat aus einer Bewertung. Zwei, drei Sätze in den Worten der Person.]",
+    "name": "[Name]",
+    "who": "[Niveau · wer das ist]",
+    "t1t": "Die Stimme wird nicht gespeichert",
+    "t1d": "Audio wird nur während des Gesprächs gebraucht.",
+    "t2t": "Keine Werbung",
+    "t2d": "Niemand verkauft deine Daten.",
+    "t3t": "Jederzeit kündbar",
+    "t3d": "In den Einstellungen von App Store oder Google Play."
+  }
+}

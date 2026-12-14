@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Întrebări și asistență · Eduvia",
+  "eyebrow": "Întrebări și asistență",
+  "titleLight": "Întrebări",
+  "titleBold": "și răspunsuri",
+  "lead": "Cele mai frecvente întrebări despre Eduvia. Dacă răspunsul nu e aici, scrie-ne mai jos.",
+  "faq": {
+    "title": "Despre aplicație",
+    "q1": "Cu ce e mai bun decât un chat obișnuit cu AI?",
+    "a1": "Eduvia îți arată greșeala chiar în conversație, adaugă cuvintele noi în vocabular și readuce punctele slabe în conversațiile următoare. Un chat nu face asta singur.",
+    "q2": "Ce e gratuit?",
+    "a2": "Prima conversație cu analiza, vocabularul cu cartonașe și Redemittel. Conversațiile de după le deblochează Eduvia Pro.",
+    "q3": "Am nevoie de microfon?",
+    "a3": "Da. Eduvia e făcută pentru conversație cu voce tare, așa că aplicația îți cere acces la microfon.",
+    "q4": "De la ce nivel pot începe?",
+    "a4": "De la orice nivel. În prima conversație Thorsten îți stabilește nivelul și apoi vorbește așa încât să-l înțelegi.",
+    "q5": "Te pregătește Eduvia pentru Prüfung?",
+    "a5": "Pentru proba orală, da: există Descrierea imaginii, Să planificăm împreună și Redemittel. Un mod de examen separat încă nu există.",
+    "q6": "În ce limbi sunt explicațiile?",
+    "a6": "În zece: ucraineană, engleză, germană, rusă, turcă, italiană, albaneză, poloneză, română și sârbă.",
+    "q7": "Cât durează o conversație?",
+    "a7": "Cât vrei, până la 50 de minute o dată.",
+    "q8": "Mi se stochează vocea?",
+    "a8": "Nu. Audio e folosit doar în timpul conversației. Se păstrează textul conversației, până îți ștergi contul.",
+    "q9": "Cum anulez abonamentul?",
+    "a9": "Din setările App Store sau Google Play. Ștergerea contului nu anulează abonamentul.",
+    "q10": "Cum îmi șterg contul?",
+    "a10": "În aplicație: Profil, apoi „Șterge contul”. Sau trimite o cerere de pe pagina „Șterge contul”."
+  },
+  "support": {
+    "eyebrow": "Asistență",
+    "titleLight": "N-ai găsit răspunsul?",
+    "titleBold": "Scrie-ne",
+    "text": "Răspunde chiar dezvoltatorul, de obicei în una-două zile. Scrie în oricare dintre cele zece limbi ale site-ului.",
+    "deleteLink": "Șterge contul"
+  },
+  "form": {
+    "name": "Nume (opțional)",
+    "email": "Email, ca să-ți putem răspunde",
+    "message": "Mesaj",
+    "send": "Trimite",
+    "note": "Numele, emailul și textul se păstrează 60 de zile, ca să-ți putem răspunde.",
+    "noteMore": "Adresa IP nu o stocăm. Detalii în secțiunea 3.10 a ",
+    "notePolicy": "Politicii de confidențialitate",
+    "controller": "Operator: Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland. Email: "
+  }
+}

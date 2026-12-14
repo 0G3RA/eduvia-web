@@ -1,0 +1,45 @@
+{
+  "metaTitle": "Për projektin · Eduvia",
+  "eyebrow": "Për projektin",
+  "titleLight": "Eduvia e bëri një nxënës",
+  "titleBold": "jo një korporatë",
+  "lead": "E shkruan një zhvillues i vetëm, që mëson vetë gjermanisht në Gjermani dhe përgatitet vetë për Prüfung.",
+  "photo": "Foto e Olegut",
+  "story": {
+    "eyebrow": "Historia",
+    "title": "Më thoshin të flisja më shumë. Nuk kisha me kë të flisja.",
+    "p1": "Jam Oleg, zhvillues nga Ukraina, jetoj në Gjermani. Në kurset e integrimit mësuesja përsëriste vazhdimisht: praktiko bisedën. Por nuk kisha me kë ta praktikoja.",
+    "p2": "Prandaj bëra për veten një bashkëbisedues. Ua tregova shokëve të kursit dhe mësuesve, dhe ata pyetën kur mund ta shkarkonin. Kështu lindi Eduvia.",
+    "link": "Ditari i zhvillimit në Threads"
+  },
+  "path": {
+    "eyebrow": "Rruga",
+    "titleLight": "Nga ideja",
+    "titleBold": "te versioni 2",
+    "t1": "Korrik 2026",
+    "d1": "Fillimi i zhvillimit. Bisedat e para me Thorsten.",
+    "t2": "Shtator 2026",
+    "d2": "Publikimi në App Store.",
+    "t3": "Tetor 2026",
+    "d3": "Publikimi në Google Play. Modeli ynë për gjetjen e gabimeve.",
+    "t4": "Dhjetor 2026",
+    "d4": "Versioni 2: dizajn i ri dhe formate praktike."
+  },
+  "values": {
+    "eyebrow": "Parimet",
+    "titleLight": "Si sillemi",
+    "titleBold": "me ty dhe të dhënat e tua",
+    "t1": "Zëri nuk ruhet",
+    "d1": "Audioja duhet vetëm për bisedën. Pas përpunimit fshihet.",
+    "t2": "Pa reklama",
+    "d2": "Eduvia jeton nga abonimet. Askush nuk i shet të dhënat e tua.",
+    "t3": "Çmim i ndershëm",
+    "d3": "Abonimi kushton aq sa duhet që të flasësh pothuajse pa kufizime.",
+    "t4": "Modeli ynë i gabimeve",
+    "d4": "Është trajnuar posaçërisht për gjermanishten, ndaj vëren atë që chat-et e përgjithshme e kapërcejnë.",
+    "t5": "Shpjegime në gjuhën tënde",
+    "d5": "10 gjuhë, mes tyre ukrainisht, anglisht dhe turqisht.",
+    "t6": "Komentet bëhen funksione",
+    "d6": "Versioni 2 u ndërtua nga kërkesat e mbi 200 njerëzve."
+  }
+}

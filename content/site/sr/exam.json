@@ -1,0 +1,55 @@
+{
+  "metaTitle": "Priprema za Prüfung · Eduvia",
+  "eyebrow": "Priprema za Prüfung",
+  "titleLight": "Usmeni deo",
+  "titleBold": "bez iznenađenja",
+  "lead": "Na ispitu moraš da govoriš naglas sa živim čovekom. U Eduvii vežbaš baš to: opisuješ fotografiju, dogovaraš se i odgovaraš na pitanja.",
+  "heroButton": "Preuzmi Eduviu",
+  "heroNote": "Prvi razgovor je besplatan",
+  "tasks": {
+    "eyebrow": "Šta možeš da vežbaš",
+    "titleLight": "Zadaci koji te čekaju",
+    "titleBold": "na usmenom delu",
+    "text": "Formati su napravljeni po tipičnim zadacima usmenog ispita iz nemačkog.",
+    "t1": "Priča o sebi",
+    "d1": "U slobodnom razgovoru i brzim pitanjima: ko si, odakle si, čime se baviš.",
+    "t2": "Opis slike",
+    "d2": "Prave fotografije, reči na dodir i razgovor sa Thorstenom o onome što vidiš.",
+    "t3": "Zajedničko planiranje",
+    "d3": "Planirajmo zajedno: predlažeš, reaguješ, dogovaraš se.",
+    "t4": "Redemittel",
+    "d4": "Gotove fraze za opis, mišljenje, slaganje i predlog.",
+    "t5": "Dijalozi iz života",
+    "d5": "Igra uloga: lekar, Jobcenter, stan, posao.",
+    "t6": "Analiza grešaka",
+    "d6": "Posle svakog razgovora vidiš šta da popraviš do ispita."
+  },
+  "bild": {
+    "eyebrow": "Opis slike",
+    "titleLight": "Ein Foto",
+    "titleBold": "beschreiben",
+    "text": "Prvo se pripremaš: dodiruješ predmete na fotografiji i skupljaš reči. Zatim opisuješ fotografiju Thorstenu i odgovaraš na njegova pitanja.",
+    "link": "Više o formatu"
+  },
+  "plan": {
+    "eyebrow": "Zajedničko planiranje",
+    "titleLight": "Gemeinsam",
+    "titleBold": "etwas planen",
+    "text": "Thorsten igra tvog partnera na ispitu. Planirate proslavu, putovanje ili poklon i morate da se dogovorite.",
+    "link": "Više o formatu"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Fraze kojima",
+    "titleBold": "počinje odgovor",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Više od 1000 fraza u porcijama, sa vežbom u razgovoru.",
+    "link": "Više o formatu"
+  },
+  "limits": {
+    "eyebrow": "Iskreno o granicama",
+    "title": "Šta Eduvia za sada nema",
+    "p1": "Posebnog režima ispita sa ocenom po skali ispita za sada nema.",
+    "p2": "Eduvia vežba usmeni deo. Pisanje, čitanje i slušanje spremaj posebno.",
+    "p3": "Eduvia nije povezana sa organizatorima ispita i ne garantuje rezultat. Daje vežbu koja obično nedostaje."
+  }
+}

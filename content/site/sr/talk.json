@@ -1,0 +1,74 @@
+{
+  "metaTitle": "Razgovor sa Thorstenom · Eduvia",
+  "hero": {
+    "eyebrow": "Razgovor sa Thorstenom",
+    "titleLight": "Govoriš naglas.",
+    "titleBold": "O čemu god",
+    "lead": "Kao poziv prijatelju koji govori nemački. Thorsten sluša, odgovara i prilagođava se tvom nivou od A1 do C1.",
+    "button": "Preuzmi Eduviu",
+    "note": "Prvi razgovor je besplatan"
+  },
+  "how": {
+    "eyebrow": "Kako teče razgovor",
+    "titleLight": "Sve da ne ćutiš",
+    "titleBold": "kad ti fale reči",
+    "text": "Razgovor traje do 50 minuta. Ako zapneš, pri ruci su prevod, nagoveštaj i sporiji tempo.",
+    "c1t": "Bez ruku ili dodirom",
+    "c1d": "Pričaj slobodno, kao telefonom, ili pritisni mikrofon kad želiš da odgovoriš.",
+    "c2t": "Ne prekida te",
+    "c2d": "Thorsten sačeka da završiš, čak i kad tražiš reč.",
+    "c3t": "Prevod jednim dodirom",
+    "c3d": "Nisi razumeo šta je rekao? Prevod se pojavi ispod replike.",
+    "c4t": "Nagoveštaj",
+    "c4d": "Ne znaš šta da odgovoriš? Thorsten predloži kako da počneš.",
+    "c5t": "Brzina govora",
+    "c5d": "Izaberi tempo u kom ti je prijatno da slušaš.",
+    "c6t": "Titlovi",
+    "c6d": "Svaka Thorstenova replika vidi se kao tekst. Reč možeš da dodirneš."
+  },
+  "fix": {
+    "eyebrow": "U trenutku greške",
+    "titleLight": "Greška?",
+    "titleBold": "Ispravljamo odmah",
+    "text": "Vidiš šta nije dobro rečeno, ispravnu varijantu i pravilo u jednom redu. Greška odmah ide u ponavljanje.",
+    "r1n": "Brza ispravka",
+    "r1v": "greška, ispravno, pravilo",
+    "r2n": "Zvuči prirodnije",
+    "r2v": "kako bi rekli Nemci",
+    "r3n": "Više nalaza",
+    "r3v": "listaš sve, ne samo prvi"
+  },
+  "words": {
+    "eyebrow": "Nove reči",
+    "titleLight": "Dodaj reči",
+    "titleBold": "iz razgovora dodirom",
+    "text": "Dodirni reč u Thorstenovoj replici. Videćeš prevod, član i oblike, a jednim dodirom reč je u tvom rečniku.",
+    "link": "Kako radi rečnik"
+  },
+  "recap": {
+    "eyebrow": "Posle razgovora",
+    "titleLight": "Posle razgovora",
+    "titleBold": "potpuna analiza",
+    "text": "Četiri ocene toga kako zvučiš, svaka greška sa objašnjenjem, bolje formulacije i nove reči. Analiza stiže za nekoliko sekundi.",
+    "r1n": "Kako zvučiš",
+    "r1v": "gramatika, rečnik, tečnost, razumevanje",
+    "r2n": "Greške",
+    "r2v": "sa pravilom i primerom",
+    "r3n": "Nove reči",
+    "r3v": "već u rečniku"
+  },
+  "next": {
+    "eyebrow": "Šta dalje",
+    "titleLight": "Slabo se vraća",
+    "titleBold": "u sledećem razgovoru",
+    "text": "Thorsten pamti gde grešiš i upliće te teme u nove razgovore, dok greška ne nestane.",
+    "s1t": "Greška u razgovoru",
+    "s1d": "Na primer, Dativ posle mit.",
+    "s2t": "Analiza i pravilo",
+    "s2d": "Vidiš kako je ispravno i zašto.",
+    "s3t": "Novi razgovor",
+    "s3d": "Thorsten postavlja pitanja gde će ti to pravilo trebati.",
+    "s4t": "Greška nestaje",
+    "s4d": "U napretku se vidi da se više ne ponavlja."
+  }
+}

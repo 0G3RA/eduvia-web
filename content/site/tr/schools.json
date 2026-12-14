@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Okullar ve öğretmenler için · Eduvia",
+  "eyebrow": "Okullar ve öğretmenler için",
+  "titleLight": "Dersler arasında",
+  "titleBold": "konuşma pratiği",
+  "lead": "Derste herkesin konuşmasına zaman yetmez. Eduvia ile öğrenciler evde konuşur ve derse açılmış olarak gelir.",
+  "gets": {
+    "eyebrow": "Öğrenciler ne kazanır",
+    "titleLight": "Haftada bir değil",
+    "titleBold": "her gün konuşurlar",
+    "t1": "Korkusuz konuşma",
+    "d1": "Thorsten'in önünde hata yapmak utanç verici değil. Sakince ve hemen düzeltir.",
+    "t2": "Ders kitabındaki konular",
+    "d2": "Hayattan rol oyunları: doktor, Jobcenter, konut, iş.",
+    "t3": "Sözlü bölüme hazırlık",
+    "d3": "Resim anlatma, birlikte planlama ve Redemittel.",
+    "t4": "Her sohbetten sonra analiz",
+    "d4": "Öğrenci hatalarını görür ve analizi öğretmene gösterebilir.",
+    "t5": "Ana dilde açıklamalar",
+    "d5": "10 dil, aralarında Ukraynaca, Türkçe ve Rusça.",
+    "t6": "Her seviye",
+    "d6": "A1'den C1'e. Thorsten kendisi uyum sağlar."
+  },
+  "how": {
+    "eyebrow": "Kursta nasıl işler",
+    "titleLight": "Ayar gerektirmeyen",
+    "titleBold": "üç adım",
+    "t1": "Öğrenciler uygulamayı kurar",
+    "d1": "iOS ya da Android. İlk sohbet ücretsiz.",
+    "t2": "Siz konuyu verirsiniz",
+    "d2": "Örneğin: “Evde Doktorda rol oyununu yapın”.",
+    "t3": "Derste konuşursunuz",
+    "d3": "Öğrenciler analizlerini ve hatalarıyla ilgili sorularını getirir."
+  },
+  "contact": {
+    "eyebrow": "İletişim",
+    "titleLight": "Bir grupla",
+    "titleBold": "denemek ister misiniz?",
+    "text": "Kaç öğrenciniz olduğunu yazın. Grup için bir promosyon kodu üzerinde anlaşalım ve öğrenciler için kısa bir kılavuz gönderelim."
+  },
+  "form": {
+    "school": "Okul ya da kurs",
+    "email": "E-posta",
+    "message": "Kaç öğrenciniz var ve hangi seviyede",
+    "send": "Gönder"
+  }
+}

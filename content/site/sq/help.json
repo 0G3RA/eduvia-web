@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Pyetje dhe mbështetje · Eduvia",
+  "eyebrow": "Pyetje dhe mbështetje",
+  "titleLight": "Pyetje",
+  "titleBold": "dhe përgjigje",
+  "lead": "Pyetjet më të shpeshta për Eduvia. Nëse përgjigjja nuk është këtu, na shkruaj më poshtë.",
+  "faq": {
+    "title": "Për aplikacionin",
+    "q1": "Pse është më mirë se një chat i zakonshëm me IA?",
+    "a1": "Eduvia të tregon gabimin menjëherë gjatë bisedës, i shton fjalët e reja në fjalor dhe i kthen pikat e dobëta në bisedat e radhës. Chat-i këtë nuk e bën vetë.",
+    "q2": "Çfarë është falas?",
+    "a2": "Biseda e parë me analizën, fjalori me kartat dhe Redemittel. Bisedat e mëtejshme i hap Eduvia Pro.",
+    "q3": "A duhet mikrofon?",
+    "a3": "Po. Eduvia është krijuar për bisedë me zë, ndaj aplikacioni do të kërkojë qasje te mikrofoni.",
+    "q4": "Nga cili nivel mund të filloj?",
+    "a4": "Nga çdo nivel. Në bisedën e parë Thorsten përcakton nivelin tënd dhe pastaj flet në mënyrë që ta kuptosh.",
+    "q5": "A përgatit Eduvia për Prüfung?",
+    "a5": "Për pjesën me gojë po: ka Përshkrimin e figurës, Planifikojmë bashkë dhe Redemittel. Modalitet të veçantë provimi ende nuk ka.",
+    "q6": "Në cilat gjuhë janë shpjegimet?",
+    "a6": "Në dhjetë: ukrainisht, anglisht, gjermanisht, rusisht, turqisht, italisht, shqip, polonisht, rumanisht dhe serbisht.",
+    "q7": "Sa zgjat një bisedë?",
+    "a7": "Sa të duash, deri në 50 minuta në një herë.",
+    "q8": "A ruhet zëri im?",
+    "a8": "Jo. Audioja përdoret vetëm gjatë bisedës. Ruhet teksti i bisedës, derisa ta fshish llogarinë.",
+    "q9": "Si anulohet abonimi?",
+    "a9": "Te cilësimet e App Store ose Google Play. Fshirja e llogarisë nuk e anulon abonimin.",
+    "q10": "Si fshihet llogaria?",
+    "a10": "Në aplikacion: Profili, pastaj «Fshi llogarinë». Ose dërgo një kërkesë nga faqja «Fshi llogarinë»."
+  },
+  "support": {
+    "eyebrow": "Mbështetje",
+    "titleLight": "Nuk e gjete përgjigjen?",
+    "titleBold": "Na shkruaj",
+    "text": "Përgjigjet vetë zhvilluesi, zakonisht brenda një deri në dy ditë. Shkruaj në cilëndo nga dhjetë gjuhët e faqes.",
+    "deleteLink": "Fshi llogarinë"
+  },
+  "form": {
+    "name": "Emri (opsional)",
+    "email": "Email, që të mund të përgjigjemi",
+    "message": "Mesazhi",
+    "send": "Dërgo",
+    "note": "Emri, emaili dhe teksti ruhen 60 ditë, që të mund të përgjigjemi.",
+    "noteMore": "Adresën IP nuk e ruajmë. Hollësitë në seksionin 3.10 të ",
+    "notePolicy": "Politikës së privatësisë",
+    "controller": "Përgjegjës: Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland. Email: "
+  }
+}

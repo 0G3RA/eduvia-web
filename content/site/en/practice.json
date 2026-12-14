@@ -1,0 +1,86 @@
+{
+  "metaTitle": "Practice · Eduvia",
+  "hero": {
+    "eyebrow": "Practice",
+    "titleLight": "Practice conversations",
+    "titleBold": "from real life",
+    "lead": "Six formats in one tab. Pick what you need today: a free chat, a rehearsal of your doctor's visit or learning ready-made phrases.",
+    "button": "Download Eduvia",
+    "note": "First conversation is free"
+  },
+  "formats": {
+    "eyebrow": "Formats",
+    "titleLight": "Speaking",
+    "titleBold": "and learning",
+    "text": "First come the formats where you talk with Thorsten. Then the ones where you prepare phrases for conversation.",
+    "c1t": "Free talk",
+    "c1d": "No plan and no timer, on any topic.",
+    "c2t": "Role play",
+    "c2d": "Real-life situations: Jobcenter, the doctor, renting.",
+    "c3t": "Let's plan together",
+    "c3d": "You and Thorsten agree on a plan, line by line.",
+    "c4t": "Describe a picture",
+    "c4d": "You say what you see in the photo.",
+    "c5t": "Quick questions",
+    "c5d": "A short warm-up to get you talking.",
+    "c6t": "Redemittel",
+    "c6d": "Ready-made phrases for conversations and the Prüfung."
+  },
+  "free": {
+    "eyebrow": "Free talk",
+    "titleLight": "About your weekend, work",
+    "titleBold": "or the news",
+    "text": "You start talking and Thorsten picks up the topic. This is where people spend the most time.",
+    "link": "All about the conversation"
+  },
+  "role": {
+    "eyebrow": "Role play",
+    "titleLight": "First here,",
+    "titleBold": "then for real",
+    "text": "An appointment at the Jobcenter, a flat viewing, a chat with a neighbor. Every situation has steps and a goal, and after each attempt you see a score.",
+    "r1n": "Topics",
+    "r1v": "housing, work, health, offices",
+    "r2n": "Steps",
+    "r2v": "you see what is still left to say",
+    "r3n": "Attempts",
+    "r3v": "try again and compare"
+  },
+  "plan": {
+    "eyebrow": "Let's plan together",
+    "titleLight": "You suggest, ask",
+    "titleBold": "and agree",
+    "text": "You and Thorsten plan a party or a trip. A question, a suggestion, an idea in return: just like in the Prüfung.",
+    "r1n": "Levels",
+    "r1v": "A2, B1 and B2",
+    "r2n": "Before the conversation",
+    "r2v": "the situation, the goal and useful phrases"
+  },
+  "bild": {
+    "eyebrow": "Describe a picture",
+    "titleLight": "Don't know a word?",
+    "titleBold": "Tap the photo",
+    "text": "Real photos from everyday life: a checkout, a station, a kitchen. Tap an object and see the word with its article. Then describe it all to Thorsten.",
+    "r1n": "Spots on the photo",
+    "r1v": "word, article, plural",
+    "r2n": "Conversation",
+    "r2v": "Thorsten asks, you describe"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Over 1000",
+    "titleBold": "Redemittel",
+    "text": "Phrases come in small batches. You listen, repeat and use them right away in a short conversation. Older phrases come back for review.",
+    "r1n": "Topics",
+    "r1v": "describing a photo, opinion, suggestion, agreement",
+    "r2n": "Training",
+    "r2v": "with a focus on speaking",
+    "r3n": "My phrases",
+    "r3v": "save the ones you need"
+  },
+  "warm": {
+    "eyebrow": "Quick questions",
+    "titleLight": "A warm-up",
+    "titleBold": "for a few minutes",
+    "text": "Thorsten asks short questions one after another, and you answer out loud. A good way to get talking before a longer conversation."
+  }
+}

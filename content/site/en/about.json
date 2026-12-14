@@ -1,0 +1,45 @@
+{
+  "metaTitle": "About · Eduvia",
+  "eyebrow": "About",
+  "titleLight": "Eduvia was made by a learner",
+  "titleBold": "not a corporation",
+  "lead": "It is built by one developer who is learning German in Germany and preparing for the Prüfung himself.",
+  "photo": "Photo of Oleh",
+  "story": {
+    "eyebrow": "The story",
+    "title": "I was told to speak more. I had no one to speak with.",
+    "p1": "I'm Oleh, a developer from Ukraine living in Germany. In my integration course, the teacher kept saying: practice speaking. But there was no one to practice with.",
+    "p2": "So I built myself someone to talk to. I showed it to my classmates and teachers, and they asked when they could download it. That is how Eduvia began.",
+    "link": "Development diary on Threads"
+  },
+  "path": {
+    "eyebrow": "The journey",
+    "titleLight": "From an idea",
+    "titleBold": "to version 2",
+    "t1": "July 2026",
+    "d1": "Development starts. The first conversations with Thorsten.",
+    "t2": "September 2026",
+    "d2": "Release on the App Store.",
+    "t3": "October 2026",
+    "d3": "Release on Google Play. Our own mistake detection model.",
+    "t4": "December 2026",
+    "d4": "Version 2: a new design and practice formats."
+  },
+  "values": {
+    "eyebrow": "Principles",
+    "titleLight": "How we treat",
+    "titleBold": "you and your data",
+    "t1": "Your voice isn't stored",
+    "d1": "Audio is needed only for the conversation. It is deleted after processing.",
+    "t2": "No ads",
+    "d2": "Eduvia lives on subscriptions. Nobody sells your data.",
+    "t3": "A fair price",
+    "d3": "The subscription costs exactly enough to let you talk almost without limits.",
+    "t4": "Our own mistake model",
+    "d4": "It is trained specifically on German, so it notices what general chats miss.",
+    "t5": "Explanations in your language",
+    "d5": "10 languages, including Ukrainian, English and Turkish.",
+    "t6": "Feedback becomes features",
+    "d6": "Version 2 was built from the requests of over 200 people."
+  }
+}

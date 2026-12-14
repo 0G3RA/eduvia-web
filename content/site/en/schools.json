@@ -1,0 +1,47 @@
+{
+  "metaTitle": "For schools and teachers · Eduvia",
+  "eyebrow": "For schools and teachers",
+  "titleLight": "Speaking practice",
+  "titleBold": "between lessons",
+  "lead": "There is never enough time in class for everyone to speak. With Eduvia, students talk at home and come to class already warmed up.",
+  "gets": {
+    "eyebrow": "What students get",
+    "titleLight": "They speak every day",
+    "titleBold": "not once a week",
+    "t1": "Speaking without fear",
+    "d1": "Making mistakes in front of Thorsten is nothing to be ashamed of. He corrects calmly and right away.",
+    "t2": "Topics from the textbook",
+    "d2": "Real-life role plays: the doctor, Jobcenter, housing, work.",
+    "t3": "Prep for the speaking part",
+    "d3": "Describing a picture, planning together and Redemittel.",
+    "t4": "A breakdown after every conversation",
+    "d4": "Students see their mistakes and can show the breakdown to their teacher.",
+    "t5": "Explanations in their own language",
+    "d5": "10 languages, including Ukrainian, Turkish and Russian.",
+    "t6": "Any level",
+    "d6": "From A1 to C1. Thorsten adapts on his own."
+  },
+  "how": {
+    "eyebrow": "How it works in a course",
+    "titleLight": "Three steps",
+    "titleBold": "no setup",
+    "t1": "Students install the app",
+    "d1": "iOS or Android. The first conversation is free.",
+    "t2": "You set the topic",
+    "d2": "For example: “At home, do the At the doctor role play.”",
+    "t3": "You discuss it in class",
+    "d3": "Students bring their breakdown and questions about their mistakes."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "titleLight": "Want to try it",
+    "titleBold": "with your group?",
+    "text": "Tell us how many students you have. We will agree on a promo code for the group and send a short guide for your students."
+  },
+  "form": {
+    "school": "School or course",
+    "email": "Email",
+    "message": "How many students you have and their level",
+    "send": "Send"
+  }
+}

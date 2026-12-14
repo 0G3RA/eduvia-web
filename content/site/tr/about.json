@@ -1,0 +1,45 @@
+{
+  "metaTitle": "Proje hakkında · Eduvia",
+  "eyebrow": "Proje hakkında",
+  "titleLight": "Eduvia'yı bir öğrenci yaptı",
+  "titleBold": "bir şirket değil",
+  "lead": "Onu, Almanya'da Almanca öğrenen ve kendisi de Prüfung'a hazırlanan tek bir geliştirici yazıyor.",
+  "photo": "Oleh'in fotoğrafı",
+  "story": {
+    "eyebrow": "Hikâye",
+    "title": "Daha çok konuşmamı söylüyorlardı. Konuşacak kimse yoktu.",
+    "p1": "Ben Oleh, Ukraynalı bir geliştiriciyim ve Almanya'da yaşıyorum. Entegrasyon kursunda öğretmenim sürekli tekrarlıyordu: konuşma pratiği yap. Ama pratik yapacak kimse yoktu.",
+    "p2": "Bu yüzden kendime bir sohbet partneri yaptım. Sınıf arkadaşlarıma ve öğretmenlere gösterdim, ne zaman indirebileceklerini sordular. Eduvia böyle doğdu.",
+    "link": "Threads'te geliştirme günlüğü"
+  },
+  "path": {
+    "eyebrow": "Yolculuk",
+    "titleLight": "Fikirden",
+    "titleBold": "2. sürüme",
+    "t1": "Temmuz 2026",
+    "d1": "Geliştirmenin başlangıcı. Thorsten ile ilk sohbetler.",
+    "t2": "Eylül 2026",
+    "d2": "App Store'da yayın.",
+    "t3": "Ekim 2026",
+    "d3": "Google Play'de yayın. Kendi hata bulma modelimiz.",
+    "t4": "Aralık 2026",
+    "d4": "2. sürüm: yeni tasarım ve pratik formatları."
+  },
+  "values": {
+    "eyebrow": "İlkeler",
+    "titleLight": "Sana ve verilerine",
+    "titleBold": "nasıl yaklaşıyoruz",
+    "t1": "Ses kaydedilmez",
+    "d1": "Ses yalnızca sohbet için gerekir. İşlendikten sonra silinir.",
+    "t2": "Reklam yok",
+    "d2": "Eduvia aboneliklerle ayakta duruyor. Verilerini kimse satmaz.",
+    "t3": "Dürüst fiyat",
+    "d3": "Abonelik, neredeyse sınırsız konuşabilmen için tam gerektiği kadar.",
+    "t4": "Kendi hata modelimiz",
+    "d4": "Özellikle Almanca üzerine eğitildi, bu yüzden genel sohbet botlarının kaçırdıklarını fark eder.",
+    "t5": "Kendi dilinde açıklamalar",
+    "d5": "10 dil, aralarında Ukraynaca, İngilizce ve Türkçe.",
+    "t6": "Geri bildirimler özelliğe dönüşür",
+    "d6": "2. sürüm 200'den fazla kişinin isteğinden oluştu."
+  }
+}

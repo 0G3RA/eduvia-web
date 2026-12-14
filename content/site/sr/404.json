@@ -1,0 +1,22 @@
+{
+  "metaTitle": "Stranica nije pronađena · Eduvia",
+  "metaDescription": "Ova stranica ne postoji. Vrati se na početnu Eduvie ili izaberi kuda dalje.",
+  "code": "404",
+  "titleLight": "Greška?",
+  "titleBold": "Ispravljamo odmah",
+  "text": "Ova stranica ne postoji. Vrati se na početnu ili izaberi kuda dalje.",
+  "home": "Na početnu",
+  "cardLabel": "Ispravka",
+  "cardTitle": "Adresa · takva stranica ne postoji",
+  "openedLabel": "Otvoreno",
+  "openedHost": "geteduvia.com/",
+  "openedPath": "ova-stranica",
+  "rightLabel": "Ispravno",
+  "rightHost": "geteduvia.com",
+  "ruleLabel": "Pravilo",
+  "ruleText": "Stranica je premeštena ili je u adresi greška u kucanju. Dešava se čak i na C1.",
+  "practice": "Vežba",
+  "guides": "Vodiči",
+  "pricing": "Cene",
+  "help": "Podrška"
+}

@@ -1,0 +1,82 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Guides",
+    "titleLight": "Guides to speaking",
+    "titleBold": "and the Prüfung",
+    "lead": "Short breakdowns of speaking exam tasks and real-life situations. Each one comes with practice in Eduvia."
+  },
+  "filters": {
+    "all": "All",
+    "bild": "Describing a picture",
+    "plan": "Planning",
+    "self": "About yourself",
+    "rede": "Redemittel",
+    "situations": "Situations",
+    "mistakes": "Mistakes"
+  },
+  "cards": {
+    "c1": {
+      "href": "bild-beschreiben/",
+      "topic": "Describing a picture",
+      "level": "B1",
+      "title": "Bild beschreiben: how to describe a photo in the speaking exam",
+      "text": "How to start, which phrases to use and how to finish with your own opinion."
+    },
+    "c2": {
+      "href": "#",
+      "topic": "Planning",
+      "level": "B1",
+      "title": "Gemeinsam etwas planen: how to reach an agreement with your partner",
+      "text": "Suggestion, reaction, counter-idea. Phrases for every step."
+    },
+    "c3": {
+      "href": "#",
+      "topic": "About yourself",
+      "level": "A2",
+      "title": "How to talk about yourself in German",
+      "text": "Name, where you're from, work, family, plans. A short answer plan."
+    },
+    "c4": {
+      "href": "#",
+      "topic": "Redemittel",
+      "level": "B1",
+      "title": "Redemittel for giving your opinion and disagreeing",
+      "text": "Phrases for your position, agreement and polite disagreement."
+    },
+    "c5": {
+      "href": "beim-arzt/",
+      "topic": "Situations",
+      "level": "A2",
+      "title": "At the doctor: what to say and what to ask",
+      "text": "Symptoms, how long it has lasted, medication and the next Termin."
+    },
+    "c6": {
+      "href": "#",
+      "topic": "Situations",
+      "level": "A2",
+      "title": "An appointment at the Jobcenter: the conversation step by step",
+      "text": "How to explain why you came and understand the answer."
+    },
+    "c7": {
+      "href": "#",
+      "topic": "Mistakes",
+      "level": "A2",
+      "title": "Dativ after mit: why it trips people up most",
+      "text": "The rule in one line and examples from conversations."
+    },
+    "c8": {
+      "href": "#",
+      "topic": "Situations",
+      "level": "B1",
+      "title": "Flat viewing: questions for the landlord",
+      "text": "Miete, Nebenkosten, Kaution. What to ask before you sign."
+    },
+    "c9": {
+      "href": "../compare/",
+      "topic": "Comparison",
+      "title": "Eduvia or ChatGPT for spoken German",
+      "text": "What each one can do and which suits whom."
+    }
+  }
+}

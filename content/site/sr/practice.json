@@ -1,0 +1,86 @@
+{
+  "metaTitle": "Vežba · Eduvia",
+  "hero": {
+    "eyebrow": "Vežba",
+    "titleLight": "Uvežbaj razgovore",
+    "titleBold": "iz stvarnog života",
+    "lead": "Šest formata na jednoj kartici. Biraj šta ti danas treba: slobodno da pričaš, uvežbaš posetu lekaru ili naučiš gotove fraze.",
+    "button": "Preuzmi Eduviu",
+    "note": "Prvi razgovor je besplatan"
+  },
+  "formats": {
+    "eyebrow": "Formati",
+    "titleLight": "Razgovor",
+    "titleBold": "i učenje",
+    "text": "Prvo idu formati u kojima pričaš sa Thorstenom. Zatim oni u kojima spremaš fraze za razgovor.",
+    "c1t": "Slobodan razgovor",
+    "c1d": "Bez plana i tajmera, o bilo kojoj temi.",
+    "c2t": "Igra uloga",
+    "c2d": "Situacije iz života: Jobcenter, lekar, stan.",
+    "c3t": "Planirajmo zajedno",
+    "c3d": "Dogovaraš se sa Thorstenom replika po replika.",
+    "c4t": "Opiši sliku",
+    "c4d": "Pričaš šta vidiš na fotografiji.",
+    "c5t": "Brza pitanja",
+    "c5d": "Kratko zagrevanje, da se razgovoriš.",
+    "c6t": "Redemittel",
+    "c6d": "Gotove fraze za razgovor i Prüfung."
+  },
+  "free": {
+    "eyebrow": "Slobodan razgovor",
+    "titleLight": "O vikendu, poslu",
+    "titleBold": "ili vestima",
+    "text": "Počneš da pričaš, a Thorsten prihvati temu. Upravo ovde ljudi provode najviše vremena.",
+    "link": "Sve o razgovoru"
+  },
+  "role": {
+    "eyebrow": "Igra uloga",
+    "titleLight": "Prvo ovde,",
+    "titleBold": "pa onda uživo",
+    "text": "Termin u Jobcenteru, razgledanje stana, razgovor sa komšijom. Svaka situacija ima korake i cilj, a posle pokušaja vidiš ocenu.",
+    "r1n": "Teme",
+    "r1v": "stanovanje, posao, zdravlje, ustanove",
+    "r2n": "Koraci",
+    "r2v": "vidi se šta još treba reći",
+    "r3n": "Pokušaji",
+    "r3v": "možeš ponovo i da uporediš"
+  },
+  "plan": {
+    "eyebrow": "Planirajmo zajedno",
+    "titleLight": "Predlažeš, pitaš,",
+    "titleBold": "dogovaraš se",
+    "text": "Ti i Thorsten planirate proslavu ili putovanje. Pitanje, predlog, ideja kao odgovor: baš kao na Prüfungu.",
+    "r1n": "Nivoi",
+    "r1v": "A2, B1 i B2",
+    "r2n": "Pre razgovora",
+    "r2v": "situacija, cilj i korisne fraze"
+  },
+  "bild": {
+    "eyebrow": "Opiši sliku",
+    "titleLight": "Ne znaš reč?",
+    "titleBold": "Dodirni fotografiju",
+    "text": "Prave fotografije iz života: kasa, stanica, kuhinja. Dodirneš predmet i vidiš reč sa članom. Zatim sve opišeš Thorstenu.",
+    "r1n": "Tačke na fotografiji",
+    "r1v": "reč, član, množina",
+    "r2n": "Razgovor",
+    "r2v": "Thorsten pita, ti opisuješ"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Više od 1000",
+    "titleBold": "Redemittel",
+    "text": "Fraze stižu u porcijama. Slušaš, ponavljaš i odmah koristiš u kratkom razgovoru. Stare fraze se vraćaju na ponavljanje.",
+    "r1n": "Teme",
+    "r1v": "opis fotografije, mišljenje, predlog, slaganje",
+    "r2n": "Vežba",
+    "r2v": "sa naglaskom na razgovor",
+    "r3n": "Moje fraze",
+    "r3v": "čuvaj one koje tebi trebaju"
+  },
+  "warm": {
+    "eyebrow": "Brza pitanja",
+    "titleLight": "Zagrevanje",
+    "titleBold": "od par minuta",
+    "text": "Thorsten postavlja kratka pitanja jedno za drugim, a ti odgovaraš naglas. Dobro je da se razgovoriš pre dužeg razgovora."
+  }
+}

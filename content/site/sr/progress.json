@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Napredak · Eduvia",
+  "eyebrow": "Napredak",
+  "titleLight": "Vidiš svoj napredak",
+  "titleBold": "svake nedelje",
+  "lead": "Nivo raste iz razgovora, a ne iz testova. Eduvia pokazuje kako zvučiš, koje greške nestaju i koliko si već ispričao.",
+  "heroButton": "Preuzmi Eduviu",
+  "heroNote": "Prvi razgovor je besplatan",
+  "tab": {
+    "eyebrow": "Šta se vidi na kartici",
+    "titleLight": "Jedna mera",
+    "titleBold": "na svim ekranima",
+    "text": "Svi brojevi se računaju iz tvojih razgovora. Biraj nedelju, mesec ili sve vreme.",
+    "t1": "Nivo",
+    "d1": "Od A1 do C1 i procenat do sledećeg.",
+    "t2": "Kako zvučiš",
+    "d2": "Gramatika, rečnik, tečnost i razumevanje za nedelju.",
+    "t3": "Ova nedelja",
+    "d3": "Niz dana, vreme razgovora i broj razgovora.",
+    "t4": "Greške",
+    "d4": "Složene po pravilima, sa trendom po nedeljama.",
+    "t5": "Reči i fraze",
+    "d5": "Koliko ih je već u rečniku i koliko si naučio.",
+    "t6": "Istorija razgovora",
+    "d6": "Svaku analizu možeš ponovo da otvoriš."
+  },
+  "errors": {
+    "eyebrow": "Greške",
+    "titleLight": "Sve tvoje greške",
+    "titleBold": "po pravilima",
+    "text": "Padeži, članovi, red reči. Za svako pravilo se vidi da li je greška nova, ponavlja se ili već nestaje.",
+    "k1": "Kategorije",
+    "v1": "padeži, glagoli, članovi i drugo",
+    "k2": "Stranica pravila",
+    "v2": "objašnjenje i tvoji primeri",
+    "k3": "Trend",
+    "v3": "koliko puta nedeljno"
+  },
+  "plan": {
+    "eyebrow": "Plan za dan",
+    "titleLight": "Otvoriš aplikaciju",
+    "titleBold": "i znaš šta da radiš",
+    "text": "Na početnoj te čeka kratak plan: reči, zagrevanje, fraze, vežba i razgovor. Koraci idu od jednostavnog ka razgovoru.",
+    "k1": "Reči",
+    "v1": "ključne za danas",
+    "k2": "Brza pitanja i Redemittel",
+    "v2": "zagrevanje pre razgovora",
+    "k3": "Vežba i razgovor",
+    "v3": "glavni deo dana"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "titleLight": "Ratgeber für Gespräch",
+    "titleBold": "und Prüfung",
+    "lead": "Kurze Erklärungen zu Aufgaben aus dem mündlichen Teil und zu Situationen aus dem Alltag. Zu jeder gibt es Übungen in Eduvia."
+  },
+  "filters": {
+    "all": "Alle",
+    "bild": "Bild beschreiben",
+    "plan": "Planen",
+    "self": "Über sich",
+    "rede": "Redemittel",
+    "situations": "Situationen",
+    "mistakes": "Fehler"
+  },
+  "cards": {
+    "c1": {
+      "href": "bild-beschreiben/",
+      "topic": "Bild beschreiben",
+      "level": "B1",
+      "title": "Bild beschreiben: So beschreibst du ein Foto in der Prüfung",
+      "text": "Womit du anfängst, welche Wendungen du nimmst und wie du mit deiner Meinung endest."
+    },
+    "c2": {
+      "href": "#",
+      "topic": "Planen",
+      "level": "B1",
+      "title": "Gemeinsam etwas planen: So einigst du dich mit dem Partner",
+      "text": "Vorschlag, Reaktion, Gegenidee. Wendungen für jeden Schritt."
+    },
+    "c3": {
+      "href": "#",
+      "topic": "Über sich",
+      "level": "A2",
+      "title": "So erzählst du auf Deutsch über dich",
+      "text": "Name, Herkunft, Arbeit, Familie, Pläne. Ein kurzer Plan für die Antwort."
+    },
+    "c4": {
+      "href": "#",
+      "topic": "Redemittel",
+      "level": "B1",
+      "title": "Redemittel für die eigene Meinung und Widerspruch",
+      "text": "Wendungen für deine Position, Zustimmung und höflichen Widerspruch."
+    },
+    "c5": {
+      "href": "beim-arzt/",
+      "topic": "Situationen",
+      "level": "A2",
+      "title": "Beim Arzt: Was du sagst und was du fragst",
+      "text": "Symptome, wie lange es schon dauert, Medikamente und der nächste Termin."
+    },
+    "c6": {
+      "href": "#",
+      "topic": "Situationen",
+      "level": "A2",
+      "title": "Termin im Jobcenter: das Gespräch Schritt für Schritt",
+      "text": "Wie du erklärst, warum du da bist, und die Antwort verstehst."
+    },
+    "c7": {
+      "href": "#",
+      "topic": "Fehler",
+      "level": "A2",
+      "title": "Dativ nach mit: Warum hier die meisten Fehler passieren",
+      "text": "Die Regel in einer Zeile und Beispiele aus Gesprächen."
+    },
+    "c8": {
+      "href": "#",
+      "topic": "Situationen",
+      "level": "B1",
+      "title": "Wohnungsbesichtigung: Fragen an den Vermieter",
+      "text": "Miete, Nebenkosten, Kaution. Was du vor der Unterschrift fragst."
+    },
+    "c9": {
+      "href": "../compare/",
+      "topic": "Vergleich",
+      "title": "Eduvia oder ChatGPT für gesprochenes Deutsch",
+      "text": "Was beide können und was zu wem passt."
+    }
+  }
+}

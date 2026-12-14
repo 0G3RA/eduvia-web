@@ -1,0 +1,86 @@
+{
+  "metaTitle": "Üben · Eduvia",
+  "hero": {
+    "eyebrow": "Üben",
+    "titleLight": "Übe Gespräche",
+    "titleBold": "aus dem echten Leben",
+    "lead": "Sechs Formate in einem Tab. Wähl, was du heute brauchst: frei sprechen, den Arztbesuch proben oder fertige Wendungen lernen.",
+    "button": "Eduvia laden",
+    "note": "Erstes Gespräch kostenlos"
+  },
+  "formats": {
+    "eyebrow": "Formate",
+    "titleLight": "Sprechen",
+    "titleBold": "und Lernen",
+    "text": "Zuerst kommen die Formate, in denen du mit Thorsten sprichst. Danach die, in denen du Wendungen für das Gespräch vorbereitest.",
+    "c1t": "Freies Gespräch",
+    "c1d": "Ohne Plan und Timer, über jedes Thema.",
+    "c2t": "Rollenspiel",
+    "c2d": "Situationen aus dem Alltag: Jobcenter, Arzt, Wohnung.",
+    "c3t": "Gemeinsam planen",
+    "c3d": "Du einigst dich mit Thorsten, Satz für Satz.",
+    "c4t": "Bild beschreiben",
+    "c4d": "Du erzählst, was du auf dem Foto siehst.",
+    "c5t": "Schnelle Fragen",
+    "c5d": "Ein kurzes Aufwärmen, um ins Sprechen zu kommen.",
+    "c6t": "Redemittel",
+    "c6d": "Fertige Wendungen für Gespräch und Prüfung."
+  },
+  "free": {
+    "eyebrow": "Freies Gespräch",
+    "titleLight": "Über Wochenende, Arbeit",
+    "titleBold": "oder Nachrichten",
+    "text": "Du fängst an zu sprechen, und Thorsten greift das Thema auf. Hier verbringen die Leute die meiste Zeit.",
+    "link": "Alles zum Gespräch"
+  },
+  "role": {
+    "eyebrow": "Rollenspiel",
+    "titleLight": "Erst hier,",
+    "titleBold": "dann in echt",
+    "text": "Termin im Jobcenter, Wohnungsbesichtigung, Gespräch mit dem Nachbarn. Jede Situation hat Schritte und ein Ziel, und nach dem Versuch siehst du eine Bewertung.",
+    "r1n": "Themen",
+    "r1v": "Wohnen, Arbeit, Gesundheit, Ämter",
+    "r2n": "Schritte",
+    "r2v": "du siehst, was du noch sagen musst",
+    "r3n": "Versuche",
+    "r3v": "noch einmal spielen und vergleichen"
+  },
+  "plan": {
+    "eyebrow": "Gemeinsam planen",
+    "titleLight": "Du schlägst vor, fragst,",
+    "titleBold": "einigst dich",
+    "text": "Du und Thorsten plant ein Fest oder eine Reise. Frage, Vorschlag, eine Idee als Antwort: genau so wie in der Prüfung.",
+    "r1n": "Niveaus",
+    "r1v": "A2, B1 und B2",
+    "r2n": "Vor dem Gespräch",
+    "r2v": "Situation, Ziel und nützliche Wendungen"
+  },
+  "bild": {
+    "eyebrow": "Bild beschreiben",
+    "titleLight": "Dir fehlt ein Wort?",
+    "titleBold": "Tippe aufs Foto",
+    "text": "Echte Fotos aus dem Alltag: Kasse, Bahnhof, Küche. Du tippst auf einen Gegenstand und siehst das Wort mit Artikel. Dann beschreibst du Thorsten alles.",
+    "r1n": "Punkte auf dem Foto",
+    "r1v": "Wort, Artikel, Plural",
+    "r2n": "Gespräch",
+    "r2v": "Thorsten fragt, du beschreibst"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Über 1000",
+    "titleBold": "Redemittel",
+    "text": "Die Wendungen kommen in Portionen. Du hörst zu, sprichst nach und benutzt sie gleich in einem kurzen Gespräch. Alte Wendungen kommen zur Wiederholung zurück.",
+    "r1n": "Themen",
+    "r1v": "Foto beschreiben, Meinung, Vorschlag, Zustimmung",
+    "r2n": "Training",
+    "r2v": "mit Schwerpunkt auf dem Sprechen",
+    "r3n": "Meine Wendungen",
+    "r3v": "speichere die, die du brauchst"
+  },
+  "warm": {
+    "eyebrow": "Schnelle Fragen",
+    "titleLight": "Aufwärmen",
+    "titleBold": "für ein paar Minuten",
+    "text": "Thorsten stellt kurze Fragen, eine nach der anderen, und du antwortest laut. Gut, um vor einem langen Gespräch ins Sprechen zu kommen."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "metaTitle": "Sayfa bulunamadı · Eduvia",
+  "metaDescription": "Bu sayfa yok. Eduvia ana sayfasına dön ya da nereye gideceğini seç.",
+  "code": "404",
+  "titleLight": "Hata mı?",
+  "titleBold": "Hemen düzeltiriz",
+  "text": "Bu sayfa yok. Ana sayfaya dön ya da nereye gideceğini seç.",
+  "home": "Ana sayfaya",
+  "cardLabel": "Düzeltme",
+  "cardTitle": "Adres · böyle bir sayfa yok",
+  "openedLabel": "Açılan",
+  "openedHost": "geteduvia.com/",
+  "openedPath": "bu-sayfa",
+  "rightLabel": "Doğrusu",
+  "rightHost": "geteduvia.com",
+  "ruleLabel": "Kural",
+  "ruleText": "Sayfa taşındı ya da adreste yazım hatası var. C1'de bile olur.",
+  "practice": "Pratik",
+  "guides": "Rehberler",
+  "pricing": "Fiyatlar",
+  "help": "Destek"
+}

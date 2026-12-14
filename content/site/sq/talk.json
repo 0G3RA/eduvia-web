@@ -1,0 +1,74 @@
+{
+  "metaTitle": "Bisedë me Thorsten · Eduvia",
+  "hero": {
+    "eyebrow": "Bisedë me Thorsten",
+    "titleLight": "Flet me zë.",
+    "titleBold": "Për çfarëdo",
+    "lead": "Si një telefonatë me një mik që flet gjermanisht. Thorsten dëgjon, përgjigjet dhe përshtatet me nivelin tënd, nga A1 te C1.",
+    "button": "Shkarko Eduvia",
+    "note": "Biseda e parë është falas"
+  },
+  "how": {
+    "eyebrow": "Si shkon biseda",
+    "titleLight": "Gjithçka që të mos heshtësh",
+    "titleBold": "kur të mungojnë fjalët",
+    "text": "Biseda zgjat deri në 50 minuta. Nëse ngec, ke në dorë përkthimin, ndihmën dhe një ritëm më të ngadaltë.",
+    "c1t": "Pa duar ose me prekje",
+    "c1d": "Fol lirshëm si në telefon, ose shtyp mikrofonin kur do të përgjigjesh.",
+    "c2t": "Nuk të ndërpret",
+    "c2d": "Thorsten pret derisa ta mbarosh, edhe kur kërkon një fjalë.",
+    "c3t": "Përkthim me një prekje",
+    "c3d": "Nuk e kuptove çfarë tha? Përkthimi shfaqet nën replikë.",
+    "c4t": "Ndihmë",
+    "c4d": "Nuk di çfarë të përgjigjesh? Thorsten të sugjeron si të fillosh.",
+    "c5t": "Shpejtësia e të folurit",
+    "c5d": "Zgjidh ritmin që të duket i rehatshëm për të dëgjuar.",
+    "c6t": "Titra",
+    "c6d": "Çdo replikë e Thorsten shihet si tekst. Çdo fjalë mund ta prekësh."
+  },
+  "fix": {
+    "eyebrow": "Në çastin e gabimit",
+    "titleLight": "Gabim?",
+    "titleBold": "E ndreqim menjëherë",
+    "text": "Sheh çfarë u tha gabim, formën e saktë dhe rregullin në një rresht. Gabimi shkon menjëherë në përsëritje.",
+    "r1n": "Ndreqje e shpejtë",
+    "r1v": "gabimi, forma e saktë, rregulli",
+    "r2n": "Tingëllon më natyrshëm",
+    "r2v": "si do ta thoshin gjermanët",
+    "r3n": "Disa gjetje",
+    "r3v": "i shfleton të gjitha, jo vetëm të parën"
+  },
+  "words": {
+    "eyebrow": "Fjalë të reja",
+    "titleLight": "Shto fjalë",
+    "titleBold": "nga biseda me një prekje",
+    "text": "Prek një fjalë në replikën e Thorsten. Sheh përkthimin, nyjën dhe format, dhe me një prekje fjala është në fjalorin tënd.",
+    "link": "Si funksionon fjalori"
+  },
+  "recap": {
+    "eyebrow": "Pas bisedës",
+    "titleLight": "Pas bisedës",
+    "titleBold": "analizë e plotë",
+    "text": "Katër vlerësime se si tingëllon, çdo gabim me shpjegim, formulime më të mira dhe fjalë të reja. Analiza vjen brenda pak sekondash.",
+    "r1n": "Si tingëllon",
+    "r1v": "gramatika, fjalori, rrjedhshmëria, të kuptuarit",
+    "r2n": "Gabimet",
+    "r2v": "me rregull dhe shembull",
+    "r3n": "Fjalë të reja",
+    "r3v": "tashmë në fjalor"
+  },
+  "next": {
+    "eyebrow": "Çfarë vjen pastaj",
+    "titleLight": "Të dobëtat kthehen",
+    "titleBold": "në bisedën e radhës",
+    "text": "Thorsten mban mend ku gabon dhe i fut këto tema në biseda të reja, derisa gabimi të zhduket.",
+    "s1t": "Gabim në bisedë",
+    "s1d": "Për shembull, Dativ pas mit.",
+    "s2t": "Analiza dhe rregulli",
+    "s2d": "Sheh si është saktë dhe pse.",
+    "s3t": "Bisedë e re",
+    "s3d": "Thorsten bën pyetje ku do të të duhet ky rregull.",
+    "s4t": "Gabimi zhduket",
+    "s4d": "Te progresi shihet që nuk përsëritet më."
+  }
+}

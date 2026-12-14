@@ -1,0 +1,60 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Poređenje",
+    "titleLight": "Eduvia ili ChatGPT",
+    "titleBold": "za nemački",
+    "lead": "Čet ume da priča na nemačkom. Eduvia je napravljena da od tih razgovora nešto ostane."
+  },
+  "table": {
+    "eduvia": "Eduvia",
+    "chat": "Običan AI čet",
+    "r1": {
+      "name": "Greške",
+      "eduvia": "Pokazuje ih odmah u razgovoru: šta nije dobro, kako je ispravno i pravilo.",
+      "chat": "Ispravlja ako zamoliš. Često odgovara na sadržaj, a grešku preskoči."
+    },
+    "r2": {
+      "name": "Nove reči",
+      "eduvia": "Idu u rečnik sa oblicima i rečenicom iz razgovora. Zatim ponavljanje po rasporedu.",
+      "chat": "Ostaju u četu. Kartice moraš da vodiš posebno."
+    },
+    "r3": {
+      "name": "Slabe tačke",
+      "eduvia": "Pamti tvoje greške i upliće te teme u sledeće razgovore.",
+      "chat": "U svakom razgovoru moraš ponovo da objasniš šta da vežbaš."
+    },
+    "r4": {
+      "name": "Formati za Prüfung",
+      "eduvia": "Opis slike, Planirajmo zajedno, Redemittel, igre uloga.",
+      "chat": "Možeš sam da ih složiš, ako znaš format i umeš da pišeš upite."
+    },
+    "r5": {
+      "name": "Napredak",
+      "eduvia": "Nivo, ocene za nedelju i trend grešaka po pravilima.",
+      "chat": "Nema ga."
+    },
+    "r6": {
+      "name": "Fleksibilnost",
+      "eduvia": "Samo nemački i samo vežba govora.",
+      "chat": "Bilo koji jezik i bilo koji zadatak: tekstovi, prevod, objašnjenja."
+    }
+  },
+  "fit": {
+    "eyebrow": "Kome šta odgovara",
+    "titleLight": "Iskren odgovor",
+    "titleBold": "bez reklame",
+    "c1": {
+      "title": "Izaberi Eduviu ako",
+      "text": "Želiš da govoriš naglas svaki dan, vidiš svoje greške i spremaš se za usmeni deo."
+    },
+    "c2": {
+      "title": "Izaberi čet ako",
+      "text": "Treba da prevedeš pismo, objasniš pravilo ili proveriš tekst."
+    },
+    "c3": {
+      "title": "Može i oboje",
+      "text": "Čet za tekstove i objašnjenja, Eduvia za razgovor i pamćenje grešaka."
+    }
+  }
+}

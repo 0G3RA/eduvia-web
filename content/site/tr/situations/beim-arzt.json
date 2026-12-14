@@ -1,0 +1,44 @@
+{
+  "sample": true,
+  "back": "Rehberler · Durumlar",
+  "chips": { "c1": "Durumlar", "c2": "A2", "c3": "Sağlık" },
+  "title": "Doktorda: ne söylemeli, ne sormalı",
+  "lead": "Beim Arzt. Muayenede söyleyebilmen gereken dört şey, her biri için ifadeler ve kısa bir diyalog.",
+  "needs": {
+    "h": "Neleri söyleyebilmelisin",
+    "n1": "Belirtileri anlatmak",
+    "n2": "Ne zamandır sürdüğünü söylemek",
+    "n3": "İlaçları sormak",
+    "n4": "Bir sonraki Termin'i kararlaştırmak"
+  },
+  "phrases": {
+    "h": "Muayene için ifadeler",
+    "p1": { "de": "Ich habe seit drei Tagen …", "uk": "Üç gündür … var" },
+    "p2": { "de": "Mir ist schwindelig.", "uk": "Başım dönüyor." },
+    "p3": { "de": "Es tut hier weh.", "uk": "Şuram ağrıyor." },
+    "p4": { "de": "Wie oft soll ich das nehmen?", "uk": "Bunu ne sıklıkla almalıyım?" },
+    "p5": { "de": "Brauche ich eine Krankschreibung?", "uk": "Rapora ihtiyacım var mı?" },
+    "p6": { "de": "Wann soll ich wiederkommen?", "uk": "Ne zaman tekrar gelmeliyim?" }
+  },
+  "dialog": {
+    "h": "Kısa diyalog",
+    "d1": { "role": "Doktor", "de": "Was fehlt Ihnen?", "uk": "Şikâyetiniz nedir?" },
+    "d2": { "role": "Sen", "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.", "uk": "Üç gündür boğazım ağrıyor ve ateşim var." },
+    "d3": { "role": "Doktor", "de": "Haben Sie auch Husten?", "uk": "Öksürüğünüz de var mı?" },
+    "d4": { "role": "Sen", "de": "Ja, vor allem nachts.", "uk": "Evet, özellikle geceleri." },
+    "d5": { "role": "Doktor", "de": "Ich verschreibe Ihnen etwas gegen die Schmerzen.", "uk": "Ağrı için size bir şey yazacağım." },
+    "d6": { "role": "Sen", "de": "Wie oft soll ich das Medikament nehmen?", "uk": "İlacı ne sıklıkla almalıyım?" }
+  },
+  "practice": {
+    "eyebrow": "Eduvia'da pratik",
+    "title": "Doktor ziyaretini prova et",
+    "text": "Rol oyununda Thorsten doktoru oynar. Sohbeti adım adım ilerletirsin ve neyi söylediğini, neyin kaldığını görürsün.",
+    "button": "Eduvia'da dene"
+  },
+  "more": {
+    "h": "Diğer durumlar",
+    "r1": { "href": "#", "chip": "Durumlar", "title": "Jobcenter randevusu: adım adım konuşma" },
+    "r2": { "href": "#", "chip": "Durumlar", "title": "Ev görme: ev sahibine sorulacaklar" },
+    "r3": { "href": "../bild-beschreiben/", "chip": "Resim anlatma", "title": "Bild beschreiben: sözlü bölümde fotoğraf nasıl anlatılır" }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "sample": true,
+  "back": "Poradniki",
+  "chips": { "c1": "Opis obrazka", "c2": "B1" },
+  "title": "Bild beschreiben: jak opisać zdjęcie w części ustnej",
+  "lead": "Opisać zdjęcie jest łatwiej, niż się wydaje, jeśli wiesz, od czego zacząć i czym skończyć.",
+  "parts": {
+    "h": "Z czego składa się odpowiedź",
+    "text": "Dobry opis ma trzy części. Najpierw mówisz, co ogólnie jest na zdjęciu. Potem opisujesz szczegóły: kto gdzie stoi i co robi. Na koniec dodajesz własną opinię albo doświadczenie.",
+    "s1": { "title": "Ogólny obraz", "text": "Gdzie to jest i co się dzieje." },
+    "s2": { "title": "Szczegóły", "text": "Ludzie, przedmioty, czynności." },
+    "s3": { "title": "Twoja opinia", "text": "Przypuszczenie albo własne doświadczenie." }
+  },
+  "phrases": {
+    "h": "Zwroty, od których łatwo zacząć",
+    "p1": { "de": "Auf dem Foto sehe ich …", "uk": "Na zdjęciu widzę …" },
+    "p2": { "de": "Im Vordergrund steht …", "uk": "Na pierwszym planie stoi …" },
+    "p3": { "de": "Im Hintergrund sieht man …", "uk": "W tle widać …" },
+    "p4": { "de": "Links / rechts ist …", "uk": "Po lewej / po prawej jest …" },
+    "p5": { "de": "Ich vermute, dass …", "uk": "Przypuszczam, że …" },
+    "p6": { "de": "Das Foto erinnert mich an …", "uk": "Zdjęcie przypomina mi …" }
+  },
+  "example": {
+    "h": "Przykładowy opis",
+    "de": "Auf dem Foto sehe ich einen Supermarkt. Im Vordergrund steht eine Kundin an der Kasse. Der Kassierer sitzt links und scannt die Waren. Auf dem Förderband liegen Brot, Milch und Äpfel. Ich vermute, dass die Frau für ihre Familie einkauft. Ich gehe auch meistens am Samstag einkaufen.",
+    "uk": "Na zdjęciu widzę supermarket. Na pierwszym planie przy kasie stoi klientka. Kasjer siedzi po lewej i skanuje towary. Na taśmie leżą chleb, mleko i jabłka. Przypuszczam, że kobieta robi zakupy dla rodziny. Ja też najczęściej chodzę na zakupy w sobotę."
+  },
+  "mistakes": {
+    "h": "Gdzie najczęściej pojawiają się błędy",
+    "m1": "Wymienianie przedmiotów pojedynczymi słowami zamiast zdań.",
+    "m2": "Pomijanie trzeciej części: własnej opinii lub doświadczenia.",
+    "m3": "Mylenie przypadków: poprawnie jest <span lang=\"de\"><b>auf dem</b> Foto</span> i <span lang=\"de\"><b>im</b> Vordergrund</span>, bo tu jest Dativ."
+  },
+  "practice": {
+    "eyebrow": "Ćwiczenie w Eduvii",
+    "title": "Opisz to zdjęcie na głos",
+    "text": "W formacie „Opisz obrazek” dotykasz przedmiotów, widzisz słowa i opisujesz zdjęcie Thorstenowi. Błędy poprawia od razu.",
+    "button": "Poćwicz w Eduvii"
+  },
+  "more": {
+    "h": "Czytaj dalej",
+    "r1": { "href": "#", "chip": "Planowanie", "title": "Gemeinsam etwas planen: jak dogadać się z partnerem" },
+    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel, by wyrazić opinię i się nie zgodzić" },
+    "r3": { "href": "../beim-arzt/", "chip": "Sytuacje", "title": "U lekarza: co powiedzieć i o co zapytać" }
+  }
+}

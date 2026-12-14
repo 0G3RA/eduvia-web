@@ -1,0 +1,55 @@
+{
+  "metaTitle": "Pregătire pentru Prüfung · Eduvia",
+  "eyebrow": "Pregătire pentru Prüfung",
+  "titleLight": "Proba orală",
+  "titleBold": "fără surprize",
+  "lead": "La examen trebuie să vorbești cu voce tare cu un om real. În Eduvia exersezi exact asta: descrii fotografii, cazi de acord și răspunzi la întrebări.",
+  "heroButton": "Descarcă Eduvia",
+  "heroNote": "Prima conversație e gratuită",
+  "tasks": {
+    "eyebrow": "Ce poți exersa",
+    "titleLight": "Sarcinile care te așteaptă",
+    "titleBold": "la proba orală",
+    "text": "Formatele sunt construite pe sarcinile tipice ale examenului oral de germană.",
+    "t1": "Prezentarea personală",
+    "d1": "În conversația liberă și în întrebările rapide: cine ești, de unde, cu ce te ocupi.",
+    "t2": "Descrierea imaginii",
+    "d2": "Fotografii reale, cuvinte la o atingere și o conversație cu Thorsten despre ce vezi.",
+    "t3": "Planificarea în doi",
+    "d3": "Să planificăm împreună: propui, reacționezi, cădeți de acord.",
+    "t4": "Redemittel",
+    "d4": "Fraze gata făcute pentru descriere, opinie, acord și propunere.",
+    "t5": "Dialoguri din viață",
+    "d5": "Joc de rol: medic, Jobcenter, chirie, muncă.",
+    "t6": "Analiza greșelilor",
+    "d6": "După fiecare conversație vezi ce mai ai de lucrat până la examen."
+  },
+  "bild": {
+    "eyebrow": "Descrierea imaginii",
+    "titleLight": "Ein Foto",
+    "titleBold": "beschreiben",
+    "text": "Întâi te pregătești: atingi obiectele din fotografie și strângi cuvinte. Apoi îi descrii fotografia lui Thorsten și răspunzi la întrebările lui.",
+    "link": "Mai multe despre format"
+  },
+  "plan": {
+    "eyebrow": "Planificarea în doi",
+    "titleLight": "Gemeinsam",
+    "titleBold": "etwas planen",
+    "text": "Thorsten îți joacă partenerul de examen. Planificați o petrecere, o excursie sau un cadou și trebuie să ajungeți la o înțelegere.",
+    "link": "Mai multe despre format"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Frazele cu care",
+    "titleBold": "începe răspunsul",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Peste 1000 de fraze pe porții, cu exersare în conversație.",
+    "link": "Mai multe despre format"
+  },
+  "limits": {
+    "eyebrow": "Cinstit despre limite",
+    "title": "Ce nu are încă Eduvia",
+    "p1": "Încă nu există un mod de examen separat, cu notare pe scala examenului.",
+    "p2": "Eduvia exersează proba orală. Pentru scris, citit și ascultare pregătește-te separat.",
+    "p3": "Eduvia nu are legătură cu organizatorii examenelor și nu garantează rezultatul. Îți dă practica ce de obicei lipsește."
+  }
+}

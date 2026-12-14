@@ -1,0 +1,82 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Vodiči",
+    "titleLight": "Vodiči za razgovor",
+    "titleBold": "i Prüfung",
+    "lead": "Kratke analize zadataka usmenog dela i situacija iz života. Uz svaki ide vežba u Eduvii."
+  },
+  "filters": {
+    "all": "Sve",
+    "bild": "Opis slike",
+    "plan": "Planiranje",
+    "self": "O sebi",
+    "rede": "Redemittel",
+    "situations": "Situacije",
+    "mistakes": "Greške"
+  },
+  "cards": {
+    "c1": {
+      "href": "bild-beschreiben/",
+      "topic": "Opis slike",
+      "level": "B1",
+      "title": "Bild beschreiben: kako opisati fotografiju na usmenom delu",
+      "text": "Odakle početi, koje fraze uzeti i kako završiti sopstvenim mišljenjem."
+    },
+    "c2": {
+      "href": "#",
+      "topic": "Planiranje",
+      "level": "B1",
+      "title": "Gemeinsam etwas planen: kako se dogovoriti sa partnerom",
+      "text": "Predlog, reakcija, kontrapredlog. Fraze za svaki korak."
+    },
+    "c3": {
+      "href": "#",
+      "topic": "O sebi",
+      "level": "A2",
+      "title": "Kako da pričaš o sebi na nemačkom",
+      "text": "Ime, odakle si, posao, porodica, planovi. Kratak plan odgovora."
+    },
+    "c4": {
+      "href": "#",
+      "topic": "Redemittel",
+      "level": "B1",
+      "title": "Redemittel za mišljenje i neslaganje",
+      "text": "Fraze za tvoj stav, slaganje i učtivo neslaganje."
+    },
+    "c5": {
+      "href": "beim-arzt/",
+      "topic": "Situacije",
+      "level": "A2",
+      "title": "Kod lekara: šta reći i šta pitati",
+      "text": "Simptomi, koliko to traje, lekovi i sledeći Termin."
+    },
+    "c6": {
+      "href": "#",
+      "topic": "Situacije",
+      "level": "A2",
+      "title": "Termin u Jobcenteru: razgovor korak po korak",
+      "text": "Kako da objasniš zašto si došao i razumeš odgovor."
+    },
+    "c7": {
+      "href": "#",
+      "topic": "Greške",
+      "level": "A2",
+      "title": "Dativ posle mit: zašto se ovde najčešće greši",
+      "text": "Pravilo u jednom redu i primeri iz razgovora."
+    },
+    "c8": {
+      "href": "#",
+      "topic": "Situacije",
+      "level": "B1",
+      "title": "Razgledanje stana: pitanja za stanodavca",
+      "text": "Miete, Nebenkosten, Kaution. Šta pitati pre potpisa."
+    },
+    "c9": {
+      "href": "../compare/",
+      "topic": "Poređenje",
+      "title": "Eduvia ili ChatGPT za govorni nemački",
+      "text": "Šta ko ume i kome šta odgovara."
+    }
+  }
+}

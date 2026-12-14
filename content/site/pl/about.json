@@ -1,0 +1,45 @@
+{
+  "metaTitle": "O projekcie · Eduvia",
+  "eyebrow": "O projekcie",
+  "titleLight": "Eduvię stworzył uczeń,",
+  "titleBold": "a nie korporacja",
+  "lead": "Tworzy ją jeden programista, który sam uczy się niemieckiego w Niemczech i sam przygotowuje się do Prüfung.",
+  "photo": "Zdjęcie Olega",
+  "story": {
+    "eyebrow": "Historia",
+    "title": "Mówiono mi, żebym więcej mówił. Nie miałem z kim.",
+    "p1": "Jestem Oleg, programista z Ukrainy, mieszkam w Niemczech. Na kursie integracyjnym nauczycielka ciągle powtarzała: ćwicz mówienie. A nie było z kim.",
+    "p2": "Dlatego zrobiłem sobie rozmówcę. Pokazałem go kolegom z kursu i nauczycielom, a oni zapytali, kiedy będzie można go pobrać. Tak powstała Eduvia.",
+    "link": "Dziennik tworzenia na Threads"
+  },
+  "path": {
+    "eyebrow": "Droga",
+    "titleLight": "Od pomysłu",
+    "titleBold": "do wersji 2",
+    "t1": "Lipiec 2026",
+    "d1": "Początek prac. Pierwsze rozmowy z Thorstenem.",
+    "t2": "Wrzesień 2026",
+    "d2": "Premiera w App Store.",
+    "t3": "Październik 2026",
+    "d3": "Premiera w Google Play. Własny model wykrywania błędów.",
+    "t4": "Grudzień 2026",
+    "d4": "Wersja 2: nowy wygląd i formaty ćwiczeń."
+  },
+  "values": {
+    "eyebrow": "Zasady",
+    "titleLight": "Jak traktujemy",
+    "titleBold": "ciebie i twoje dane",
+    "t1": "Głos nie jest zapisywany",
+    "d1": "Dźwięk jest potrzebny tylko do rozmowy. Po przetworzeniu zostaje usunięty.",
+    "t2": "Bez reklam",
+    "d2": "Eduvia utrzymuje się z subskrypcji. Nikt nie sprzedaje twoich danych.",
+    "t3": "Uczciwa cena",
+    "d3": "Subskrypcja kosztuje dokładnie tyle, żeby można było mówić prawie bez ograniczeń.",
+    "t4": "Własny model błędów",
+    "d4": "Wytrenowany właśnie na niemieckim, więc zauważa to, co ogólne czaty przepuszczają.",
+    "t5": "Wyjaśnienia w twoim języku",
+    "d5": "10 języków, w tym ukraiński, angielski i turecki.",
+    "t6": "Opinie stają się funkcjami",
+    "d6": "Wersja 2 powstała z próśb ponad 200 osób."
+  }
+}

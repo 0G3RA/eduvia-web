@@ -1,0 +1,44 @@
+{
+  "sample": true,
+  "back": "Ghiduri · Situații",
+  "chips": { "c1": "Situații", "c2": "A2", "c3": "Sănătate" },
+  "title": "La medic: ce să spui și ce să întrebi",
+  "lead": "Beim Arzt. Patru lucruri pe care trebuie să le poți spune la consultație, fraze pentru fiecare și un dialog scurt.",
+  "needs": {
+    "h": "Ce trebuie să poți spune",
+    "n1": "Să descrii simptomele",
+    "n2": "Să spui de cât timp durează",
+    "n3": "Să întrebi despre medicamente",
+    "n4": "Să stabilești următorul Termin"
+  },
+  "phrases": {
+    "h": "Fraze pentru consultație",
+    "p1": { "de": "Ich habe seit drei Tagen …", "uk": "De trei zile am …" },
+    "p2": { "de": "Mir ist schwindelig.", "uk": "Am amețeli." },
+    "p3": { "de": "Es tut hier weh.", "uk": "Mă doare aici." },
+    "p4": { "de": "Wie oft soll ich das nehmen?", "uk": "Cât de des trebuie să iau asta?" },
+    "p5": { "de": "Brauche ich eine Krankschreibung?", "uk": "Am nevoie de concediu medical?" },
+    "p6": { "de": "Wann soll ich wiederkommen?", "uk": "Când să revin?" }
+  },
+  "dialog": {
+    "h": "Un dialog scurt",
+    "d1": { "role": "Medicul", "de": "Was fehlt Ihnen?", "uk": "Ce vă supără?" },
+    "d2": { "role": "Tu", "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.", "uk": "De trei zile mă doare gâtul și am febră." },
+    "d3": { "role": "Medicul", "de": "Haben Sie auch Husten?", "uk": "Aveți și tuse?" },
+    "d4": { "role": "Tu", "de": "Ja, vor allem nachts.", "uk": "Da, mai ales noaptea." },
+    "d5": { "role": "Medicul", "de": "Ich verschreibe Ihnen etwas gegen die Schmerzen.", "uk": "Vă prescriu ceva împotriva durerii." },
+    "d6": { "role": "Tu", "de": "Wie oft soll ich das Medikament nehmen?", "uk": "Cât de des să iau medicamentul?" }
+  },
+  "practice": {
+    "eyebrow": "Practică în Eduvia",
+    "title": "Repetă vizita la medic",
+    "text": "În jocul de rol Thorsten e medicul. Parcurgi conversația pas cu pas și vezi ce ai spus deja și ce nu încă.",
+    "button": "Încearcă în Eduvia"
+  },
+  "more": {
+    "h": "Alte situații",
+    "r1": { "href": "#", "chip": "Situații", "title": "Programarea la Jobcenter: conversația pas cu pas" },
+    "r2": { "href": "#", "chip": "Situații", "title": "Vizionarea locuinței: întrebări pentru proprietar" },
+    "r3": { "href": "../bild-beschreiben/", "chip": "Descrierea imaginii", "title": "Bild beschreiben: cum descrii o fotografie la proba orală" }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Fortschritt · Eduvia",
+  "eyebrow": "Fortschritt",
+  "titleLight": "Du siehst deinen Fortschritt",
+  "titleBold": "jede Woche",
+  "lead": "Dein Niveau wächst durch Gespräche, nicht durch Tests. Eduvia zeigt, wie du klingst, welche Fehler verschwinden und wie viel du schon gesprochen hast.",
+  "heroButton": "Eduvia laden",
+  "heroNote": "Erstes Gespräch kostenlos",
+  "tab": {
+    "eyebrow": "Was du im Tab siehst",
+    "titleLight": "Ein Maßstab",
+    "titleBold": "auf allen Bildschirmen",
+    "text": "Alle Zahlen kommen aus deinen Gesprächen. Wechsle zwischen Woche, Monat und Gesamtzeit.",
+    "t1": "Niveau",
+    "d1": "Von A1 bis C1 und wie viel Prozent bis zum nächsten.",
+    "t2": "So klingst du",
+    "d2": "Grammatik, Wortschatz, Flüssigkeit und Verstehen in dieser Woche.",
+    "t3": "Diese Woche",
+    "d3": "Tage in Folge, Sprechzeit und Zahl der Gespräche.",
+    "t4": "Fehler",
+    "d4": "Nach Regeln sortiert, mit Trend über die Wochen.",
+    "t5": "Wörter und Wendungen",
+    "d5": "Wie viele schon im Wörterbuch sind und wie viele du gelernt hast.",
+    "t6": "Gesprächsverlauf",
+    "d6": "Jede Auswertung kannst du wieder öffnen."
+  },
+  "errors": {
+    "eyebrow": "Fehler",
+    "titleLight": "Alle deine Fehler",
+    "titleBold": "nach Regeln",
+    "text": "Fälle, Artikel, Wortstellung. Bei jeder Regel siehst du, ob der Fehler neu ist, sich wiederholt oder schon verschwindet.",
+    "k1": "Gruppen",
+    "v1": "Fälle, Verben, Artikel und mehr",
+    "k2": "Seite einer Regel",
+    "v2": "Erklärung und deine Beispiele",
+    "k3": "Trend",
+    "v3": "wie oft pro Woche"
+  },
+  "plan": {
+    "eyebrow": "Tagesplan",
+    "titleLight": "Du öffnest die App",
+    "titleBold": "und weißt, was zu tun ist",
+    "text": "Auf der Startseite wartet ein kurzer Plan: Wörter, Aufwärmen, Wendungen, Üben und ein Gespräch. Die Schritte gehen vom Leichten bis zum Gespräch.",
+    "k1": "Wörter",
+    "v1": "die wichtigsten für heute",
+    "k2": "Schnelle Fragen und Redemittel",
+    "v2": "Aufwärmen vor dem Gespräch",
+    "k3": "Üben und Gespräch",
+    "v3": "der Hauptteil des Tages"
+  }
+}

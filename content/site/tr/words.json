@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Kelimeler · Eduvia",
+  "eyebrow": "Kelimeler",
+  "titleLight": "Kendi sohbetlerinden",
+  "titleBold": "bir sözlük",
+  "lead": "Burada sohbetlerinde gerçekten geçen kelimeler var. Artikeli, formları ve onu duyduğun cümleyle.",
+  "heroButton": "Eduvia'yı indir",
+  "heroNote": "İlk sohbet ücretsiz",
+  "how": {
+    "eyebrow": "Nasıl çalışır",
+    "titleLight": "Sohbetten",
+    "titleBold": "hafızaya",
+    "t1": "Kelime sohbette çıkar",
+    "d1": "Thorsten yeni bir kelime kullandı ya da sana önerdi.",
+    "t2": "Tek dokunuşla eklersin",
+    "d2": "Ya da analizden sonra kendiliğinden eklenir.",
+    "t3": "Plana göre tekrar edersin",
+    "d3": "Kartlar, kelime unutulmaya başladığında gelir.",
+    "t4": "Yeniden kullanırsın",
+    "d4": "Thorsten kelimeyi sonraki sohbetlerde geri getirir."
+  },
+  "page": {
+    "eyebrow": "Kelime sayfası",
+    "titleLight": "Her kelime",
+    "titleBold": "tüm formlarıyla",
+    "text": "İsmin artikeli, çoğulu ve halleri var. Fiilin üç temel formu ve çekimi var. Hepsini dinleyebilirsin.",
+    "k1": "İsimler",
+    "v1": "artikel, çoğul, haller",
+    "k2": "Fiiller",
+    "v2": "Präsens, Präteritum, Perfekt",
+    "k3": "Örnek",
+    "v3": "kendi sohbetinden bir cümle"
+  },
+  "more": {
+    "eyebrow": "Sekmede başka neler var",
+    "titleLight": "Desteler, artikeller",
+    "titleBold": "ve kendi kelimelerin",
+    "t1": "Desteler",
+    "d1": "Konulara ve seviyelere göre hazır kelime setleri. İhtiyacın olanları eklersin.",
+    "t2": "Artikeller",
+    "d2": "Sözlüğündeki kelimeler için ayrı der, die, das çalışması.",
+    "t3": "Kendi kelimelerin",
+    "d3": "Bir kelimeyi elle ekle, Eduvia formlarını ve çevirisini kendisi getirir.",
+    "t4": "Tekrar",
+    "d4": "Kart, şıklardan seçme ya da kelimeyi yazma.",
+    "t5": "Bugün için",
+    "d5": "Kaç kelimenin tekrar beklediği görünür.",
+    "t6": "Arama",
+    "d6": "Sözlüğündeki herhangi bir kelimeyi bul."
+  }
+}

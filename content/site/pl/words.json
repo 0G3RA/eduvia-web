@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Słówka · Eduvia",
+  "eyebrow": "Słówka",
+  "titleLight": "Słownik",
+  "titleBold": "z twoich rozmów",
+  "lead": "Tu są słowa, które naprawdę padły w twoich rozmowach. Z rodzajnikiem, formami i zdaniem, w którym je usłyszałeś.",
+  "heroButton": "Pobierz Eduvię",
+  "heroNote": "Pierwsza rozmowa bezpłatna",
+  "how": {
+    "eyebrow": "Jak to działa",
+    "titleLight": "Od rozmowy",
+    "titleBold": "do pamięci",
+    "t1": "Słowo pojawia się w rozmowie",
+    "d1": "Thorsten użył nowego słowa albo ci je podpowiedział.",
+    "t2": "Dodajesz jednym dotknięciem",
+    "d2": "Albo dodaje się samo po omówieniu.",
+    "t3": "Powtarzasz według planu",
+    "d3": "Fiszki przychodzą wtedy, gdy słowo zaczyna się zapominać.",
+    "t4": "Używasz znowu",
+    "d4": "Thorsten przywraca słowo w kolejnych rozmowach."
+  },
+  "page": {
+    "eyebrow": "Strona słowa",
+    "titleLight": "Każde słowo",
+    "titleBold": "ze wszystkimi formami",
+    "text": "Rzeczownik ma rodzajnik, liczbę mnogą i przypadki. Czasownik ma trzy formy podstawowe i odmianę. Wszystkiego możesz posłuchać.",
+    "k1": "Rzeczowniki",
+    "v1": "rodzajnik, liczba mnoga, przypadki",
+    "k2": "Czasowniki",
+    "v2": "Präsens, Präteritum, Perfekt",
+    "k3": "Przykład",
+    "v3": "zdanie z twojej rozmowy"
+  },
+  "more": {
+    "eyebrow": "Co jeszcze jest w karcie",
+    "titleLight": "Talie, rodzajniki",
+    "titleBold": "i własne słowa",
+    "t1": "Talie",
+    "d1": "Gotowe zestawy słów według tematów i poziomów. Dodajesz te, których potrzebujesz.",
+    "t2": "Rodzajniki",
+    "d2": "Osobny trening der, die, das dla słów z twojego słownika.",
+    "t3": "Własne słowa",
+    "d3": "Dodaj słowo ręcznie, a Eduvia sama uzupełni formy i tłumaczenie.",
+    "t4": "Powtórka",
+    "d4": "Fiszka, wybór z odpowiedzi albo wpisanie słowa.",
+    "t5": "Na dziś",
+    "d5": "Widać, ile słów czeka na powtórkę.",
+    "t6": "Szukaj",
+    "d6": "Znajdź dowolne słowo w swoim słowniku."
+  }
+}

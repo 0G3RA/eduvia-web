@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Progres · Eduvia",
+  "eyebrow": "Progres",
+  "titleLight": "Îți vezi progresul",
+  "titleBold": "în fiecare săptămână",
+  "lead": "Nivelul crește din conversații, nu din teste. Eduvia îți arată cum suni, ce greșeli dispar și cât ai vorbit deja.",
+  "heroButton": "Descarcă Eduvia",
+  "heroNote": "Prima conversație e gratuită",
+  "tab": {
+    "eyebrow": "Ce vezi în filă",
+    "titleLight": "Aceeași măsură",
+    "titleBold": "pe toate ecranele",
+    "text": "Toate cifrele sunt calculate din conversațiile tale. Comuți între săptămână, lună sau tot timpul.",
+    "t1": "Nivel",
+    "d1": "De la A1 la C1 și procentul până la următorul.",
+    "t2": "Cum suni",
+    "d2": "Gramatică, vocabular, fluență și înțelegere pe săptămână.",
+    "t3": "Săptămâna aceasta",
+    "d3": "Seria de zile, timpul de conversație și numărul de conversații.",
+    "t4": "Greșeli",
+    "d4": "Grupate pe reguli, cu tendința pe săptămâni.",
+    "t5": "Cuvinte și expresii",
+    "d5": "Câte sunt deja în vocabular și câte ai învățat.",
+    "t6": "Istoricul conversațiilor",
+    "d6": "Orice analiză poate fi deschisă din nou."
+  },
+  "errors": {
+    "eyebrow": "Greșeli",
+    "titleLight": "Toate greșelile tale",
+    "titleBold": "pe reguli",
+    "text": "Cazuri, articole, ordinea cuvintelor. Pentru fiecare regulă vezi dacă greșeala e nouă, se repetă sau deja dispare.",
+    "k1": "Categorii",
+    "v1": "cazuri, verbe, articole și altele",
+    "k2": "Pagina regulii",
+    "v2": "explicație și exemplele tale",
+    "k3": "Tendință",
+    "v3": "de câte ori pe săptămână"
+  },
+  "plan": {
+    "eyebrow": "Planul zilei",
+    "titleLight": "Deschizi aplicația",
+    "titleBold": "și știi ce ai de făcut",
+    "text": "Pe ecranul principal te așteaptă un plan scurt: cuvinte, încălzire, fraze, practică și conversație. Pașii merg de la simplu spre conversație.",
+    "k1": "Cuvinte",
+    "v1": "cele importante pentru azi",
+    "k2": "Întrebări rapide și Redemittel",
+    "v2": "încălzire înainte de conversație",
+    "k3": "Practică și conversație",
+    "v3": "partea principală a zilei"
+  }
+}

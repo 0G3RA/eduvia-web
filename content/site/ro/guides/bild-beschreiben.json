@@ -1,0 +1,46 @@
+{
+  "sample": true,
+  "back": "Ghiduri",
+  "chips": { "c1": "Descrierea imaginii", "c2": "B1" },
+  "title": "Bild beschreiben: cum descrii o fotografie la proba orală",
+  "lead": "E mai ușor să descrii o fotografie decât pare, dacă știi cu ce să începi și cu ce să închei.",
+  "parts": {
+    "h": "Din ce e făcut răspunsul",
+    "text": "O descriere bună are trei părți. Întâi spui ce e în fotografie în general. Apoi descrii detaliile: cine unde stă și ce face. La final adaugi propria opinie sau experiență.",
+    "s1": { "title": "Imaginea de ansamblu", "text": "Unde e și ce se întâmplă." },
+    "s2": { "title": "Detalii", "text": "Oameni, obiecte, acțiuni." },
+    "s3": { "title": "Opinia ta", "text": "O presupunere sau experiența ta." }
+  },
+  "phrases": {
+    "h": "Fraze cu care e ușor să începi",
+    "p1": { "de": "Auf dem Foto sehe ich …", "uk": "În fotografie văd …" },
+    "p2": { "de": "Im Vordergrund steht …", "uk": "În prim-plan se află …" },
+    "p3": { "de": "Im Hintergrund sieht man …", "uk": "În fundal se vede …" },
+    "p4": { "de": "Links / rechts ist …", "uk": "În stânga / în dreapta este …" },
+    "p5": { "de": "Ich vermute, dass …", "uk": "Presupun că …" },
+    "p6": { "de": "Das Foto erinnert mich an …", "uk": "Fotografia îmi amintește de …" }
+  },
+  "example": {
+    "h": "Exemplu de descriere",
+    "de": "Auf dem Foto sehe ich einen Supermarkt. Im Vordergrund steht eine Kundin an der Kasse. Der Kassierer sitzt links und scannt die Waren. Auf dem Förderband liegen Brot, Milch und Äpfel. Ich vermute, dass die Frau für ihre Familie einkauft. Ich gehe auch meistens am Samstag einkaufen.",
+    "uk": "În fotografie văd un supermarket. În prim-plan, la casă, stă o clientă. Casierul stă în stânga și scanează produsele. Pe banda rulantă sunt pâine, lapte și mere. Presupun că femeia face cumpărături pentru familia ei. Și eu merg la cumpărături de obicei sâmbăta."
+  },
+  "mistakes": {
+    "h": "Unde se greșește cel mai des",
+    "m1": "Se înșiră obiectele în cuvinte separate în loc de propoziții.",
+    "m2": "Se uită partea a treia: propria opinie sau experiența.",
+    "m3": "Se încurcă cazul: corect este <span lang=\"de\"><b>auf dem</b> Foto</span> și <span lang=\"de\"><b>im</b> Vordergrund</span>, pentru că aici e Dativ."
+  },
+  "practice": {
+    "eyebrow": "Practică în Eduvia",
+    "title": "Descrie fotografia asta cu voce tare",
+    "text": "În formatul „Descrie o imagine” atingi obiectele, vezi cuvintele și îi descrii fotografia lui Thorsten. Greșelile le corectează pe loc.",
+    "button": "Exersează în Eduvia"
+  },
+  "more": {
+    "h": "Citește mai departe",
+    "r1": { "href": "#", "chip": "Planificare", "title": "Gemeinsam etwas planen: cum cazi de acord cu partenerul" },
+    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel ca să-ți spui opinia și să nu fii de acord" },
+    "r3": { "href": "../beim-arzt/", "chip": "Situații", "title": "La medic: ce să spui și ce să întrebi" }
+  }
+}

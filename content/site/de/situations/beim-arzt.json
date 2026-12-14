@@ -1,0 +1,44 @@
+{
+  "sample": true,
+  "back": "Ratgeber · Situationen",
+  "chips": { "c1": "Situationen", "c2": "A2", "c3": "Gesundheit" },
+  "title": "Beim Arzt: Was du sagst und was du fragst",
+  "lead": "Beim Arzt. Vier Dinge, die du in der Sprechstunde sagen können musst, Wendungen zu jedem und ein kurzer Dialog.",
+  "needs": {
+    "h": "Was du sagen können musst",
+    "n1": "Symptome beschreiben",
+    "n2": "Sagen, wie lange es schon dauert",
+    "n3": "Nach Medikamenten fragen",
+    "n4": "Den nächsten Termin vereinbaren"
+  },
+  "phrases": {
+    "h": "Wendungen für die Sprechstunde",
+    "p1": { "de": "Ich habe seit drei Tagen …", "uk": "sagen, wie lange es schon dauert" },
+    "p2": { "de": "Mir ist schwindelig.", "uk": "Mein Kopf dreht sich." },
+    "p3": { "de": "Es tut hier weh.", "uk": "Hier habe ich Schmerzen." },
+    "p4": { "de": "Wie oft soll ich das nehmen?", "uk": "fragen, wie oft am Tag" },
+    "p5": { "de": "Brauche ich eine Krankschreibung?", "uk": "fragen, ob du zu Hause bleiben kannst" },
+    "p6": { "de": "Wann soll ich wiederkommen?", "uk": "nach dem nächsten Termin fragen" }
+  },
+  "dialog": {
+    "h": "Ein kurzer Dialog",
+    "d1": { "role": "Arzt", "de": "Was fehlt Ihnen?", "uk": "Welche Beschwerden haben Sie?" },
+    "d2": { "role": "Du", "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.", "uk": "Seit drei Tagen tut mir der Hals weh, und ich habe Fieber." },
+    "d3": { "role": "Arzt", "de": "Haben Sie auch Husten?", "uk": "Husten Sie auch?" },
+    "d4": { "role": "Du", "de": "Ja, vor allem nachts.", "uk": "Ja, besonders in der Nacht." },
+    "d5": { "role": "Arzt", "de": "Ich verschreibe Ihnen etwas gegen die Schmerzen.", "uk": "Sie bekommen ein Rezept für ein Schmerzmittel." },
+    "d6": { "role": "Du", "de": "Wie oft soll ich das Medikament nehmen?", "uk": "Wie viele Male am Tag nehme ich es?" }
+  },
+  "practice": {
+    "eyebrow": "Üben in Eduvia",
+    "title": "Probe den Arztbesuch",
+    "text": "Im Rollenspiel spielt Thorsten den Arzt. Du gehst das Gespräch Schritt für Schritt durch und siehst, was du schon gesagt hast und was noch fehlt.",
+    "button": "In Eduvia üben"
+  },
+  "more": {
+    "h": "Weitere Situationen",
+    "r1": { "href": "#", "chip": "Situationen", "title": "Termin im Jobcenter: das Gespräch Schritt für Schritt" },
+    "r2": { "href": "#", "chip": "Situationen", "title": "Wohnungsbesichtigung: Fragen an den Vermieter" },
+    "r3": { "href": "../bild-beschreiben/", "chip": "Bild beschreiben", "title": "Bild beschreiben: So beschreibst du ein Foto in der Prüfung" }
+  }
+}

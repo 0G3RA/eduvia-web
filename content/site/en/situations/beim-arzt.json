@@ -1,0 +1,44 @@
+{
+  "sample": true,
+  "back": "Guides · Situations",
+  "chips": { "c1": "Situations", "c2": "A2", "c3": "Health" },
+  "title": "At the doctor: what to say and what to ask",
+  "lead": "Beim Arzt. Four things you need to be able to say at an appointment, phrases for each and a short dialogue.",
+  "needs": {
+    "h": "What you need to be able to say",
+    "n1": "Describe your symptoms",
+    "n2": "Say how long it has lasted",
+    "n3": "Ask about medication",
+    "n4": "Book the next Termin"
+  },
+  "phrases": {
+    "h": "Phrases for the appointment",
+    "p1": { "de": "Ich habe seit drei Tagen …", "uk": "For three days I have had …" },
+    "p2": { "de": "Mir ist schwindelig.", "uk": "I feel dizzy." },
+    "p3": { "de": "Es tut hier weh.", "uk": "It hurts here." },
+    "p4": { "de": "Wie oft soll ich das nehmen?", "uk": "How often should I take it?" },
+    "p5": { "de": "Brauche ich eine Krankschreibung?", "uk": "Do I need a sick note?" },
+    "p6": { "de": "Wann soll ich wiederkommen?", "uk": "When should I come back?" }
+  },
+  "dialog": {
+    "h": "A short dialogue",
+    "d1": { "role": "Doctor", "de": "Was fehlt Ihnen?", "uk": "What seems to be the problem?" },
+    "d2": { "role": "You", "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.", "uk": "I've had a sore throat and a fever for three days." },
+    "d3": { "role": "Doctor", "de": "Haben Sie auch Husten?", "uk": "Do you have a cough too?" },
+    "d4": { "role": "You", "de": "Ja, vor allem nachts.", "uk": "Yes, especially at night." },
+    "d5": { "role": "Doctor", "de": "Ich verschreibe Ihnen etwas gegen die Schmerzen.", "uk": "I'll prescribe you something for the pain." },
+    "d6": { "role": "You", "de": "Wie oft soll ich das Medikament nehmen?", "uk": "How often should I take the medicine?" }
+  },
+  "practice": {
+    "eyebrow": "Practice in Eduvia",
+    "title": "Rehearse your doctor's visit",
+    "text": "In the role play, Thorsten plays the doctor. You go through the conversation step by step and see what you have already said and what is still left.",
+    "button": "Try it in Eduvia"
+  },
+  "more": {
+    "h": "Other situations",
+    "r1": { "href": "#", "chip": "Situations", "title": "An appointment at the Jobcenter: the conversation step by step" },
+    "r2": { "href": "#", "chip": "Situations", "title": "Flat viewing: questions for the landlord" },
+    "r3": { "href": "../bild-beschreiben/", "chip": "Describing a picture", "title": "Bild beschreiben: how to describe a photo in the speaking exam" }
+  }
+}

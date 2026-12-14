@@ -1,0 +1,44 @@
+{
+  "sample": true,
+  "back": "Poradniki · Sytuacje",
+  "chips": { "c1": "Sytuacje", "c2": "A2", "c3": "Zdrowie" },
+  "title": "U lekarza: co powiedzieć i o co zapytać",
+  "lead": "Beim Arzt. Cztery rzeczy, które trzeba umieć powiedzieć na wizycie, zwroty do każdej i krótki dialog.",
+  "needs": {
+    "h": "Co trzeba umieć powiedzieć",
+    "n1": "Opisać objawy",
+    "n2": "Powiedzieć, jak długo to trwa",
+    "n3": "Zapytać o leki",
+    "n4": "Umówić kolejny Termin"
+  },
+  "phrases": {
+    "h": "Zwroty na wizytę",
+    "p1": { "de": "Ich habe seit drei Tagen …", "uk": "Od trzech dni mam …" },
+    "p2": { "de": "Mir ist schwindelig.", "uk": "Kręci mi się w głowie." },
+    "p3": { "de": "Es tut hier weh.", "uk": "Boli mnie tutaj." },
+    "p4": { "de": "Wie oft soll ich das nehmen?", "uk": "Jak często mam to brać?" },
+    "p5": { "de": "Brauche ich eine Krankschreibung?", "uk": "Czy potrzebuję zwolnienia lekarskiego?" },
+    "p6": { "de": "Wann soll ich wiederkommen?", "uk": "Kiedy mam przyjść ponownie?" }
+  },
+  "dialog": {
+    "h": "Krótki dialog",
+    "d1": { "role": "Lekarz", "de": "Was fehlt Ihnen?", "uk": "Co panu dolega?" },
+    "d2": { "role": "Ty", "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.", "uk": "Od trzech dni boli mnie gardło i mam gorączkę." },
+    "d3": { "role": "Lekarz", "de": "Haben Sie auch Husten?", "uk": "Czy ma pan też kaszel?" },
+    "d4": { "role": "Ty", "de": "Ja, vor allem nachts.", "uk": "Tak, zwłaszcza w nocy." },
+    "d5": { "role": "Lekarz", "de": "Ich verschreibe Ihnen etwas gegen die Schmerzen.", "uk": "Przepiszę panu coś na ból." },
+    "d6": { "role": "Ty", "de": "Wie oft soll ich das Medikament nehmen?", "uk": "Jak często mam brać ten lek?" }
+  },
+  "practice": {
+    "eyebrow": "Ćwiczenie w Eduvii",
+    "title": "Przećwicz wizytę u lekarza",
+    "text": "W odgrywaniu ról Thorsten gra lekarza. Przechodzisz rozmowę krok po kroku i widzisz, co już powiedziałeś, a czego jeszcze nie.",
+    "button": "Przejdź w Eduvii"
+  },
+  "more": {
+    "h": "Inne sytuacje",
+    "r1": { "href": "#", "chip": "Sytuacje", "title": "Wizyta w Jobcenter: rozmowa krok po kroku" },
+    "r2": { "href": "#", "chip": "Sytuacje", "title": "Oglądanie mieszkania: pytania do wynajmującego" },
+    "r3": { "href": "../bild-beschreiben/", "chip": "Opis obrazka", "title": "Bild beschreiben: jak opisać zdjęcie w części ustnej" }
+  }
+}

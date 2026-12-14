@@ -1,0 +1,83 @@
+{
+  "skip": "Pređi na sadržaj",
+  "header": {
+    "navLabel": "Glavna navigacija",
+    "home": "Eduvia, na početnu",
+    "talk": "Razgovor",
+    "practice": "Vežba",
+    "words": "Reči",
+    "progress": "Napredak",
+    "exam": "Prüfung",
+    "guides": "Vodiči",
+    "pricing": "Cene",
+    "langLabel": "Jezik sajta",
+    "langCurrent": "Jezik sajta: srpski",
+    "download": "Preuzmi",
+    "menu": "Meni"
+  },
+  "menu": {
+    "label": "Meni",
+    "close": "Zatvori meni",
+    "schools": "Za škole i nastavnike",
+    "about": "O projektu",
+    "help": "Pitanja i podrška",
+    "download": "Preuzmi Eduviu"
+  },
+  "footer": {
+    "brand": "eduvia",
+    "tagline": "Aplikacija u kojoj naglas vežbaš govorni nemački.",
+    "app": "Aplikacija",
+    "eduvia": "Eduvia",
+    "legal": "Pravno",
+    "talk": "Razgovor",
+    "practice": "Vežba",
+    "words": "Reči",
+    "progress": "Napredak",
+    "exam": "Priprema za Prüfung",
+    "pricing": "Cene",
+    "guides": "Vodiči",
+    "schools": "Za škole i nastavnike",
+    "about": "O projektu",
+    "help": "Pitanja i podrška",
+    "privacy": "Privatnost",
+    "terms": "Uslovi",
+    "delete": "Obriši nalog",
+    "impressum": "Impressum",
+    "notices": "Licence trećih strana",
+    "cookies": "Cookies",
+    "copy": "© 2026 Eduvia",
+    "langs": "UA · EN · DE · RU · TR · IT · SQ · PL · RO · SR"
+  },
+  "cta": {
+    "light": "Tvoj nemački.",
+    "bold": "Tvoj glas.",
+    "text": "Prvi razgovor je besplatan. Dovoljni su telefon i pet minuta.",
+    "appStore": "App Store",
+    "googlePlay": "Google Play"
+  },
+  "cookies": {
+    "title": "Koristimo cookies",
+    "text": "Čuvamo samo tvoj izbor u vezi sa cookies. Uz tvoj pristanak Meta Pixel meri naše reklame na Facebooku i Instagramu; podatke dobija Meta, uključujući i u SAD. Odbijanje nema nikakvih posledica, a izbor možeš promeniti bilo kada na dnu stranice.",
+    "policy": "Politika privatnosti",
+    "acceptAll": "Prihvati sve",
+    "necessaryOnly": "Samo neophodni",
+    "configure": "Podesi",
+    "settingsTitle": "Podešavanja cookies",
+    "necessary": "Neophodni",
+    "necessaryDesc": "Tvoj izbor u vezi sa cookies, sačuvan u pregledaču. Uvek uključeno.",
+    "analytics": "Marketing (Meta Pixel)",
+    "analyticsDesc": "Meri koliko su uspešne naše reklame na Facebooku i Instagramu. Meta dobija podatke, uključujući i u SAD.",
+    "save": "Sačuvaj izbor",
+    "close": "Zatvori"
+  },
+  "formStates": {
+    "okEyebrow": "Poslato",
+    "okTitle": "Hvala, poruka je stigla",
+    "okText": "Odgovorićemo na navedeni email. Obično za dan ili dva.",
+    "okButton": "Na početnu",
+    "errEyebrow": "Slanje nije uspelo",
+    "errTitle": "Nešto nije u redu",
+    "errText": "Proveri internet i pokušaj ponovo. Tekst poruke smo sačuvali u formi.",
+    "errButton": "Pokušaj ponovo"
+  }
+}

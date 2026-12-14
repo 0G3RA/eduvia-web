@@ -1,0 +1,45 @@
+{
+  "metaTitle": "O projektu · Eduvia",
+  "eyebrow": "O projektu",
+  "titleLight": "Eduviu je napravio učenik",
+  "titleBold": "a ne korporacija",
+  "lead": "Piše je jedan programer koji i sam uči nemački u Nemačkoj i sprema se za Prüfung.",
+  "photo": "Fotografija Oleha",
+  "story": {
+    "eyebrow": "Priča",
+    "title": "Govorili su mi da više pričam. Nisam imao s kim.",
+    "p1": "Ja sam Oleh, programer iz Ukrajine, živim u Nemačkoj. Na integracionom kursu nastavnica je stalno ponavljala: vežbaj razgovor. A nisam imao s kim da vežbam.",
+    "p2": "Zato sam sebi napravio sagovornika. Pokazao sam ga drugovima s kursa i nastavnicima, a oni su pitali kada će moći da ga preuzmu. Tako je nastala Eduvia.",
+    "link": "Dnevnik razvoja na Threadsu"
+  },
+  "path": {
+    "eyebrow": "Put",
+    "titleLight": "Od ideje",
+    "titleBold": "do verzije 2",
+    "t1": "Jul 2026.",
+    "d1": "Početak razvoja. Prvi razgovori sa Thorstenom.",
+    "t2": "Septembar 2026.",
+    "d2": "Izlazak na App Store.",
+    "t3": "Oktobar 2026.",
+    "d3": "Izlazak na Google Play. Sopstveni model za pronalaženje grešaka.",
+    "t4": "Decembar 2026.",
+    "d4": "Verzija 2: novi dizajn i formati vežbe."
+  },
+  "values": {
+    "eyebrow": "Principi",
+    "titleLight": "Kako se odnosimo",
+    "titleBold": "prema tebi i tvojim podacima",
+    "t1": "Glas se ne čuva",
+    "d1": "Audio je potreban samo za razgovor. Posle obrade se briše.",
+    "t2": "Bez reklama",
+    "d2": "Eduvia živi od pretplata. Niko ne prodaje tvoje podatke.",
+    "t3": "Poštena cena",
+    "d3": "Pretplata košta tačno toliko da možeš da pričaš skoro bez ograničenja.",
+    "t4": "Sopstveni model grešaka",
+    "d4": "Treniran je baš na nemačkom, pa primećuje ono što opšti četovi propuštaju.",
+    "t5": "Objašnjenja na tvom jeziku",
+    "d5": "10 jezika, među njima ukrajinski, engleski i turski.",
+    "t6": "Utisci postaju funkcije",
+    "d6": "Verzija 2 je sklopljena iz zahteva više od 200 ljudi."
+  }
+}

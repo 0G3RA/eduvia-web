@@ -1,0 +1,46 @@
+{
+  "sample": true,
+  "back": "Vodiči",
+  "chips": { "c1": "Opis slike", "c2": "B1" },
+  "title": "Bild beschreiben: kako opisati fotografiju na usmenom delu",
+  "lead": "Opisati fotografiju je lakše nego što izgleda, ako znaš čime da počneš i čime da završiš.",
+  "parts": {
+    "h": "Od čega se sastoji odgovor",
+    "text": "Dobar opis ima tri dela. Prvo kažeš šta je na fotografiji uopšte. Zatim opisuješ detalje: ko gde stoji i šta radi. Na kraju dodaješ sopstveno mišljenje ili iskustvo.",
+    "s1": { "title": "Opšta slika", "text": "Gde je to i šta se dešava." },
+    "s2": { "title": "Detalji", "text": "Ljudi, predmeti, radnje." },
+    "s3": { "title": "Tvoje mišljenje", "text": "Pretpostavka ili tvoje iskustvo." }
+  },
+  "phrases": {
+    "h": "Fraze kojima je lako početi",
+    "p1": { "de": "Auf dem Foto sehe ich …", "uk": "Na fotografiji vidim …" },
+    "p2": { "de": "Im Vordergrund steht …", "uk": "U prvom planu stoji …" },
+    "p3": { "de": "Im Hintergrund sieht man …", "uk": "U pozadini se vidi …" },
+    "p4": { "de": "Links / rechts ist …", "uk": "Levo / desno je …" },
+    "p5": { "de": "Ich vermute, dass …", "uk": "Pretpostavljam da …" },
+    "p6": { "de": "Das Foto erinnert mich an …", "uk": "Fotografija me podseća na …" }
+  },
+  "example": {
+    "h": "Primer opisa",
+    "de": "Auf dem Foto sehe ich einen Supermarkt. Im Vordergrund steht eine Kundin an der Kasse. Der Kassierer sitzt links und scannt die Waren. Auf dem Förderband liegen Brot, Milch und Äpfel. Ich vermute, dass die Frau für ihre Familie einkauft. Ich gehe auch meistens am Samstag einkaufen.",
+    "uk": "Na fotografiji vidim supermarket. U prvom planu kod kase stoji kupac. Kasir sedi levo i skenira robu. Na traci su hleb, mleko i jabuke. Pretpostavljam da žena kupuje za porodicu. I ja najčešće idem u kupovinu subotom."
+  },
+  "mistakes": {
+    "h": "Gde se najčešće greši",
+    "m1": "Nabrajaju predmete pojedinačnim rečima umesto rečenicama.",
+    "m2": "Zaborave treći deo: sopstveno mišljenje ili iskustvo.",
+    "m3": "Mešaju padež: ispravno je <span lang=\"de\"><b>auf dem</b> Foto</span> i <span lang=\"de\"><b>im</b> Vordergrund</span>, jer je ovde Dativ."
+  },
+  "practice": {
+    "eyebrow": "Vežba u Eduvii",
+    "title": "Opiši ovu fotografiju naglas",
+    "text": "U formatu „Opiši sliku“ dodiruješ predmete, vidiš reči i opisuješ fotografiju Thorstenu. Greške ispravlja odmah.",
+    "button": "Vežbaj u Eduvii"
+  },
+  "more": {
+    "h": "Čitaj dalje",
+    "r1": { "href": "#", "chip": "Planiranje", "title": "Gemeinsam etwas planen: kako se dogovoriti sa partnerom" },
+    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel za mišljenje i neslaganje" },
+    "r3": { "href": "../beim-arzt/", "chip": "Situacije", "title": "Kod lekara: šta reći i šta pitati" }
+  }
+}

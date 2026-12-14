@@ -1,0 +1,55 @@
+{
+  "metaTitle": "Prüfung hazırlığı · Eduvia",
+  "eyebrow": "Prüfung hazırlığı",
+  "titleLight": "Sözlü bölüm",
+  "titleBold": "sürprizsiz",
+  "lead": "Sınavda gerçek bir insanla yüksek sesle konuşman gerekir. Eduvia'da tam olarak bunu çalışırsın: fotoğraf anlatır, anlaşır ve sorulara cevap verirsin.",
+  "heroButton": "Eduvia'yı indir",
+  "heroNote": "İlk sohbet ücretsiz",
+  "tasks": {
+    "eyebrow": "Neler çalışılabilir",
+    "titleLight": "Sözlü bölümde",
+    "titleBold": "seni bekleyen görevler",
+    "text": "Formatlar, Almanca sözlü sınavın tipik görevleri üzerine kurulu.",
+    "t1": "Kendini tanıtma",
+    "d1": "Serbest sohbette ve hızlı sorularda: kimsin, nerelisin, ne iş yapıyorsun.",
+    "t2": "Resim anlatma",
+    "d2": "Gerçek fotoğraflar, dokununca çıkan kelimeler ve Thorsten ile gördüklerin üzerine sohbet.",
+    "t3": "Birlikte planlama",
+    "d3": "Birlikte planlayalım: önerirsin, tepki verirsin, anlaşırsın.",
+    "t4": "Redemittel",
+    "d4": "Anlatma, görüş, onay ve öneri için hazır ifadeler.",
+    "t5": "Hayattan diyaloglar",
+    "d5": "Rol oyunu: doktor, Jobcenter, kira, iş.",
+    "t6": "Hata analizi",
+    "d6": "Her sohbetten sonra sınava kadar neyi geliştirmen gerektiği görünür."
+  },
+  "bild": {
+    "eyebrow": "Resim anlatma",
+    "titleLight": "Ein Foto",
+    "titleBold": "beschreiben",
+    "text": "Önce hazırlanırsın: fotoğraftaki nesnelere dokunur ve kelimeleri toplarsın. Sonra fotoğrafı Thorsten'e anlatır ve sorularına cevap verirsin.",
+    "link": "Format hakkında daha fazlası"
+  },
+  "plan": {
+    "eyebrow": "Birlikte planlama",
+    "titleLight": "Gemeinsam",
+    "titleBold": "etwas planen",
+    "text": "Thorsten sınavdaki partnerini oynar. Bir kutlama, gezi ya da hediye planlarsınız ve ortak bir karara varmanız gerekir.",
+    "link": "Format hakkında daha fazlası"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Cevabın başladığı",
+    "titleBold": "ifadeler",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Porsiyonlar halinde 1000'den fazla ifade, sohbette alıştırmayla.",
+    "link": "Format hakkında daha fazlası"
+  },
+  "limits": {
+    "eyebrow": "Sınırlar hakkında dürüstçe",
+    "title": "Eduvia'da henüz neler yok",
+    "p1": "Sınav ölçeğine göre puan veren ayrı bir sınav modu henüz yok.",
+    "p2": "Eduvia sözlü bölümü çalıştırır. Yazma, okuma ve dinlemeye ayrıca hazırlan.",
+    "p3": "Eduvia'nın sınav kurumlarıyla bir bağlantısı yoktur ve sonucu garanti etmez. Genellikle eksik kalan pratiği sağlar."
+  }
+}

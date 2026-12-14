@@ -1,0 +1,22 @@
+{
+  "metaTitle": "Страница не найдена · Eduvia",
+  "metaDescription": "Этой страницы нет. Вернись на главную Eduvia или выбери, куда дальше.",
+  "code": "404",
+  "titleLight": "Ошибка?",
+  "titleBold": "Исправим сразу",
+  "text": "Этой страницы нет. Вернись на главную или выбери, куда дальше.",
+  "home": "На главную",
+  "cardLabel": "Исправление",
+  "cardTitle": "Адрес · такой страницы нет",
+  "openedLabel": "Открыто",
+  "openedHost": "geteduvia.com/",
+  "openedPath": "эта-страница",
+  "rightLabel": "Правильно",
+  "rightHost": "geteduvia.com",
+  "ruleLabel": "Правило",
+  "ruleText": "Страницу перенесли или в адресе опечатка. Такое случается даже на C1.",
+  "practice": "Практика",
+  "guides": "Гайды",
+  "pricing": "Цены",
+  "help": "Поддержка"
+}

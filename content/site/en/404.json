@@ -1,0 +1,22 @@
+{
+  "metaTitle": "Page not found · Eduvia",
+  "metaDescription": "This page doesn't exist. Go back to the Eduvia home page or choose where to go next.",
+  "code": "404",
+  "titleLight": "A mistake?",
+  "titleBold": "Fixed right away",
+  "text": "This page doesn't exist. Go back to the home page or choose where to go next.",
+  "home": "Go to home page",
+  "cardLabel": "Correction",
+  "cardTitle": "Address · no such page",
+  "openedLabel": "Opened",
+  "openedHost": "geteduvia.com/",
+  "openedPath": "this-page",
+  "rightLabel": "Correct",
+  "rightHost": "geteduvia.com",
+  "ruleLabel": "Rule",
+  "ruleText": "The page has moved or there is a typo in the address. It happens even at C1.",
+  "practice": "Practice",
+  "guides": "Guides",
+  "pricing": "Pricing",
+  "help": "Support"
+}

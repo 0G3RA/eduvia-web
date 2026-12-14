@@ -1,0 +1,55 @@
+{
+  "metaTitle": "Prüfung prep · Eduvia",
+  "eyebrow": "Prüfung prep",
+  "titleLight": "The speaking part",
+  "titleBold": "without surprises",
+  "lead": "In the exam you have to speak out loud with a real person. With Eduvia you practice exactly that: you describe photos, make plans together and answer questions.",
+  "heroButton": "Download Eduvia",
+  "heroNote": "First conversation is free",
+  "tasks": {
+    "eyebrow": "What you can practice",
+    "titleLight": "The tasks waiting for you",
+    "titleBold": "in the speaking part",
+    "text": "The formats are built on typical tasks from the German speaking exam.",
+    "t1": "Talking about yourself",
+    "d1": "In free talk and quick questions: who you are, where you're from, what you do.",
+    "t2": "Describing a picture",
+    "d2": "Real photos, words at a tap and a conversation with Thorsten about what you see.",
+    "t3": "Planning together",
+    "d3": "Let's plan together: you suggest, respond and agree.",
+    "t4": "Redemittel",
+    "d4": "Ready-made phrases for describing, giving an opinion, agreeing and suggesting.",
+    "t5": "Everyday dialogues",
+    "d5": "Role play: the doctor, Jobcenter, renting, work.",
+    "t6": "Mistake review",
+    "d6": "After every conversation you see what to improve before the exam."
+  },
+  "bild": {
+    "eyebrow": "Describing a picture",
+    "titleLight": "Ein Foto",
+    "titleBold": "beschreiben",
+    "text": "First you prepare: tap objects in the photo and collect words. Then you describe the photo to Thorsten and answer his questions.",
+    "link": "More about the format"
+  },
+  "plan": {
+    "eyebrow": "Planning together",
+    "titleLight": "Gemeinsam",
+    "titleBold": "etwas planen",
+    "text": "Thorsten plays your exam partner. You plan a party, a trip or a present and have to reach an agreement.",
+    "link": "More about the format"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Phrases that",
+    "titleBold": "start your answer",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Over 1000 phrases in small batches, with practice in conversation.",
+    "link": "More about the format"
+  },
+  "limits": {
+    "eyebrow": "Honest about the limits",
+    "title": "What Eduvia doesn't have yet",
+    "p1": "There is no separate exam mode with scoring on the exam scale yet.",
+    "p2": "Eduvia trains the speaking part. Prepare writing, reading and listening separately.",
+    "p3": "Eduvia is not affiliated with any exam provider and does not guarantee a result. It gives you the practice that is usually missing."
+  }
+}

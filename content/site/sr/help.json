@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Pitanja i podrška · Eduvia",
+  "eyebrow": "Pitanja i podrška",
+  "titleLight": "Pitanja",
+  "titleBold": "i odgovori",
+  "lead": "Najčešća pitanja o Eduvii. Ako ovde nema odgovora, piši nam ispod.",
+  "faq": {
+    "title": "O aplikaciji",
+    "q1": "Po čemu je ovo bolje od običnog AI četa?",
+    "a1": "Eduvia pokazuje grešku odmah u razgovoru, dodaje nove reči u rečnik i vraća slabe tačke u sledećim razgovorima. Čet to sam neće uraditi.",
+    "q2": "Šta je besplatno?",
+    "a2": "Prvi razgovor sa analizom, rečnik sa karticama i Redemittel. Dalje razgovore otključava Eduvia Pro.",
+    "q3": "Da li mi treba mikrofon?",
+    "a3": "Da. Eduvia je napravljena za razgovor naglas, pa će aplikacija tražiti pristup mikrofonu.",
+    "q4": "Sa kog nivoa mogu da počnem?",
+    "a4": "Sa bilo kog. U prvom razgovoru Thorsten određuje tvoj nivo i dalje govori tako da te razumeš.",
+    "q5": "Da li Eduvia sprema za Prüfung?",
+    "a5": "Za usmeni deo da: tu su Opiši sliku, Planirajmo zajedno i Redemittel. Posebnog režima ispita za sada nema.",
+    "q6": "Na kojim jezicima su objašnjenja?",
+    "a6": "Na deset: ukrajinskom, engleskom, nemačkom, ruskom, turskom, italijanskom, albanskom, poljskom, rumunskom i srpskom.",
+    "q7": "Koliko traje razgovor?",
+    "a7": "Koliko želiš, do 50 minuta odjednom.",
+    "q8": "Da li se moj glas čuva?",
+    "a8": "Ne. Audio se koristi samo tokom razgovora. Čuva se tekst razgovora, dok ne obrišeš nalog.",
+    "q9": "Kako da otkažem pretplatu?",
+    "a9": "U podešavanjima App Store-a ili Google Play-a. Brisanje naloga ne otkazuje pretplatu.",
+    "q10": "Kako da obrišem nalog?",
+    "a10": "U aplikaciji: Profil, zatim „Obriši nalog“. Ili pošalji zahtev sa stranice „Obriši nalog“."
+  },
+  "support": {
+    "eyebrow": "Podrška",
+    "titleLight": "Nisi našao odgovor?",
+    "titleBold": "Piši nam",
+    "text": "Odgovara sam programer, obično u roku od dan-dva. Piši na bilo kom od deset jezika sajta.",
+    "deleteLink": "Obriši nalog"
+  },
+  "form": {
+    "name": "Ime (nije obavezno)",
+    "email": "Email, da bismo mogli da odgovorimo",
+    "message": "Poruka",
+    "send": "Pošalji",
+    "note": "Ime, email i tekst čuvaju se 60 dana, da bismo mogli da odgovorimo.",
+    "noteMore": "IP adresu ne čuvamo. Detalji u odeljku 3.10 ",
+    "notePolicy": "Politike privatnosti",
+    "controller": "Odgovorno lice: Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland. Email: "
+  }
+}

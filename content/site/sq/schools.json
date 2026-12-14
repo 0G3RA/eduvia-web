@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Për shkolla dhe mësues · Eduvia",
+  "eyebrow": "Për shkolla dhe mësues",
+  "titleLight": "Praktikë bisede",
+  "titleBold": "mes mësimeve",
+  "lead": "Në mësim nuk ka kohë që të flasë secili. Me Eduvia nxënësit flasin në shtëpi dhe vijnë në mësim tashmë të çliruar.",
+  "gets": {
+    "eyebrow": "Çfarë marrin nxënësit",
+    "titleLight": "Flasin çdo ditë",
+    "titleBold": "jo një herë në javë",
+    "t1": "Bisedë pa frikë",
+    "d1": "Të gabosh para Thorsten nuk të vjen turp. Ai ndreq me qetësi dhe menjëherë.",
+    "t2": "Tema nga libri",
+    "d2": "Lojëra me role nga jeta: mjeku, Jobcenter, banesa, puna.",
+    "t3": "Përgatitje për pjesën me gojë",
+    "d3": "Përshkrimi i figurës, planifikimi i përbashkët dhe Redemittel.",
+    "t4": "Analizë pas çdo bisede",
+    "d4": "Nxënësi i sheh gabimet e veta dhe mund t'ia tregojë analizën mësuesit.",
+    "t5": "Shpjegime në gjuhën amtare",
+    "d5": "10 gjuhë, mes tyre ukrainisht, turqisht dhe rusisht.",
+    "t6": "Çdo nivel",
+    "d6": "Nga A1 te C1. Thorsten përshtatet vetë."
+  },
+  "how": {
+    "eyebrow": "Si funksionon në kurs",
+    "titleLight": "Tre hapa",
+    "titleBold": "pa konfigurime",
+    "t1": "Nxënësit instalojnë aplikacionin",
+    "d1": "iOS ose Android. Biseda e parë është falas.",
+    "t2": "Ju jepni temën",
+    "d2": "Për shembull: «Në shtëpi bëni lojën me role Te mjeku».",
+    "t3": "Në mësim e diskutoni",
+    "d3": "Nxënësit sjellin analizën dhe pyetje për gabimet e tyre."
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "titleLight": "Doni ta provoni",
+    "titleBold": "me grupin?",
+    "text": "Na shkruani sa nxënës keni. Biem dakord për një kod promocional për grupin dhe ju dërgojmë një udhëzim të shkurtër për nxënësit."
+  },
+  "form": {
+    "school": "Shkolla ose kursi",
+    "email": "Email",
+    "message": "Sa nxënës keni dhe në cilin nivel",
+    "send": "Dërgo"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "sample": true,
+  "back": "Vodiči · Situacije",
+  "chips": { "c1": "Situacije", "c2": "A2", "c3": "Zdravlje" },
+  "title": "Kod lekara: šta reći i šta pitati",
+  "lead": "Beim Arzt. Četiri stvari koje treba da umeš da kažeš na pregledu, fraze za svaku i kratak dijalog.",
+  "needs": {
+    "h": "Šta treba da umeš da kažeš",
+    "n1": "Opiši simptome",
+    "n2": "Reci koliko to traje",
+    "n3": "Pitaj za lekove",
+    "n4": "Dogovori sledeći Termin"
+  },
+  "phrases": {
+    "h": "Fraze za pregled",
+    "p1": { "de": "Ich habe seit drei Tagen …", "uk": "Već tri dana imam …" },
+    "p2": { "de": "Mir ist schwindelig.", "uk": "Vrti mi se u glavi." },
+    "p3": { "de": "Es tut hier weh.", "uk": "Boli me ovde." },
+    "p4": { "de": "Wie oft soll ich das nehmen?", "uk": "Koliko često to da uzimam?" },
+    "p5": { "de": "Brauche ich eine Krankschreibung?", "uk": "Da li mi treba bolovanje?" },
+    "p6": { "de": "Wann soll ich wiederkommen?", "uk": "Kada da dođem ponovo?" }
+  },
+  "dialog": {
+    "h": "Kratak dijalog",
+    "d1": { "role": "Lekar", "de": "Was fehlt Ihnen?", "uk": "Šta vas muči?" },
+    "d2": { "role": "Ti", "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.", "uk": "Već tri dana me boli grlo i imam temperaturu." },
+    "d3": { "role": "Lekar", "de": "Haben Sie auch Husten?", "uk": "Imate li i kašalj?" },
+    "d4": { "role": "Ti", "de": "Ja, vor allem nachts.", "uk": "Da, naročito noću." },
+    "d5": { "role": "Lekar", "de": "Ich verschreibe Ihnen etwas gegen die Schmerzen.", "uk": "Prepisaću vam nešto protiv bolova." },
+    "d6": { "role": "Ti", "de": "Wie oft soll ich das Medikament nehmen?", "uk": "Koliko često da uzimam lek?" }
+  },
+  "practice": {
+    "eyebrow": "Vežba u Eduvii",
+    "title": "Uvežbaj posetu lekaru",
+    "text": "U igri uloga Thorsten igra lekara. Prolaziš razgovor korak po korak i vidiš šta si već rekao, a šta još nisi.",
+    "button": "Prođi u Eduvii"
+  },
+  "more": {
+    "h": "Druge situacije",
+    "r1": { "href": "#", "chip": "Situacije", "title": "Termin u Jobcenteru: razgovor korak po korak" },
+    "r2": { "href": "#", "chip": "Situacije", "title": "Razgledanje stana: pitanja za stanodavca" },
+    "r3": { "href": "../bild-beschreiben/", "chip": "Opis slike", "title": "Bild beschreiben: kako opisati fotografiju na usmenom delu" }
+  }
+}

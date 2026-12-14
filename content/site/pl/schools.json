@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Dla szkół i nauczycieli · Eduvia",
+  "eyebrow": "Dla szkół i nauczycieli",
+  "titleLight": "Praktyka mówienia",
+  "titleBold": "między lekcjami",
+  "lead": "Na lekcji brakuje czasu, żeby każdy się wypowiedział. Z Eduvią uczniowie mówią w domu, a na lekcję przychodzą już rozgadani.",
+  "gets": {
+    "eyebrow": "Co dostają uczniowie",
+    "titleLight": "Mówią codziennie,",
+    "titleBold": "a nie raz w tygodniu",
+    "t1": "Rozmowa bez stresu",
+    "d1": "Pomyłka przy Thorstenie to nie wstyd. Poprawia spokojnie i od razu.",
+    "t2": "Tematy z podręcznika",
+    "d2": "Odgrywanie ról z życia: lekarz, Jobcenter, mieszkanie, praca.",
+    "t3": "Przygotowanie do części ustnej",
+    "d3": "Opis obrazka, wspólne planowanie i Redemittel.",
+    "t4": "Omówienie po każdej rozmowie",
+    "d4": "Uczeń widzi swoje błędy i może pokazać omówienie nauczycielowi.",
+    "t5": "Wyjaśnienia w języku ojczystym",
+    "d5": "10 języków, w tym ukraiński, turecki i rosyjski.",
+    "t6": "Dowolny poziom",
+    "d6": "Od A1 do C1. Thorsten sam się dopasowuje."
+  },
+  "how": {
+    "eyebrow": "Jak to działa na kursie",
+    "titleLight": "Trzy kroki",
+    "titleBold": "bez konfiguracji",
+    "t1": "Uczniowie instalują aplikację",
+    "d1": "iOS lub Android. Pierwsza rozmowa jest bezpłatna.",
+    "t2": "Państwo zadają temat",
+    "d2": "Na przykład: „W domu przejdźcie odgrywanie ról U lekarza”.",
+    "t3": "Na lekcji omawiają Państwo",
+    "d3": "Uczniowie przynoszą omówienie i pytania o swoje błędy."
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "titleLight": "Chcą Państwo spróbować",
+    "titleBold": "z grupą?",
+    "text": "Prosimy napisać, ilu mają Państwo uczniów. Ustalimy kod promocyjny dla grupy i wyślemy krótką instrukcję dla uczniów."
+  },
+  "form": {
+    "school": "Szkoła lub kurs",
+    "email": "E-mail",
+    "message": "Ilu mają Państwo uczniów i na jakim poziomie",
+    "send": "Wyślij"
+  }
+}

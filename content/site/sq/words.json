@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Fjalët · Eduvia",
+  "eyebrow": "Fjalët",
+  "titleLight": "Fjalori",
+  "titleBold": "nga bisedat e tua",
+  "lead": "Këtu janë fjalët që u thanë vërtet në bisedat e tua. Me nyjën, format dhe frazën ku i dëgjove.",
+  "heroButton": "Shkarko Eduvia",
+  "heroNote": "Biseda e parë është falas",
+  "how": {
+    "eyebrow": "Si funksionon",
+    "titleLight": "Nga biseda",
+    "titleBold": "te kujtesa",
+    "t1": "Fjala del në bisedë",
+    "d1": "Thorsten përdori një fjalë të re ose ta sugjeroi.",
+    "t2": "E shton me një prekje",
+    "d2": "Ose shtohet vetë pas analizës.",
+    "t3": "E përsërit sipas planit",
+    "d3": "Kartat vijnë pikërisht kur fjala fillon të harrohet.",
+    "t4": "E përdor përsëri",
+    "d4": "Thorsten e kthen fjalën në bisedat e radhës."
+  },
+  "page": {
+    "eyebrow": "Faqja e fjalës",
+    "titleLight": "Çdo fjalë",
+    "titleBold": "me të gjitha format",
+    "text": "Emri ka nyjën, shumësin dhe rasat. Folja ka tri format bazë dhe zgjedhimin. Gjithçka mund ta dëgjosh.",
+    "k1": "Emrat",
+    "v1": "nyja, shumësi, rasat",
+    "k2": "Foljet",
+    "v2": "Präsens, Präteritum, Perfekt",
+    "k3": "Shembull",
+    "v3": "fraza nga biseda jote"
+  },
+  "more": {
+    "eyebrow": "Çfarë tjetër ka skeda",
+    "titleLight": "Kuverta, nyje",
+    "titleBold": "dhe fjalët e tua",
+    "t1": "Kuverta",
+    "d1": "Grupe fjalësh të gatshme sipas temave dhe niveleve. Shton ato që të duhen.",
+    "t2": "Nyjet",
+    "d2": "Stërvitje e veçantë për der, die, das me fjalët e fjalorit tënd.",
+    "t3": "Fjalët e tua",
+    "d3": "Shto një fjalë me dorë dhe Eduvia gjen vetë format dhe përkthimin.",
+    "t4": "Përsëritje",
+    "d4": "Kartë, zgjedhje nga opsionet ose shkrim i fjalës.",
+    "t5": "Për sot",
+    "d5": "Sheh sa fjalë presin për përsëritje.",
+    "t6": "Kërko",
+    "d6": "Gjej çdo fjalë në fjalorin tënd."
+  }
+}

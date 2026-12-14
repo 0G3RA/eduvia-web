@@ -1,0 +1,55 @@
+{
+  "metaTitle": "Përgatitje për Prüfung · Eduvia",
+  "eyebrow": "Përgatitje për Prüfung",
+  "titleLight": "Pjesa me gojë",
+  "titleBold": "pa surpriza",
+  "lead": "Në provim duhet të flasësh me zë me një njeri të gjallë. Në Eduvia stërvit pikërisht këtë: përshkruan foto, merresh vesh dhe u përgjigjesh pyetjeve.",
+  "heroButton": "Shkarko Eduvia",
+  "heroNote": "Biseda e parë është falas",
+  "tasks": {
+    "eyebrow": "Çfarë mund të stërvitësh",
+    "titleLight": "Detyrat që të presin",
+    "titleBold": "në pjesën me gojë",
+    "text": "Formatet bazohen në detyrat tipike të provimit me gojë të gjermanishtes.",
+    "t1": "Prezantimi i vetes",
+    "d1": "Në bisedën e lirë dhe në pyetjet e shpejta: kush je, nga vjen, me çfarë merresh.",
+    "t2": "Përshkrimi i figurës",
+    "d2": "Foto të vërteta, fjalë me prekje dhe bisedë me Thorsten për atë që sheh.",
+    "t3": "Planifikimi i përbashkët",
+    "d3": "Planifikojmë bashkë: propozon, reagon, merresh vesh.",
+    "t4": "Redemittel",
+    "d4": "Fraza të gatshme për përshkrim, mendim, pajtim dhe propozim.",
+    "t5": "Dialogë nga jeta",
+    "d5": "Lojë me role: mjeku, Jobcenter, qiraja, puna.",
+    "t6": "Analiza e gabimeve",
+    "d6": "Pas çdo bisede sheh çfarë duhet të përmirësosh para provimit."
+  },
+  "bild": {
+    "eyebrow": "Përshkrimi i figurës",
+    "titleLight": "Ein Foto",
+    "titleBold": "beschreiben",
+    "text": "Fillimisht përgatitesh: prek sendet në foto dhe mbledh fjalët. Pastaj ia përshkruan foton Thorsten dhe u përgjigjesh pyetjeve të tij.",
+    "link": "Më shumë për formatin"
+  },
+  "plan": {
+    "eyebrow": "Planifikimi i përbashkët",
+    "titleLight": "Gemeinsam",
+    "titleBold": "etwas planen",
+    "text": "Thorsten luan partnerin tënd në provim. Planifikoni një festë, një udhëtim ose një dhuratë dhe duhet të merreni vesh.",
+    "link": "Më shumë për formatin"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Frazat me të cilat",
+    "titleBold": "fillon përgjigjja",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Mbi 1000 fraza në pjesë, me stërvitje në bisedë.",
+    "link": "Më shumë për formatin"
+  },
+  "limits": {
+    "eyebrow": "Sinqerisht për kufijtë",
+    "title": "Çfarë nuk ka ende Eduvia",
+    "p1": "Ende nuk ka modalitet të veçantë provimi me vlerësim sipas shkallës së provimit.",
+    "p2": "Eduvia stërvit pjesën me gojë. Për shkrimin, leximin dhe dëgjimin përgatitu veçmas.",
+    "p3": "Eduvia nuk ka lidhje me organizatorët e provimeve dhe nuk garanton rezultatin. Të jep praktikën që zakonisht mungon."
+  }
+}

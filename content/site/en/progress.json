@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Progress · Eduvia",
+  "eyebrow": "Progress",
+  "titleLight": "See your progress",
+  "titleBold": "every week",
+  "lead": "Your level grows from conversations, not tests. Eduvia shows how you sound, which mistakes are fading and how much you have already spoken.",
+  "heroButton": "Download Eduvia",
+  "heroNote": "First conversation is free",
+  "tab": {
+    "eyebrow": "What the tab shows",
+    "titleLight": "One measure",
+    "titleBold": "on every screen",
+    "text": "All numbers are counted from your conversations. Switch between week, month or all time.",
+    "t1": "Level",
+    "d1": "From A1 to C1, and the percentage to the next one.",
+    "t2": "How you sound",
+    "d2": "Grammar, vocabulary, fluency and comprehension for the week.",
+    "t3": "This week",
+    "d3": "Day streak, talk time and number of conversations.",
+    "t4": "Mistakes",
+    "d4": "Sorted by rule, with a trend over the weeks.",
+    "t5": "Words and phrases",
+    "d5": "How many are in your vocabulary and how many you have learned.",
+    "t6": "Conversation history",
+    "d6": "You can reopen every breakdown."
+  },
+  "errors": {
+    "eyebrow": "Mistakes",
+    "titleLight": "All your mistakes",
+    "titleBold": "sorted by rule",
+    "text": "Cases, articles, word order. For each rule you see whether the mistake is new, recurring or already fading.",
+    "k1": "Categories",
+    "v1": "cases, verbs, articles and more",
+    "k2": "Rule page",
+    "v2": "an explanation and your examples",
+    "k3": "Trend",
+    "v3": "how many times a week"
+  },
+  "plan": {
+    "eyebrow": "Daily plan",
+    "titleLight": "Open the app",
+    "titleBold": "and know what to do",
+    "text": "A short plan waits on the home screen: words, a warm-up, phrases, practice and a conversation. The steps go from simple up to the conversation.",
+    "k1": "Words",
+    "v1": "the key ones for today",
+    "k2": "Quick questions and Redemittel",
+    "v2": "a warm-up before the conversation",
+    "k3": "Practice and conversation",
+    "v3": "the main part of the day"
+  }
+}
