@@ -1,0 +1,6 @@
+{
+  "route": "/pricing/",
+  "title": "Ціни · Eduvia",
+  "description": "{{page.lead}}",
+  "cta": true
+}

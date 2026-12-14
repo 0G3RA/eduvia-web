@@ -1,0 +1,6 @@
+{
+  "route": "/download/",
+  "title": "Завантаження · Eduvia",
+  "description": "{{page.lead}}",
+  "cta": false
+}

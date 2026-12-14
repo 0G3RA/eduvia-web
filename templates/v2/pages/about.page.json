@@ -1,0 +1,6 @@
+{
+  "route": "/about/",
+  "title": "Про проєкт · Eduvia",
+  "description": "{{page.lead}}",
+  "cta": true
+}

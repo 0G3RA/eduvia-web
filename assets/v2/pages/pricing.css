@@ -1,0 +1,62 @@
+/* Pricing (boards Pricing 1440, M_Pricing 390; SPEC 3.7) */
+.pg-pricing .pr-hero-t{flex:1 1 500px;max-width:820px;padding-top:64px;padding-bottom:96px}
+/* plans */
+.pg-pricing .pr-plans{padding-top:64px}
+.pg-pricing .pr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pg-pricing .pr-card{padding:32px;border-radius:var(--r-32);background:#FFFFFF;box-shadow:var(--sh-card);display:flex;flex-direction:column}
+.pg-pricing .pr-card--pro{position:relative;background:var(--ink);color:#FFFFFF;box-shadow:var(--sh-dark-card-pro)}
+.pg-pricing .pr-name{font-size:16px;font-weight:800}
+.pg-pricing .pr-head{display:flex;align-items:center;justify-content:space-between}
+.pg-pricing .pr-badge{height:28px;padding:0 12px;border-radius:var(--r-pill);background:var(--brand);color:var(--ink);display:flex;align-items:center;font-size:12.5px;font-weight:800}
+.pg-pricing .pr-pline{display:flex;align-items:baseline;gap:10px;margin-top:18px}
+.pg-pricing .pr-price{font-size:52px;font-weight:800;letter-spacing:-2.4px;line-height:1}
+.pg-pricing .pr-price--solo{margin-top:18px}
+.pg-pricing .pr-per{font-size:16px;color:var(--muted)}
+.pg-pricing .pr-sub{font-size:14.5px;color:var(--muted);margin-top:10px}
+.pg-pricing .pr-card--pro .pr-per,.pg-pricing .pr-card--pro .pr-sub{color:var(--on-dark-3)}
+.pg-pricing .pr-list{display:flex;flex-direction:column;gap:12px;margin-top:26px;font-size:15.5px;line-height:1.4;color:var(--text)}
+.pg-pricing .pr-card--pro .pr-list{color:inherit}
+.pg-pricing .pr-btn-soft{margin-top:auto;display:flex;align-items:center;justify-content:center;height:56px;border-radius:var(--r-pill);background:var(--soft);font-size:16px;font-weight:800}
+.pg-pricing .pr-btn-white{margin-top:30px;display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 7px 0 24px;border-radius:var(--r-pill);background:#FFFFFF;color:var(--ink);font-size:16px;font-weight:800}
+.pg-pricing .pr-btn-white:hover{color:var(--ink)}
+.pg-pricing .pr-note{margin:18px 0 0;font-size:13.5px;color:var(--muted)}
+/* comparison table (P14) */
+.pg-pricing .pr-shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px}
+.pg-pricing .pr-table{margin-top:44px;padding:8px 32px 12px;border-radius:var(--r-32);background:#FFFFFF;box-shadow:var(--sh-card);overflow-x:auto}
+.pg-pricing .pr-table-in{min-width:640px}
+.pg-pricing .pr-th,.pg-pricing .pr-row{display:grid;grid-template-columns:minmax(0,1fr) 180px 180px;align-items:center;min-height:64px;gap:12px}
+.pg-pricing .pr-th{font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+.pg-pricing .pr-th-pro{color:var(--ink)}
+.pg-pricing .pr-row{border-top:1px solid var(--line)}
+.pg-pricing .pr-feat{font-size:16px;font-weight:700}
+.pg-pricing .pr-c{text-align:center}
+.pg-pricing .pr-yes{width:28px;height:28px;border-radius:50%;background:var(--ink);color:#FFFFFF;display:inline-flex;align-items:center;justify-content:center}
+.pg-pricing .pr-no{font-size:15px;color:var(--faint)}
+.pg-pricing .pr-first{font-size:14.5px;font-weight:700;color:var(--text)}
+.pg-pricing .pr-m{display:none}
+/* about payment */
+.pg-pricing .pr-pay{display:flex;flex-wrap:wrap;gap:40px}
+.pg-pricing .pr-pay-l{flex:1 1 320px}
+.pg-pricing .pr-pay-h{margin:0;font-size:48px;font-weight:800;letter-spacing:-2px;line-height:1.04}
+.pg-pricing .pr-faq{flex:2 1 600px;padding:6px 30px;border-radius:var(--r-32);background:#FFFFFF;box-shadow:var(--sh-card)}
+.pg-pricing .pr-qa{padding:24px 0}
+.pg-pricing .pr-qa+.pr-qa{border-top:1px solid var(--line)}
+.pg-pricing .pr-q{margin:0;font-size:19px;font-weight:800;letter-spacing:-0.3px}
+.pg-pricing .pr-a{margin:8px 0 0;font-size:16px;line-height:1.55;color:var(--text-2)}
+@media (max-width:767px){
+  .pg-pricing .pr-hero-t{flex:1 1 100%;padding-top:8px;padding-bottom:56px}
+  .pg-pricing .pr-plans{padding-top:56px}
+  .pg-pricing .pr-grid{grid-template-columns:repeat(1,minmax(0,1fr))}
+  .pg-pricing .pr-card{padding:24px;border-radius:var(--r-28)}
+  .pg-pricing .pr-price{font-size:38px;letter-spacing:-1.3px}
+  .pg-pricing .pr-btn-soft{margin-top:24px}
+  .pg-pricing .pr-table{padding:8px 20px 12px}
+  .pg-pricing .pr-table-in{min-width:0}
+  .pg-pricing .pr-th,.pg-pricing .pr-row{grid-template-columns:minmax(0,1fr) 76px 52px}
+  .pg-pricing .pr-d{display:none}
+  .pg-pricing .pr-m{display:inline}
+  .pg-pricing .pr-pay{gap:24px}
+  .pg-pricing .pr-pay-h{font-size:28px;letter-spacing:-1.1px}
+  .pg-pricing .pr-faq{flex:1 1 100%;padding:4px 22px}
+  .pg-pricing .pr-q{font-size:17px}
+}

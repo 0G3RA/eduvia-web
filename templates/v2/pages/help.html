@@ -1,0 +1,94 @@
+<section class="hero g-green">
+{{> hero-glows}}
+{{> header}}
+<div class="hero-in" id="main">
+<div class="hp-hero-t">
+<span class="eyebrow eyebrow--hero"><span class="dot" aria-hidden="true"></span>{{page.eyebrow}}</span>
+<h1 class="tt h1-inner"><span class="tt-l">{{page.titleLight}}</span><span class="tt-b">{{page.titleBold}}</span></h1>
+<p class="lead">{{page.lead}}</p>
+</div>
+</div>
+</section>
+<section class="sec hp-faq-sec">
+<div class="hp-faq-row">
+<div class="hp-faq-l"><h2 class="hp-faq-h">{{page.faq.title}}</h2></div>
+<div class="hp-faq">
+<div class="hp-qa"><h3 class="hp-q">{{page.faq.q1}}</h3><p class="hp-a">{{page.faq.a1}}</p></div>
+<div class="hp-qa"><h3 class="hp-q">{{page.faq.q2}}</h3><p class="hp-a">{{page.faq.a2}}</p></div>
+<div class="hp-qa"><h3 class="hp-q">{{page.faq.q3}}</h3><p class="hp-a">{{page.faq.a3}}</p></div>
+<div class="hp-qa"><h3 class="hp-q">{{page.faq.q4}}</h3><p class="hp-a">{{page.faq.a4}}</p></div>
+<div class="hp-qa"><h3 class="hp-q">{{page.faq.q5}}</h3><p class="hp-a">{{page.faq.a5}}</p></div>
+<div class="hp-qa"><h3 class="hp-q">{{page.faq.q6}}</h3><p class="hp-a">{{page.faq.a6}}</p></div>
+<div class="hp-qa"><h3 class="hp-q">{{page.faq.q7}}</h3><p class="hp-a">{{page.faq.a7}}</p></div>
+<div class="hp-qa"><h3 class="hp-q">{{page.faq.q8}}</h3><p class="hp-a">{{page.faq.a8}}</p></div>
+<div class="hp-qa"><h3 class="hp-q">{{page.faq.q9}}</h3><p class="hp-a">{{page.faq.a9}}</p></div>
+<div class="hp-qa"><h3 class="hp-q">{{page.faq.q10}}</h3><p class="hp-a">{{page.faq.a10}}</p></div>
+</div>
+</div>
+</section>
+<section class="sec">
+<div class="hp-sup">
+<div class="hp-sup-l">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.support.eyebrow}}</span>
+<h2 class="tt hp-sup-h"><span class="tt-l">{{page.support.titleLight}}</span><span class="tt-b">{{page.support.titleBold}}</span></h2>
+<p class="para">{{page.support.text}}</p>
+<a class="link-arw" href="{{$.to.delete}}">{{page.support.deleteLink}}{{> i-arrow}}</a>
+</div>
+<form class="v2-form" id="contact" data-contact-form>
+<label class="v2-lbl">{{page.form.name}}<input class="v2-in" type="text" name="name" autocomplete="name" maxlength="100"></label>
+<label class="v2-lbl">{{page.form.email}}<input class="v2-in" type="email" name="email" autocomplete="email" required maxlength="254"></label>
+<label class="v2-lbl">{{page.form.message}}<textarea class="v2-in v2-ta" name="message" rows="5" required minlength="10" maxlength="2000"></textarea></label>
+<div class="v2-hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<button class="v2-send" type="submit">{{page.form.send}}<span class="arw arw--42">{{> i-arrow}}</span></button>
+<span class="v2-note">{{page.form.note}} {{page.form.noteMore}}<a href="{{$.to.privacy}}">{{page.form.notePolicy}}</a>. {{page.form.controller}}<a href="mailto:{{$.mail}}">{{$.mail}}</a></span>
+</form>
+{{> form-states}}
+</div>
+</section>
+<script>
+// Help contact form: the same request as the old /contact/ page (POST /public/contact, JSON
+// {name, email, message, honeypot}, 202 = accepted). Field checks use the browser's own
+// constraint validation (required, type=email, minlength); the boards draw no field error state
+// (SPEC G-22). Any non-202 answer or a network error shows the board's error card; the text stays
+// in the form, and "Try again" brings the form back.
+(function () {
+  var form = document.querySelector("[data-contact-form]");
+  if (!form || !window.fetch) return;
+  var wrap = form.parentNode;
+  var ok = wrap.querySelector('[data-form-state="ok"]');
+  var err = wrap.querySelector('[data-form-state="err"]');
+  var button = form.querySelector('button[type="submit"]');
+  function show(state) {
+    form.hidden = state !== "form";
+    ok.hidden = state !== "ok";
+    err.hidden = state !== "err";
+    var card = state === "ok" ? ok : state === "err" ? err : null;
+    if (card) { card.setAttribute("tabindex", "-1"); card.focus(); }
+  }
+  wrap.querySelector("[data-form-retry]").addEventListener("click", function () {
+    show("form");
+    form.elements.message.focus();
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    button.disabled = true;
+    fetch("https://api.geteduvia.com/public/contact", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        name: form.elements.name.value,
+        email: form.elements.email.value,
+        message: form.elements.message.value,
+        honeypot: form.elements.website.value
+      })
+    }).then(function (res) {
+      button.disabled = false;
+      if (res.status === 202) { form.reset(); show("ok"); } else show("err");
+    }, function () {
+      button.disabled = false;
+      show("err");
+    });
+  });
+})();
+</script>

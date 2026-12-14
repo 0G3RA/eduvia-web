@@ -1,0 +1,41 @@
+/* Help (boards Help 1440, M_Help 390; SPEC 3.9) */
+.pg-help .hp-hero-t{flex:1 1 500px;max-width:820px;padding-top:64px;padding-bottom:96px}
+/* FAQ */
+.pg-help .hp-faq-sec{padding-top:96px}
+.pg-help .hp-faq-row{display:flex;flex-wrap:wrap;gap:40px}
+.pg-help .hp-faq-l{flex:1 1 280px}
+.pg-help .hp-faq-h{margin:0;font-size:44px;font-weight:800;letter-spacing:-1.8px;line-height:1.06}
+.pg-help .hp-faq{flex:2 1 600px;padding:6px 30px;border-radius:var(--r-32);background:#FFFFFF;box-shadow:var(--sh-card)}
+.pg-help .hp-qa{padding:24px 0}
+.pg-help .hp-qa+.hp-qa{border-top:1px solid var(--line)}
+.pg-help .hp-q{margin:0;font-size:19px;font-weight:800;letter-spacing:-0.3px}
+.pg-help .hp-a{margin:8px 0 0;font-size:16px;line-height:1.55;color:var(--text-2)}
+/* support + form (P12) */
+.pg-help .hp-sup{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
+.pg-help .hp-sup-l{flex:1 1 380px}
+.pg-help .hp-sup-h{margin-top:18px}
+.pg-help .hp-sup-h .tt-l{font-size:32px}
+.pg-help .hp-sup-h .tt-b{font-size:48px}
+.pg-help .v2-form{flex:1 1 420px;padding:36px;border-radius:var(--r-32);background:#FFFFFF;box-shadow:var(--sh-card);display:flex;flex-direction:column;gap:16px;margin:0}
+.pg-help .v2-lbl{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:700}
+.pg-help .v2-in{height:56px;padding:0 18px;border-radius:var(--r-16);border:1.5px solid var(--line-3);background:#FFFFFF;font-family:inherit;font-size:16px;color:var(--ink);box-sizing:border-box;width:100%;margin:0}
+.pg-help .v2-ta{height:150px;padding:14px 18px;resize:vertical}
+.pg-help .v2-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.pg-help .v2-send{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 7px 0 24px;border:0;border-radius:var(--r-pill);background:var(--ink);color:#FFFFFF;font-size:16px;font-weight:800;cursor:pointer}
+.pg-help .v2-send:disabled{cursor:progress}
+.pg-help .v2-note{font-size:13px;line-height:1.45;color:var(--muted)}
+/* links in the note: the board's small-text link style (cookie banner policy link) */
+.pg-help .v2-note a{font-weight:800;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:767px){
+  .pg-help .hp-hero-t{flex:1 1 100%;padding-top:8px;padding-bottom:56px}
+  .pg-help .hp-faq-sec{padding-top:56px}
+  .pg-help .hp-faq-row{gap:24px}
+  .pg-help .hp-faq-h{font-size:28px;letter-spacing:-1.0px}
+  .pg-help .hp-faq{flex:1 1 100%;padding:4px 22px}
+  .pg-help .hp-q{font-size:17px}
+  .pg-help .hp-sup{gap:24px}
+  .pg-help .hp-sup-l{flex:1 1 100%}
+  .pg-help .hp-sup-h .tt-l{font-size:26px}
+  .pg-help .hp-sup-h .tt-b{font-size:28px}
+  .pg-help .v2-form{flex:1 1 100%;padding:24px;border-radius:var(--r-28)}
+}

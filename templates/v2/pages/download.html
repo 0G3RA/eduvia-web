@@ -1,0 +1,22 @@
+<section class="hero g-lilac dl-hero">
+{{> hero-glows}}
+{{> header}}
+<div class="hero-in" id="main">
+<div class="dl-t">
+<span class="eyebrow eyebrow--hero"><span class="dot" aria-hidden="true"></span>{{page.eyebrow}}</span>
+<h1 class="tt dl-h1"><span class="tt-l">{{page.titleLight}}</span><span class="tt-b">{{page.titleBold}}</span></h1>
+<p class="dl-lead">{{page.lead}}</p>
+<div class="dl-qr">
+<!-- TODO(SPEC G-3): the QR target URL is not decided and the board has no QR image; the slot is
+     drawn as on the board until the owner gives the URL. -->
+<div class="dl-qr-slot" data-picture-slot="contain">{{page.qr}}</div>
+<div><div class="dl-qr-t">{{page.qrTitle}}</div><div class="dl-qr-d">{{page.qrText}}</div></div>
+</div>
+<div class="dl-stores">
+<a class="dl-store" href="{{$.appStore}}"><span class="dl-store-in"><span class="dl-store-pre">{{page.storePre}}</span><span class="dl-store-n">{{page.appStore}}</span></span></a>
+<a class="dl-store" href="{{$.googlePlay}}"><span class="dl-store-in"><span class="dl-store-pre">{{page.storePre}}</span><span class="dl-store-n">{{page.googlePlay}}</span></span></a>
+</div>
+</div>
+{{phone-pair PhHome PhTalk}}
+</div>
+</section>

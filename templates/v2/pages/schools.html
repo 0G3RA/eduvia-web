@@ -1,0 +1,49 @@
+<section class="hero g-mint">
+{{> hero-glows}}
+{{> header}}
+<div class="hero-in" id="main">
+<div class="sc-hero-t">
+<span class="eyebrow eyebrow--hero"><span class="dot" aria-hidden="true"></span>{{page.eyebrow}}</span>
+<h1 class="tt h1-inner"><span class="tt-l">{{page.titleLight}}</span><span class="tt-b">{{page.titleBold}}</span></h1>
+<p class="lead">{{page.lead}}</p>
+</div>
+{{phone-pair PhRecap PhTalk}}
+</div>
+</section>
+<section class="sec">
+<div class="sc-shead"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.gets.eyebrow}}</span><h2 class="tt h2-sec"><span class="tt-l">{{page.gets.titleLight}}</span><span class="tt-b">{{page.gets.titleBold}}</span></h2></div></div>
+<div class="sc-grid">
+<div class="sc-card"><h3 class="sc-ct">{{page.gets.t1}}</h3><p class="sc-cd">{{page.gets.d1}}</p></div>
+<div class="sc-card"><h3 class="sc-ct">{{page.gets.t2}}</h3><p class="sc-cd">{{page.gets.d2}}</p></div>
+<div class="sc-card"><h3 class="sc-ct">{{page.gets.t3}}</h3><p class="sc-cd">{{page.gets.d3}}</p></div>
+<div class="sc-card"><h3 class="sc-ct">{{page.gets.t4}}</h3><p class="sc-cd">{{page.gets.d4}}</p></div>
+<div class="sc-card"><h3 class="sc-ct">{{page.gets.t5}}</h3><p class="sc-cd">{{page.gets.d5}}</p></div>
+<div class="sc-card"><h3 class="sc-ct">{{page.gets.t6}}</h3><p class="sc-cd">{{page.gets.d6}}</p></div>
+</div>
+</section>
+<section class="sec">
+<div class="sc-shead"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.how.eyebrow}}</span><h2 class="tt h2-sec"><span class="tt-l">{{page.how.titleLight}}</span><span class="tt-b">{{page.how.titleBold}}</span></h2></div></div>
+<ol class="sc-steps">
+<li class="sc-step"><span class="sc-num" aria-hidden="true">1</span><span class="sc-st">{{page.how.t1}}</span><span class="sc-sd">{{page.how.d1}}</span></li>
+<li class="sc-step"><span class="sc-num" aria-hidden="true">2</span><span class="sc-st">{{page.how.t2}}</span><span class="sc-sd">{{page.how.d2}}</span></li>
+<li class="sc-step"><span class="sc-num" aria-hidden="true">3</span><span class="sc-st">{{page.how.t3}}</span><span class="sc-sd">{{page.how.d3}}</span></li>
+</ol>
+</section>
+<section class="sec">
+<div class="sc-con">
+<div class="sc-con-l">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.contact.eyebrow}}</span>
+<h2 class="tt sc-con-h"><span class="tt-l">{{page.contact.titleLight}}</span><span class="tt-b">{{page.contact.titleBold}}</span></h2>
+<p class="para">{{page.contact.text}}</p>
+</div>
+<!-- TODO(SPEC G-9, G-10): no endpoint for the schools form yet, and no privacy note for it (the
+     board has none). The form is drawn as on the board and does not submit; the button stays
+     type="button" until the owner decides the endpoint and the note. -->
+<form class="v2-form" data-schools-form>
+<label class="v2-lbl">{{page.form.school}}<input class="v2-in" type="text" name="school" autocomplete="organization"></label>
+<label class="v2-lbl">{{page.form.email}}<input class="v2-in" type="email" name="email" autocomplete="email"></label>
+<label class="v2-lbl">{{page.form.message}}<textarea class="v2-in v2-ta" name="message" rows="4"></textarea></label>
+<button class="v2-send" type="button">{{page.form.send}}<span class="arw arw--42">{{> i-arrow}}</span></button>
+</form>
+</div>
+</section>

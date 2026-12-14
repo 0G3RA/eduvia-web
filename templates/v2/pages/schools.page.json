@@ -1,0 +1,7 @@
+{
+  "route": "/schools/",
+  "title": "Для шкіл і вчителів · Eduvia",
+  "description": "{{page.lead}}",
+  "cta": true,
+  "noPixel": true
+}
