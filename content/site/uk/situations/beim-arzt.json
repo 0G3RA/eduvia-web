@@ -1,0 +1,44 @@
+{
+  "sample": true,
+  "back": "Гайди · Ситуації",
+  "chips": { "c1": "Ситуації", "c2": "A2", "c3": "Здоровʼя" },
+  "title": "У лікаря: що сказати і що спитати",
+  "lead": "Beim Arzt. Чотири речі, які треба вміти сказати на прийомі, фрази до кожної і короткий діалог.",
+  "needs": {
+    "h": "Що треба вміти сказати",
+    "n1": "Описати симптоми",
+    "n2": "Сказати, скільки це триває",
+    "n3": "Запитати про ліки",
+    "n4": "Домовитись про наступний Termin"
+  },
+  "phrases": {
+    "h": "Фрази для прийому",
+    "p1": { "de": "Ich habe seit drei Tagen …", "uk": "У мене вже три дні …" },
+    "p2": { "de": "Mir ist schwindelig.", "uk": "У мене паморочиться в голові." },
+    "p3": { "de": "Es tut hier weh.", "uk": "Болить ось тут." },
+    "p4": { "de": "Wie oft soll ich das nehmen?", "uk": "Як часто це приймати?" },
+    "p5": { "de": "Brauche ich eine Krankschreibung?", "uk": "Мені потрібен лікарняний?" },
+    "p6": { "de": "Wann soll ich wiederkommen?", "uk": "Коли мені прийти знову?" }
+  },
+  "dialog": {
+    "h": "Короткий діалог",
+    "d1": { "role": "Лікар", "de": "Was fehlt Ihnen?", "uk": "Що вас турбує?" },
+    "d2": { "role": "Ти", "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.", "uk": "У мене вже три дні болить горло і температура." },
+    "d3": { "role": "Лікар", "de": "Haben Sie auch Husten?", "uk": "Кашель теж є?" },
+    "d4": { "role": "Ти", "de": "Ja, vor allem nachts.", "uk": "Так, особливо вночі." },
+    "d5": { "role": "Лікар", "de": "Ich verschreibe Ihnen etwas gegen die Schmerzen.", "uk": "Я випишу вам щось від болю." },
+    "d6": { "role": "Ти", "de": "Wie oft soll ich das Medikament nehmen?", "uk": "Як часто приймати ліки?" }
+  },
+  "practice": {
+    "eyebrow": "Практика в Eduvia",
+    "title": "Відрепетируй візит до лікаря",
+    "text": "У рольовій грі Торстен грає лікаря. Ти проходиш розмову крок за кроком і бачиш, що вже сказано, а що ще ні.",
+    "button": "Пройти в Eduvia"
+  },
+  "more": {
+    "h": "Інші ситуації",
+    "r1": { "href": "#", "chip": "Ситуації", "title": "Запис у Jobcenter: розмова крок за кроком" },
+    "r2": { "href": "#", "chip": "Ситуації", "title": "Огляд квартири: питання до орендодавця" },
+    "r3": { "href": "../bild-beschreiben/", "chip": "Опис картинки", "title": "Bild beschreiben: як описати фото на усній частині" }
+  }
+}

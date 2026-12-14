@@ -1,0 +1,20 @@
+/* Situation template, its own parts (boards Situation, M_Situation; SPEC 3.12). Shared article parts: guide.css. */
+.pg-situation .ar-needs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+/* S124 + S72 + S51 */
+.pg-situation .ar-need{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:var(--r-22);background:#FFFFFF;box-shadow:var(--sh-card)}
+.pg-situation .ar-need .ar-num{flex:none}
+.pg-situation .ar-need-t{font-size:16.5px;font-weight:800}
+/* P27 dialog lines */
+.pg-situation .ar-dialog{margin-top:22px;display:flex;flex-direction:column;gap:10px}
+.pg-situation .ar-line{max-width:78%;padding:16px 20px;border-radius:var(--r-24)}
+.pg-situation .ar-line--them{align-self:flex-start;background:#FFFFFF;box-shadow:var(--sh-card)}
+.pg-situation .ar-line--you{align-self:flex-end;background:var(--ink);color:#FFFFFF}
+.pg-situation .ar-role{font-size:11.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.pg-situation .ar-said{font-size:18px;font-weight:700;letter-spacing:-0.2px;line-height:1.4;margin-top:4px}
+.pg-situation .ar-tr{font-size:14.5px;line-height:1.4;margin-top:6px;color:var(--muted-2)}
+.pg-situation .ar-line--you .ar-role,.pg-situation .ar-line--you .ar-tr{color:var(--on-dark-3)}
+@media (max-width:767px){
+  .pg-situation .ar-needs{grid-template-columns:repeat(1,minmax(0,1fr))}
+  .pg-situation .ar-line{max-width:90%}
+  .pg-situation .ar-said{font-size:16.5px}
+}

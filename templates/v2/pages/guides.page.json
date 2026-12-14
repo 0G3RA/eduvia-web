@@ -1,0 +1,6 @@
+{
+  "route": "/guides/",
+  "title": "{{page.hero.eyebrow}} · Eduvia",
+  "description": "{{page.hero.lead}}",
+  "cta": true
+}

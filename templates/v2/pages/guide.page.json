@@ -1,0 +1,8 @@
+{
+  "route": "/guides/{slug}/",
+  "collection": "guides",
+  "title": "{{page.title}} · Eduvia",
+  "description": "{{page.lead}}",
+  "cta": true,
+  "noindex": true
+}
