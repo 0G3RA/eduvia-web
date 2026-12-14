@@ -9,8 +9,24 @@
   function closeLangs(except) {
     langs.forEach(function (d) { if (d !== except) d.open = false; });
   }
+  // The header menu hangs below a hero that clips its glows (overflow:hidden), so on a short
+  // hero the list was cut off. While open it is pinned to the viewport at the same spot.
+  function placeLang(d) {
+    var hdr = d.closest(".hdr"), m = d.querySelector(".langmenu");
+    if (!hdr || !m) return;
+    var r = hdr.getBoundingClientRect();
+    m.classList.add("langmenu--pinned");
+    m.style.top = (r.top + 104) + "px";
+    m.style.right = (document.documentElement.clientWidth - r.right + 150) + "px";
+  }
   langs.forEach(function (d) {
-    d.addEventListener("toggle", function () { if (d.open) closeLangs(d); });
+    d.addEventListener("toggle", function () { if (d.open) { closeLangs(d); placeLang(d); } });
+  });
+  window.addEventListener("scroll", function () {
+    langs.forEach(function (d) { if (d.open && d.closest(".hdr")) placeLang(d); });
+  }, { passive: true });
+  window.addEventListener("resize", function () {
+    langs.forEach(function (d) { if (d.open && d.closest(".hdr")) placeLang(d); });
   });
   document.addEventListener("click", function (e) {
     langs.forEach(function (d) { if (d.open && !d.contains(e.target)) d.open = false; });

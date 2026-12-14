@@ -112,6 +112,7 @@ svg{flex:none}
 
 /* P4: language menu (desktop popover under the pill) */
 .langmenu{position:absolute;right:150px;top:104px;z-index:40;width:260px;box-sizing:border-box;padding:10px;border-radius:var(--r-24);background:#FFFFFF;box-shadow:var(--sh-float-menu);display:flex;flex-direction:column;gap:2px}
+.langmenu.langmenu--pinned{position:fixed}
 .langmenu a{display:flex;align-items:center;justify-content:space-between;gap:12px;height:48px;padding:0 14px;border-radius:var(--r-14);font-size:15.5px;font-weight:600}
 .langmenu a[aria-current]{font-weight:800;background:var(--violet-bg);box-shadow:var(--sh-menu-active)}
 .langmenu a span+span{font-size:12.5px;font-weight:800;color:var(--muted)}
@@ -156,7 +157,7 @@ html.menu-open{overflow:hidden}
 .cta .tt-b{font-size:72px}
 .cta p{position:relative;margin:20px 0 0;font-size:19px;line-height:1.5;color:var(--text)}
 .cta-btns{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
-.cta-btns a{display:flex;align-items:center;height:64px;padding:0 34px;border-radius:var(--r-pill);background:var(--ink);color:#FFFFFF;font-size:18px;font-weight:800;box-shadow:var(--sh-btn-dark)}
+.cta-btns a{display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:200px;height:64px;padding:0 34px;border-radius:var(--r-pill);background:var(--ink);color:#FFFFFF;font-size:18px;font-weight:800;box-shadow:var(--sh-btn-dark)}
 
 /* ---------- P5: footer ---------- */
 .ftr{max-width:var(--container);margin:0 auto;padding:64px 40px 40px;box-sizing:border-box}
@@ -228,7 +229,8 @@ html.menu-open{overflow:hidden}
   .cta .tt-l{font-size:28px}
   .cta .tt-b{font-size:38px}
   .cta p{font-size:17px}
-  .cta-btns a{font-size:16.5px}
+  .cta-btns{align-self:stretch}
+  .cta-btns a{flex:1 1 0;min-width:0;max-width:200px;padding:0 16px;font-size:16.5px;white-space:nowrap}
   .ftr{padding:48px 20px 32px}
   .ftr-top{gap:28px}
   .ck-open .ftr{padding-bottom:calc(32px + var(--ck-h,0px) + 12px)}

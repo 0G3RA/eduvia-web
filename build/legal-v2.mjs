@@ -185,7 +185,11 @@ function noticesBody(md, ui, { marked, splitH2 }) {
   const { intro, sections } = splitH2(marked.parse(md));
   const groups = sections.map((s) => {
     const isTable = /<table>/.test(s.body);
-    const inner = isTable ? s.body.replace(/<table>/g, '<table class="lg-lic">') : `<div class="lg-text">${s.body}</div>`;
+    // A license that is a sentence, not an identifier, does not fit a chip: that row shows it
+    // as a plain note under the source instead (text unchanged).
+    const rows = s.body.replace(/<tr>(\s*<td>[\s\S]*?<\/td>\s*<td>)([\s\S]*?)(<\/td>)/g, (m, a, lic, c) =>
+      lic.replace(/<[^>]+>/g, '').trim().length > 32 ? `<tr class="lg-lic-long">${a}${lic}${c}` : m);
+    const inner = isTable ? rows.replace(/<table>/g, '<table class="lg-lic">') : `<div class="lg-text">${s.body}</div>`;
     return `<section class="lg-group${isTable ? '' : ' lg-group--wide'}"><h2>${s.title}</h2><div class="lg-gcard">${inner}</div></section>`;
   });
   return `${intro.trim() ? `<div class="lg-intro lg-text">${intro}</div>` : ''}
