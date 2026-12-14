@@ -1,0 +1,22 @@
+<section class="hero g-peach">
+{{> hero-glows}}
+{{> header}}
+<main class="nf-in" id="main">
+<div class="nf-l">
+<div class="nf-code" aria-hidden="true">{{page.code}}</div>
+<h1 class="tt nf-h1"><span class="tt-l">{{page.titleLight}}</span><span class="tt-b">{{page.titleBold}}</span></h1>
+<p class="nf-p">{{page.text}}</p>
+<a class="btn-hero nf-home" href="{{$.home}}">{{page.home}}<span class="arw">{{> i-arrow}}</span></a>
+</div>
+<div class="nf-r">
+<div class="nf-card">
+<div class="nf-card-h"><span class="nf-bolt" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg></span>{{page.cardLabel}}</div>
+<div class="nf-card-t">{{page.cardTitle}}</div>
+<div class="nf-blk"><span class="nf-bar nf-bar--err" aria-hidden="true"></span><div><div class="nf-lbl nf-lbl--err"><span class="nf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></span>{{page.openedLabel}}</div><div class="nf-url">{{page.openedHost}}<span class="nf-bad">{{page.openedPath}}</span></div></div></div>
+<div class="nf-blk"><span class="nf-bar nf-bar--ok" aria-hidden="true"></span><div><div class="nf-lbl nf-lbl--ok"><span class="nf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>{{page.rightLabel}}</div><div class="nf-url nf-url--ok"><span class="nf-good">{{page.rightHost}}</span></div></div></div>
+<div class="nf-blk"><span class="nf-bar nf-bar--rule" aria-hidden="true"></span><div><div class="nf-rule-l">{{page.ruleLabel}}</div><div class="nf-rule">{{page.ruleText}}</div></div></div>
+</div>
+<div class="nf-tiles"><a class="btn-tile" href="{{$.to.practice}}">{{page.practice}}{{> i-arrow}}</a><a class="btn-tile" href="{{$.to.guides}}">{{page.guides}}{{> i-arrow}}</a><a class="btn-tile" href="{{$.to.pricing}}">{{page.pricing}}{{> i-arrow}}</a><a class="btn-tile" href="{{$.to.help}}">{{page.help}}{{> i-arrow}}</a></div>
+</div>
+</main>
+</section>

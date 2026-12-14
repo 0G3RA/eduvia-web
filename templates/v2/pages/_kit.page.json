@@ -1,0 +1,7 @@
+{
+  "route": "/_kit/",
+  "title": "Kit · Eduvia",
+  "description": "Dev-only page with the shared v2 parts for audits. Built only with V2_DEV=1.",
+  "cta": true,
+  "dev": true
+}

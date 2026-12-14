@@ -1,0 +1,8 @@
+{
+  "route": "/404.html",
+  "title": "Сторінку не знайдено · Eduvia",
+  "description": "Цієї сторінки немає. Повернись на головну Eduvia або обери, куди далі.",
+  "cta": false,
+  "noPixel": true,
+  "noindex": true
+}

@@ -1,0 +1,113 @@
+/* Eduvia site v2: design tokens. The ONE token file of the v2 site.
+   Every value is copied from the boards (docs/site-v2/boards/*.dc.html), catalogued in
+   docs/site-v2/SPEC.md section 1. Do not add a value here that no board uses. */
+:root{
+  /* 1.1 text and base */
+  --ink:#0E0D12;
+  --ink-2:#1B1823;
+  --ink-card:#17141F;
+  --text:#2B2833;
+  --text-2:#4A4656;
+  --text-3:#3B3846;
+  --muted:#66626F;
+  --muted-2:#6E6A7A;
+  --faint:#8A8597;
+  --bg:#F7F5FC;
+  --surface:#FFFFFF;
+  --soft:#F1ECF8;
+  --line:#F0ECF5;
+  --line-2:#ECE8F4;
+  --line-3:#E7E2F0;
+  --violet:#8B47B0;
+  --violet-bg:#F3E6FA;
+  --violet-fg:#6B3FA0;
+  --on-dark-1:#E7E3F0;
+  --on-dark-2:#D9D5E3;
+  --on-dark-3:#C9C4D6;
+  --switch-off:#D9D5E3;
+  --err:#A0405A;
+  --err-bg:#FBEAEF;
+  --ok:#1D5C47;
+  --ok-bg:#DDF6F0;
+  --ok-dot:#1E7A5F;
+
+  /* 1.1 translucent */
+  --glass-header:rgba(255,255,255,.86);
+  --glass-header-line:rgba(255,255,255,.9);
+  --glass-qr:rgba(255,255,255,.85);
+  --glass-chip:rgba(255,255,255,.8);
+  --glass-tile:rgba(255,255,255,.72);
+  --glass-tile-line:rgba(255,255,255,.95);
+  --glass-dark:rgba(255,255,255,.12);
+  --hairline:rgba(14,13,18,.08);
+  --scrim:rgba(14,13,18,.42);
+  --quote-line:rgba(139,71,176,.32);
+
+  /* brand gradient (arrow circles, badges) */
+  --brand:linear-gradient(135deg,#E4B7F3,#A9C6FA);
+
+  /* 1.2 background gradients, all 165deg */
+  --g-lilac:linear-gradient(165deg,#F3C6F7 0%,#CDBBFA 48%,#A9C9FB 100%);
+  --g-peach:linear-gradient(165deg,#FAD3BD 0%,#EFC3EE 52%,#C9B8FA 100%);
+  --g-sand:linear-gradient(165deg,#FBE6BF 0%,#F8CFC9 50%,#DCC4F6 100%);
+  --g-sky:linear-gradient(165deg,#BCE4FA 0%,#C4D0FA 52%,#DCC6F6 100%);
+  --g-mint:linear-gradient(165deg,#B5EBD2 0%,#BFE3EE 52%,#CFC6F8 100%);
+  --g-green:linear-gradient(165deg,#C4EFC9 0%,#BEE6E4 50%,#BCCFF8 100%);
+
+  /* 1.2 glows */
+  --glow-80:radial-gradient(closest-side,rgba(255,255,255,.8),rgba(255,255,255,0));
+  --glow-75:radial-gradient(closest-side,rgba(255,255,255,.75),rgba(255,255,255,0));
+  --glow-70:radial-gradient(closest-side,rgba(255,255,255,.7),rgba(255,255,255,0));
+  --glow-45:radial-gradient(closest-side,rgba(255,255,255,.45),rgba(255,255,255,0));
+
+  /* 1.3 type */
+  --font:Manrope,-apple-system,'SF Pro Text',system-ui,sans-serif;
+  --track-tight:-0.04em;
+
+  /* 1.5 radii */
+  --r-pill:999px;
+  --r-48:48px;
+  --r-40:40px;
+  --r-36:36px;
+  --r-32:32px;
+  --r-30:30px;
+  --r-28:28px;
+  --r-24:24px;
+  --r-22:22px;
+  --r-20:20px;
+  --r-18:18px;
+  --r-16:16px;
+  --r-14:14px;
+
+  /* 1.5 shadows */
+  --sh-card:0 0 0 1px rgba(70,50,110,.05),0 10px 24px rgba(70,50,110,.08);
+  --sh-card-lg:0 0 0 1px rgba(70,50,110,.05),0 16px 34px rgba(70,50,110,.10);
+  --sh-card-sm:0 0 0 1px rgba(70,50,110,.05),0 8px 20px rgba(70,50,110,.07);
+  --sh-chip:0 0 0 1px rgba(70,50,110,.06),0 4px 12px rgba(70,50,110,.06);
+  --sh-header:0 14px 34px rgba(70,50,110,.12);
+  --sh-header-m:0 10px 26px rgba(70,50,110,.12);
+  --sh-btn-dark:0 12px 26px rgba(14,13,18,.24);
+  --sh-dark-card:0 16px 34px rgba(14,13,18,.22);
+  --sh-dark-card-pro:0 20px 44px rgba(14,13,18,.26);
+  --sh-float:0 0 0 1px rgba(70,50,110,.06),0 24px 60px rgba(46,28,104,.26);
+  --sh-float-menu:0 0 0 1px rgba(70,50,110,.06),0 24px 60px rgba(46,28,104,.24);
+  --sh-modal:0 30px 80px rgba(14,13,18,.35);
+  --sh-hero-qr:0 16px 34px rgba(70,50,110,.14);
+  --sh-404:0 0 0 1px rgba(70,50,110,.05),0 30px 70px rgba(46,28,104,.24);
+  --sh-dot:0 0 0 4px rgba(14,13,18,.08);
+  --sh-dot-dark:0 0 0 4px rgba(255,255,255,.14);
+  --sh-knob:0 2px 6px rgba(14,13,18,.25);
+  --sh-menu-active:inset 0 0 0 1.5px #8B47B0;
+
+  /* P16 phone frame (Ph*.dc.html) */
+  --ph-body:linear-gradient(150deg,#4A4656 0%,#17141F 22%,#0E0D12 60%,#2B2733 100%);
+  --ph-body-shadow:inset 0 0 0 1.5px rgba(255,255,255,0.16),0 0 0 1px #0E0D12,0 30px 70px rgba(46,28,104,0.30),0 6px 16px rgba(46,28,104,0.16);
+  --ph-screen:#EEEDF8;
+
+  /* 1.5 layout */
+  --container:1200px;
+  --gutter:40px;
+}
+@media (max-width:767px){
+  :root{--gutter:20px}
+}
