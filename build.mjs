@@ -1167,8 +1167,10 @@ async function buildV2(plan) {
   if (V2_FALLBACKS.size) console.log(`v2 links to Ukrainian pages (not built in that language yet): ${[...V2_FALLBACKS].sort().join(', ')}`);
 
   for (const r of plan.redirects) {
-    const depth = r.from.split('/').length - 2;
-    const target = `${'../'.repeat(depth)}${V2_ROUTES.help.replace(/^\//, '')}${V2_HELP_ANCHOR}`;
+    // Owner 15.12: each old contact address opens Help's form in its own language (the Privacy
+    // Policy 3.10 and the Impressum link /contact/ for EN and /contact/de/ for DE).
+    const helpRoute = v2Localize(r.lang, V2_ROUTES.help);
+    const target = `${helpRoute}${V2_HELP_ANCHOR}`;
     // Static redirect (GitHub Pages has no server redirects): meta refresh 0, which search engines
     // treat as a permanent redirect, the canonical pointing at Help, and a plain link as fallback.
     // Not listed in the sitemap.
@@ -1178,7 +1180,7 @@ async function buildV2(plan) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eduvia · ${esc(r.label)}</title>
-<link rel="canonical" href="${SITE}${V2_ROUTES.help}">
+<link rel="canonical" href="${SITE}${helpRoute}">
 <meta http-equiv="refresh" content="0; url=${target}">
 <script>location.replace(${JSON.stringify(target.replace(/#.*$/, ''))}+location.search+${JSON.stringify(V2_HELP_ANCHOR)})</script>
 </head>
