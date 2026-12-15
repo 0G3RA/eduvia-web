@@ -56,10 +56,15 @@ Nutzen Sie dieses Formular oder schreiben Sie uns einfach eine E-Mail. Beides la
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ email: email, note: document.getElementById("deletion-note").value })
-    }).then(show, show);
-    function show() {
+    }).then(function (res) { show(res.ok); }, function () { show(false); });
+    // Success only when the server accepted the request (a network error or a non-2xx answer
+    // used to show «received» too, so a lost request looked like a sent one).
+    function show(ok) {
       out.hidden = false;
-      out.textContent = "Anfrage erhalten. Bevor wir etwas löschen, bestätigen wir die Anfrage über die genannte Adresse; achten Sie also bitte auf unsere E-Mail. Sollten Sie nichts von uns hören, schreiben Sie an thevaltorna@gmail.com.";
+      out.textContent = ok
+        ? "Anfrage erhalten. Bevor wir etwas löschen, bestätigen wir die Anfrage über die genannte Adresse; achten Sie also bitte auf unsere E-Mail. Sollten Sie nichts von uns hören, schreiben Sie an thevaltorna@gmail.com."
+        : "Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie an thevaltorna@gmail.com.";
+      if (!ok) button.disabled = false;
     }
   });
 })();

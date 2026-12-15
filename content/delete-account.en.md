@@ -56,10 +56,15 @@ Use this form, or simply email us. Both reach the same place. We reply to the ad
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ email: email, note: document.getElementById("deletion-note").value })
-    }).then(show, show);
-    function show() {
+    }).then(function (res) { show(res.ok); }, function () { show(false); });
+    // Success only when the server accepted the request (a network error or a non-2xx answer
+    // used to show «received» too, so a lost request looked like a sent one).
+    function show(ok) {
       out.hidden = false;
-      out.textContent = "Request received. Before we delete anything we confirm the request with the address it names, so please watch for our email. If you do not hear from us, write to thevaltorna@gmail.com.";
+      out.textContent = ok
+        ? "Request received. Before we delete anything we confirm the request with the address it names, so please watch for our email. If you do not hear from us, write to thevaltorna@gmail.com."
+        : "The request could not be sent. Please try again, or write to thevaltorna@gmail.com.";
+      if (!ok) button.disabled = false;
     }
   });
 })();
