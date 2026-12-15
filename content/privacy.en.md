@@ -20,13 +20,13 @@ Website: <https://geteduvia.com>
 ## The short version
 
 - Eduvia is a speaking practice app with an AI voice tutor. To work, it must process your voice and remember what you talk about.
-- **We never store your voice.** So that the tutor can understand you, your speech is turned into text during the conversation. In the new version of the App, our server sends the audio for this through the service OpenRouter to ElevenLabs' speech recognition; both are US companies, and neither keeps the audio or the text once the request has been answered (Section 4). In older versions of the App, and whenever this conversion fails for an utterance, the audio goes to Google's Gemini AI in the EU as before; there it may sit in a cache for up to 24 hours (Section 4). We ourselves never write audio to files or to our database. Only text transcripts are saved.
+- **We never store your voice.** So that the tutor can understand you, your speech is turned into text during the conversation. In the new version of the App, our server sends the audio for this through the service OpenRouter to ElevenLabs' speech recognition; both are US companies, and neither keeps the audio or the text once the request has been answered (Section 4). In older versions of the App, and whenever this conversion fails for an utterance, the audio goes to Google's Gemini AI in the EU as before; there it may sit in a cache for up to 24 hours (Section 4). We ourselves never keep audio, neither in files nor in our database; only in the set-phrase (Redemittel) exercise does your spoken answer lie briefly in a temporary file, and it is deleted afterwards (Section 4). Only text transcripts are saved.
 - **Conversations are saved as text** for as long as your account exists. You cannot delete a single conversation, but you can delete your whole account in the App at any time, and everything is erased with it.
-- **The tutor remembers you.** After each free conversation, the AI saves short personal facts you shared (for example, about your job or family) so the next conversation can continue naturally.
+- **The tutor remembers you.** After the placement conversation and after each free conversation, the AI saves short personal facts you shared (for example, about your job or family) so the next conversation can continue naturally.
 - **Your data lives in Frankfurt, Germany (EU).** Google's Gemini model, which generates the tutor's replies, runs in the EU too, and Google does not train models on it. Only turning your speech into text in the new version of the App happens outside the EU, at OpenRouter and ElevenLabs, with nothing kept there or used for training (Section 4).
 - **Analytics are off** until you switch them on. **Crash reports are on** by default, and you can switch them off.
 - **The website uses the Meta Pixel only if you agree** in its cookie banner, to measure our ads. The App does not use it.
-- **Reminders are local.** They are scheduled on your phone. Nothing is sent from our servers, and there are no push tokens.
+- **Reminders are scheduled on your phone.** If you allow notifications, our server also stores your device's push token so that we can send you notifications (Section 6).
 - We **never sell** your data, and we **never share it** with examination organizations, language schools or authorities.
 - You can **export your data** as a JSON file and **delete your account** directly in the App.
 
@@ -48,33 +48,33 @@ Website: <https://geteduvia.com>
 
 Eduvia is an app for practicing spoken German with an AI voice tutor. It offers free conversation, more than 200 role-play scenarios from A1 to C1, live corrections, an analysis after each session in your own language, a long-term tutor memory, a vocabulary trainer with spaced repetition, progress statistics, translation of any tutor phrase and, depending on the version of the App, short reading texts. The new version of the App also offers a daily plan, conversations about pictures that we provide (you do not upload pictures of your own), short question rounds, a trainer for set phrases (Redemittel), word collections with exercises and a word test, and a review of your mistakes after the conversation. The interface and content are available in ten languages.
 
-Eduvia is an independent practice tool. It contains no exam simulations and is not connected to any examination provider. Details are in the [Terms of Use](https://geteduvia.com/terms).
+Eduvia is an independent practice tool. It is not connected to any examination provider. Some exercises train in the format of typical exam tasks (for example the DTZ picture description); they are training, not an official exam, and their scores are practice estimates with no official meaning. Details are in the [Terms of Use](https://geteduvia.com/terms).
 
 ## 3. What data we collect
 
 ### 3.1 Account, profile and settings
 
-- Your Firebase user ID, your email address, your display name from your Apple or Google profile, and your profile photo URL.
+- Your Firebase user ID, your email address, the name you enter in the App (pre-filled from your Apple or Google profile), and your profile photo URL; also when you finished onboarding and the placement conversation.
 - A "pronounceable name": a simplified version of your name that the German voice can pronounce, for example transliterated from Cyrillic to Latin letters.
 - Your interface language, time zone, tutor voice, daily learning goal in minutes, and the adaptive learning pause setting.
-- Your reminder settings: whether reminders are on, the daily reminder with its hour and minute, streak reminders, weekly progress, and words due for review.
+- Your reminder settings: whether reminders are on, the daily reminder with its hour and minute, streak reminders, weekly progress, words due for review, and quiet hours; also your word-trainer settings (new words and reviews per day, the size of a round, and the hour your learning day starts).
 - Your tutor settings: speech speed, automatic audio for word cards, and microphone mode (hands-free or push-to-talk); in the new version of the App also your conversation settings: how corrections are shown, whether hints and automatic translations are on, volume, turn sound and noise suppression.
 - Your two privacy decisions with their dates: analytics on or off, and crash reports on or off (Section 7).
 - Your acknowledgement of the voice processing notice that the new version of the App shows before you first speak: the version of the notice, the time (our server's time), the language it was shown in, and the app version. We store the first acknowledgement of each version of the notice as proof that we informed you (Sections 4 and 9).
 - Your interests. They shape the topics of your conversations.
-- Your learning goal: the type of goal you pursue (everyday life, work, exam, or maintaining the language); if you add a description or an exam name, they are stored too. The exam name only guides conversation topics; the App contains no exam simulations.
+- Your learning goal: the type of goal you pursue (everyday life, work, exam, or maintaining the language); if you add a description or an exam name, they are stored too. The exam name only guides conversation topics; exercises in exam format are training, not an official exam (Section 2).
 - An internal customer identifier for RevenueCat (rcAppUserId) that we create. It is not your name or email.
 
 ### 3.2 Tutor Memory: what the tutor remembers about you
 
-After each free-conversation session, the AI automatically extracts stable personal facts from what you said and saves them. This is what lets the tutor ask next time "How did the move go?" or "How is your daughter doing at school?".
+After the placement conversation and after each free-conversation session, the AI automatically extracts stable personal facts from what you said and saves them. This is what lets the tutor ask next time "How did the move go?" or "How is your daughter doing at school?".
 
 Each memory entry contains:
 
 - a topic, such as home, work, family, hobby or plans; if you raise them yourself, notes can also touch sensitive areas such as your health or residence status (Section 3.5),
 - a short note in your native language.
 
-The AI also keeps "open topics": things worth asking about in the next conversation.
+The AI also keeps "open topics" (things worth asking about in the next conversation) and topics you did not want to talk about, so that the tutor does not raise them again.
 
 These facts are sent back to Google Gemini at the start of each following session, so the conversation can continue where it left off.
 
@@ -87,28 +87,28 @@ Important things to know:
 ### 3.3 Practice sessions and learning data
 
 - The full text Transcript of every conversation: each utterance with its time, plus hints, translations, corrections, rewritten phrases and the rating of each utterance.
-- Session details: mode, scenario, duration, when it happened, and the number of utterances.
+- Session details: mode, scenario, duration, when it happened, the number of utterances, how the session ended, and how often you used the helpers (suggested reply, word explanation).
 - The notes of our own grammar checker on each of your utterances: which part of the sentence is affected, the kind of mistake and a suggested correction. They are stored with the utterance and used for the post-session analysis.
-- The post-session analysis: a summary in your native language, mistakes grouped by category, an accuracy percentage, how much you and the tutor each spoke, new words, a CEFR level estimate, and which scenario goals you completed.
+- The post-session analysis: a summary in your native language, mistakes grouped by category, an accuracy percentage, how much you and the tutor each spoke, new words, a CEFR level estimate, sub-scores for vocabulary, structure, fluency and comprehension, your strengths, the topics covered, and which scenario goals you completed.
 - The "frozen" session prompt: the exact context that was sent to the AI model for that session.
 - A short summary of older conversation turns, which the AI writes during the session so the context stays short (Section 4).
 - The decision whether we may ask you for a rating on the App Store or Google Play after this session: whether the session qualified, the reasons for or against, the kind of session (placement conversation or regular session), whether you had a subscription at that moment, and the time.
 - Your recurring weak spots: mistake categories, how often they occur, in which sessions, the trend, and how many times we showed them to you.
 - Your vocabulary: each saved word with its translation, status, part of speech, gender and article, pronunciation, the first sentence you met it in with its translation, the session it came from, and the spaced repetition data (repetitions, ease, interval, lapses, and the next review date).
 - Your progress: CEFR level and its history, session counters, streaks, statistics per scenario, and an estimate of the time to your next level.
-- Your practice outside conversations in the new version of the App: your word collections (including ones you create yourself, with their title and words) and their order, your daily plan, your progress with the set phrases (Redemittel: repetition data per phrase and whether your spoken answer was understood, never its wording), places in your conversations where you used a saved word, your results in exercises, your best result in the word test, on which days you completed a practice round (for your streak), and which usage tips the App has already shown you.
+- Your practice outside conversations in the new version of the App: your word collections (including ones you create yourself, with their title and words) and their order, your daily plan, your progress with the set phrases (Redemittel: repetition data per phrase and whether your spoken answer was understood, never its wording), sentences from your conversations in which you used a saved word or a set phrase, your results in exercises, your best result in the word test, on which days you completed a practice round (for your streak), and which usage tips the App has already shown you.
 - Which app version and platform (iOS or Android) a session was held with.
 
 ### 3.4 Technical and service data
 
 - AI usage records: the number of AI calls, tokens, and the estimated cost per session, per month and in total, and for speech recognition the number of calls and their cost. We use them only to protect the service from abuse and to control our own costs. They are internal service records and are not part of your data export.
-- Subscription records: your subscription state and whether it will renew, the start of the current usage window, the time of the last check with RevenueCat, the usage counter for the window, and related technical details reported by RevenueCat (such as the store and environment of the purchase).
+- Subscription records: your subscription state and whether it will renew, the start of the current usage window, the time of the last check with RevenueCat, the usage counter for the window, and related technical details reported by RevenueCat (such as the store and environment of the purchase); also a short technical trace of the last requests we refused because no active subscription was found (which function, when), to investigate subscription pages shown by mistake, and, where set, an individual usage limit.
 - Server logs: see Section 3.6.
-- Push tokens: none. Eduvia sends no push notifications from servers (Section 6).
+- Push tokens: if you allow notifications, we store per device the push token that Apple (APNs) or Google (Firebase Cloud Messaging) issues for the App on that device, the platform (iOS or Android), and when the device was registered and last seen (Section 6).
 
 ### 3.5 Sensitive information in free conversation (Art. 9 GDPR)
 
-We do not ask you for sensitive data, and the App has no fields for it. But Eduvia is free conversation: **you decide what to talk about**. If you tell the tutor about your health, your origin, your religion, your residence status or other sensitive matters, that information becomes part of the text Transcript and may become part of Tutor Memory. In the new version of the App, what you say also goes as audio through OpenRouter to ElevenLabs to be turned into text, and as text to Google Gemini (Section 4); all three process it only for that.
+We do not ask you for sensitive data, and the App has no fields for it. But Eduvia is free conversation: **you decide what to talk about**. Some exercises ask everyday questions about you (where you come from, your daily life, a visit to the doctor); you can always answer briefly, invent an answer or skip the question, and nothing depends on the answer being true. If you tell the tutor about your health, your origin, your religion, your residence status or other sensitive matters, that information becomes part of the text Transcript and may become part of Tutor Memory. In the new version of the App, what you say also goes as audio through OpenRouter to ElevenLabs to be turned into text, and as text to Google Gemini (Section 4); all three process it only for that.
 
 We process such information **only to hold the conversation and teach you the language**. Never for profiling. Never for advertising. Never to pass on to anyone.
 
@@ -130,6 +130,10 @@ Our own servers neither store nor log IP addresses. The load balancer run by our
 
 - Voice activity detection runs entirely on your phone. A small neural model (Silero VAD) only decides when you start and stop speaking. It does not recognize words and sends nothing anywhere. On iOS it runs through the FluidAudio library, on Android through ONNX Runtime; in both cases it stays on the device.
 - Reminders are scheduled locally on your phone (Section 6).
+- The App stores your settings and a few technical markers on your phone, some of them under your user ID: for example your privacy decisions, that you acknowledged the voice processing notice, which usage tips were shown, the identifiers of your latest sessions for the store-rating question, an interim copy of your subscription state, and the details for your reminders (streak, study minutes, sample words due for review). They contain no conversation content.
+- So that audio plays without delay and pictures appear quickly, the App keeps temporary copies on your phone: the tutor's spoken sentences and words you listened to (for up to 24 hours) and the pictures of the picture descriptions. In the set-phrase (Redemittel) exercise, your spoken answer lies briefly on the phone as a temporary file (Section 4). The export file (Section 10) is also created on your phone.
+- The App deletes this local data when you sign out or delete your account; it also disappears when you delete the App. On Android, backup of the App's data to your Google account (Auto Backup and transfer to a new device) is switched off.
+- On Android, the phone's own noise suppression, echo cancellation and gain control may process the microphone signal before it leaves the device, and the App remembers a volume calibration for each microphone or headset (identified by the device's name). This stays on your phone.
 
 ### 3.8 Children
 
@@ -171,7 +175,7 @@ The AI Tutor is powered by Google's Gemini models. For each Practice Session, th
 - your CEFR level and your native language,
 - your interests and your learning goal, including its free-text part and the exam name if you set one,
 - recent context: how many days since your last conversation, what you talked about, and the personal facts from Tutor Memory,
-- open topics to ask about,
+- open topics to ask about, and topics you turned down,
 - your recurring grammar weak spots, so the tutor can weave practice into the conversation,
 - the scenario context: the tutor's role, the situation, and your goals,
 - **what you say**: in the new version of the App, the text of each utterance as speech recognition recognized it (see "Speech recognition through OpenRouter and ElevenLabs" below), together with our own grammar checker's notes on that utterance, and only if recognition fails for an utterance, the audio of that utterance instead; in older versions of the App, and as long as you have not acknowledged the voice processing notice, **the audio of each utterance you speak**; if you type a message instead of speaking, the typed text,
@@ -182,8 +186,8 @@ When a conversation gets longer, a separate Gemini call condenses the older turn
 Outside of a live session, we also use Gemini for:
 
 - text you ask the App to translate,
-- the helpers you tap during a conversation: for a suggested reply, the tutor's last utterance; for a word explanation, the tapped word with its sentence,
-- in the set-phrase (Redemittel) exercise, the audio of your spoken answer, so that Gemini turns it into text and we can compare it with the phrase; like all audio, we do not store it,
+- the helpers you tap during a conversation: for a suggested reply, the last six lines of the conversation (yours and the tutor's), your level, your app language and the topic; for a word explanation, the tapped word with its sentence (this can be a sentence of your own),
+- in the set-phrase (Redemittel) exercise, the audio of your spoken answer, so that Gemini turns it into text and we can compare it with the phrase; the recording lies only briefly in a temporary file and is deleted afterwards (see "What happens to your voice" below),
 - generating Reader texts (the request contains your level and, if you choose one, a topic),
 - the post-session analysis: the full session Transcript, together with your stored facts, your recurring weak spots and the scenario goals,
 - your saved words: to complete word cards, we send batches of your saved words together with the sentence each word came from,
@@ -218,7 +222,7 @@ This section applies to the new version of the App, and only after you have ackn
 
 ### What happens to your voice
 
-In the new version of the App, your audio travels through OpenRouter to ElevenLabs, is turned into text there and is not kept afterwards (see above). In older versions of the App, as long as you have not acknowledged the voice processing notice, when the conversion fails for an utterance, and in the set-phrase (Redemittel) exercise, the audio travels to Gemini as part of the request; at Google, it is treated like any other request: it may sit in the cache for up to 24 hours and, if the safety filters are triggered, may be logged for abuse monitoring for up to 90 days; never for training. We ourselves never write your audio to files and never store it in our database. The only thing we store is the text Transcript.
+In the new version of the App, your audio travels through OpenRouter to ElevenLabs, is turned into text there and is not kept afterwards (see above). In older versions of the App, as long as you have not acknowledged the voice processing notice, when the conversion fails for an utterance, and in the set-phrase (Redemittel) exercise, the audio travels to Gemini as part of the request; at Google, it is treated like any other request: it may sit in the cache for up to 24 hours and, if the safety filters are triggered, may be logged for abuse monitoring for up to 90 days; never for training. We ourselves never keep your audio, neither in files nor in our database. During a conversation it is held only in memory. The only exception is the set-phrase (Redemittel) exercise: there the App holds your spoken answer (about 15 seconds at most) as a temporary file on your phone, so that you can listen to it and send it again if something fails, and deletes it when you move to the next card or close the exercise; our server holds the recording in a temporary file for a moment during the check, to measure whether anything was said, and deletes it immediately. The only thing we store is the text Transcript.
 
 Neither we nor OpenRouter, ElevenLabs or Google create voiceprints, and nobody uses your voice to identify you. Your voice is processed only to understand what you said.
 
@@ -234,11 +238,12 @@ We use the following providers to run the App.
 | OpenRouter, Inc. | Routing of speech recognition in the new version of the App: forwards the audio of your utterances to ElevenLabs and the text back (Section 4) | Only the audio of your utterances, without name, email address, user ID, session ID, IP address or device identifier | USA; Data Processing Agreement (Art. 28 GDPR) with Standard Contractual Clauses (Module 2); Zero Data Retention: nothing kept after the response; no model training |
 | Eleven Labs Inc. (ElevenLabs), sub-processor of OpenRouter | Speech recognition: turning your speech into text (Section 4) | The audio forwarded by OpenRouter, without any details about you | USA or United Kingdom, exact location not committed; listed at OpenRouter as a provider without data retention; no model training; EU-US Data Privacy Framework |
 | Google: Firebase Analytics | Product analytics | App events, only if you consent (Section 7) | DPA, SCCs, DPF |
-| Google: Firebase Crashlytics | Crash reports | Crash and non-fatal error reports: stack traces, device model, OS and App version, breadcrumb events and technical context keys (Section 7); plus, at each App launch, a Firebase installation identifier that the Firebase SDKs create to identify this installation. Turning crash reports off stops the reports; the installation identifier may still be created by the Firebase SDKs | DPA, SCCs, DPF |
-| Hetzner Online GmbH | Hosting of our API, voice synthesis and our grammar checker | Traffic in transit, plus the technical logs of Section 3.6 (IP addresses and possibly short conversation excerpts), kept 7 days; no database of your data | Germany and Finland, EU; data processing agreement (AV-Vertrag) |
-| RevenueCat, Inc. | Subscription management | The internal customer ID we create (rcAppUserId), the purchase and renewal history reported by the store you bought from, and standard technical data its SDK sends with each request (device model, store country, app version, IP address, and on iOS the vendor identifier (IDFV)). No advertising identifier is sent on either platform (Section 7) | USA; SCCs |
-| Apple Inc. | Sign in with Apple, on both platforms; App Store and In-App Purchase, for purchases made on iOS | For sign-in: that you authenticated and when, your Apple ID, and the email address or Apple relay address you choose to release to us. For purchases: payment data (we never see it) | USA; under Apple's own terms |
-| Google (Google Play) | Google Play Store and Google Play Billing, for purchases made on Android | Payment data (we never see it) | Under Google's own terms |
+| Google: Firebase Cloud Messaging (Android) and Apple: push service APNs (iOS) | Delivery of push notifications, only if you allow notifications (Section 6) | Your device's push token and the content of the notification | Google: DPA, SCC, DPF; Apple: USA, under Apple's own terms |
+| Google: Firebase Crashlytics | Crash reports | Crash and non-fatal error reports: stack traces, device model, OS and App version, the state of the device at that moment, breadcrumb events (the latest screens and App events) and technical context keys including user and session IDs (Section 7); plus, at each App launch, a Firebase installation identifier that the Firebase SDKs create to identify this installation. Turning crash reports off stops the reports; the installation identifier may still be created by the Firebase SDKs | DPA, SCCs, DPF |
+| Hetzner Online GmbH | Hosting of our API, voice synthesis and our grammar checker | Traffic in transit (including IP addresses at the load balancer), plus our servers' technical logs of Section 3.6 (no IP addresses; possibly short conversation excerpts), kept 7 days; no database of your data | Germany and Finland, EU; data processing agreement (AV-Vertrag) |
+| RevenueCat, Inc. | Subscription management | From the first start of the App, before you sign in, an anonymous identifier that RevenueCat's SDK creates for this installation; after sign-in, the internal customer ID we create (rcAppUserId), the purchase and renewal history reported by the store you bought from, and standard technical data its SDK sends with each request (device model, store country, app version, IP address, and on iOS the vendor identifier (IDFV)). No advertising identifier is sent on either platform (Section 7) | USA; SCCs |
+| Apple Inc. | Sign in with Apple, on both platforms (on Android it opens Apple's sign-in page in a browser tab through Google's Firebase Authentication; Apple and Google then also receive what a browser sends when it opens a page, such as IP address and browser details); App Store and In-App Purchase, for purchases made on iOS | For sign-in: that you authenticated and when, your Apple ID, and the email address or Apple relay address you choose to release to us. For purchases: payment data (we never see it) | USA; under Apple's own terms |
+| Google (Google Play) | Google Play Store and Google Play Billing, for purchases made on Android; the rating sheet that Google Play may show inside the App | Payment data (we never see it); what you enter in the rating sheet goes to Google, not to us | Under Google's own terms |
 | GitHub, Inc. (GitHub Pages) | Hosting of this website, as an independent controller (Section 3.9) | IP addresses of website visitors | USA; GitHub Privacy Statement, EU-US Data Privacy Framework |
 | Meta Platforms Ireland Limited | Measuring our advertising on Facebook and Instagram, through the Meta Pixel on this website, only with your consent; joint controller with us (Section 3.11) | IP address, browser and device information, pages visited, page views and taps on the store buttons, cookies _fbp and _fbc | Ireland, EU; onward transfer to Meta Platforms, Inc. in the USA under the EU-US Data Privacy Framework |
 
@@ -246,9 +251,9 @@ Transfers outside the EU and EEA rely on the European Commission's Standard Cont
 
 We do not sell your personal data. We never share your data with examination organizations, language schools, or government authorities.
 
-## 6. Notifications: local, not push
+## 6. Reminders and push notifications
 
-All reminders (the daily reminder, streaks, weekly progress, words due for review) are scheduled **on your phone** by the App, using your phone's own notification system. There is no push infrastructure behind them: the App contains no push messaging component, no device token is ever created or sent to our servers, and no notification arrives from outside. Reminders work even offline.
+All reminders (the daily reminder, streaks, weekly progress, words due for review, and the reminder two days before a free trial ends) are scheduled **on your phone** by the App, using your phone's own notification system. These reminders work even offline. In addition, from this version on, if you allow notifications, the App registers your device's push token with our server so that we can send you notifications from our server: notifications about the service and your learning. We do not send promotional notifications; for those we would need your separate consent. They are delivered on iOS through Apple's push service (APNs) and on Android through Google's Firebase Cloud Messaging; for this, both receive the token and the content of the notification. The legal basis is your permission for notifications (Art. 6(1)(a) GDPR, §25(1) TDDDG), which you can withdraw at any time. The token is deleted together with your account.
 
 You control the notification permission at any time in your phone's settings: on iOS in Settings → Eduvia → Notifications, on Android in Settings → Apps → Eduvia → Notifications.
 
@@ -277,7 +282,7 @@ These are two different things with two different rules.
 - Purpose: keeping the service working. A crash report tells us what broke.
 - **On by default.** Legal basis: our legitimate interest in a stable and secure service (Art. 6(1)(f) GDPR). The local storage that crash reporting needs on your device we treat as strictly necessary for keeping the App working (§25(2) no. 2 TDDDG); the reports themselves rest on that legitimate interest, and you can object at any time with the switch below.
 - **You can object at any time**: switch crash reports off under Profile → Privacy.
-- A report contains the crash stack trace, your device model, the OS and App versions, breadcrumb events, and technical context keys such as the active screen, the session mode, the app language, the state of permissions and your current level estimate. The App also reports non-fatal errors with the same technical context. Reports are linked to your user ID so we can investigate problems you tell us about.
+- A report contains the crash stack trace, your device model, the OS and App versions, the state of the device at that moment (free memory and storage, screen orientation, whether the device is rooted), breadcrumb events, and technical context keys such as the active screen and tab, the session mode and session ID, the app language, the state of permissions and of the microphone, and your current level estimate. Breadcrumb events are a short technical trail of what the App did before the error: which screens and tabs were opened, and App events such as a session starting or ending (with its mode, scenario identifier and session ID), a word being saved, or the subscription page being opened. This trail is part of a report even if analytics is switched off; it never contains what you or the tutor said, and never your name. The App also reports non-fatal errors with the same technical context; for a failed request the report names the kind of request and the error code, never its content. Reports are linked to your user ID so we can investigate problems you tell us about.
 - Your decision is stored with its date and synced to your account.
 - Crash reports are kept by Google for 90 days (the standard Firebase retention).
 
@@ -285,7 +290,7 @@ These are two different things with two different rules.
 
 - **Contract (Art. 6(1)(b) GDPR)**: everything needed to provide the service you asked for: Practice Sessions including the processing of your Voice Data (also turning it into text through OpenRouter and ElevenLabs), Transcripts, Tutor Memory, feedback and analysis, vocabulary and progress, personalization, subscription management, and the in-app export and deletion. Voice processing is technically necessary for a voice tutor, and every recording happens inside a session you started.
 - **Consent (Art. 6(1)(a) GDPR, §25(1) TDDDG)**: Firebase Analytics, which is a separate decision you make on its own screen; the Meta Pixel on this website, which you decide on in the cookie banner (Section 3.11). **Explicit consent (Art. 9(2)(a) GDPR)**: sensitive information you choose to share in conversation, in the sense described in Section 3.5 (we tell you here what happens, and you decide what to say).
-- **Legitimate interests (Art. 6(1)(f) GDPR)**: crash reports (with your right to object), security and abuse protection, server logs, and internal AI usage records for cost control, and the proof that we informed you about voice processing before you first spoke (Section 3.1).
+- **Legitimate interests (Art. 6(1)(f) GDPR)**: crash reports (with your right to object), security and abuse protection, server logs, and internal AI usage records for cost control, the proof that we informed you about voice processing before you first spoke (Section 3.1), and the analysis of how the App is used and, where needed, of individual conversations, to improve Eduvia and to understand why people end their subscription (Section 13).
 - **Legal obligation (Art. 6(1)(c) GDPR)**: where the law requires processing.
 
 How to withdraw or object: analytics with the switch in your Profile; the Meta Pixel through the "Cookies" link at the bottom of every page of this website; crash reports under Profile → Privacy; notifications and the microphone in your phone's settings (without the microphone, voice features stop working and everything else keeps working); sensitive topics by not raising them, or by deleting your account.
@@ -298,12 +303,13 @@ Your account data is stored in Google Cloud Firestore in Frankfurt, Germany (EU)
 | --- | --- |
 | Account, profile, Transcripts, Tutor Memory, vocabulary, progress | While your account exists; deleted immediately when you delete the account |
 | Database backups (point-in-time recovery and daily snapshots) | Up to 7 days; we do not restore deleted accounts from backups |
-| Server logs (IP addresses, technical events, possibly short conversation excerpts) | 7 days, including after account deletion |
+| Server logs (technical events, user and session IDs, possibly short conversation excerpts; no IP addresses) | 7 days, including after account deletion |
 | Technical deletion marker after account deletion | 48 hours |
-| A deletion request sent through the web form (the address and your note) | 60 days at most, then deleted automatically |
-| A message sent through the contact form (name if given, email address, message, time) | 60 days, then deleted automatically |
+| A deletion request sent through the web form (the address, your note, the time, and whether we have handled it) | 60 days, then deleted automatically (the automatic cleanup can take up to one more day) |
+| A message sent through the contact form (name if given, email address, message, time) | 60 days, then deleted automatically (the automatic cleanup can take up to one more day) |
 | AI usage records (internal cost control) | While your account exists; deleted with the account |
 | Subscription records | While your account exists; your RevenueCat record is deleted when you delete the account |
+| Your device's push token (only if you allow notifications) | While your account exists; deleted with the account |
 | Requests to Gemini in Google's cache | Up to 24 hours |
 | Requests to Gemini that Google's safety filters flag as possible abuse | Up to 90 days at Google |
 | Audio and recognized text at OpenRouter and ElevenLabs | Nothing kept after the response (Zero Data Retention), with the exceptions named in Section 4 |
@@ -319,11 +325,11 @@ Your account data is stored in Google Cloud Firestore in Frankfurt, Germany (EU)
 
 ### Deleting your account
 
-You can delete your account directly in the App: open your **Profile** and scroll to the **Danger zone** section at the bottom.
+You can delete your account directly in the App: in the new version of the App under **Profile → Privacy and data → Delete account**; in older versions, open your **Profile** and scroll to the **Danger zone** section at the bottom.
 
 You can also request deletion **without the App**, for example if you have already uninstalled it: write to <thevaltorna@gmail.com> from the email address your account uses. The full instructions, and a form, are on a page of their own: [Deleting your Eduvia account](https://geteduvia.com/delete-account). We complete such a request within 30 days and confirm it by email; the same data is erased as when you delete the account in the App.
 
-What that form stores, and nothing else: the address you type and the note you optionally add, so that we can reply to you and find the account. **Our server does not store your IP address for it.** Technically, though, there is no way around IP addresses entirely: the load balancer of our hosting provider processes IP addresses in its technical logs (Section 3.6), and GitHub Pages, where this website is hosted, logs IP addresses under its own rules (Section 3.9). The form never tells anyone whether an address has an account here, because a deletion form that answered that question would be a way to find out who uses Eduvia. A request is kept for at most 60 days and is deleted after that whether or not it was acted on. **Submitting the form does not delete anything by itself**: we confirm with you first, because anyone can type someone else's address into a public form.
+What that form stores, and nothing else: the address you type, the note you optionally add, the time, and whether we have handled the request, so that we can reply to you and find the account. **Our server does not store your IP address for it.** It holds the address only in memory, to turn away too many requests from the same source. Technically, though, there is no way around IP addresses entirely: the load balancer of our hosting provider processes IP addresses in its technical logs (Section 3.6), and GitHub Pages, where this website is hosted, logs IP addresses under its own rules (Section 3.9). The form never tells anyone whether an address has an account here, because a deletion form that answered that question would be a way to find out who uses Eduvia. A request is kept for at most 60 days and is deleted after that whether or not it was acted on. **Submitting the form does not delete anything by itself**: we confirm with you first, because anyone can type someone else's address into a public form.
 
 What happens, in this order:
 
@@ -345,14 +351,15 @@ After deletion you can create a new account, and an active subscription can be r
 
 ### Exporting your data
 
-You can download your stored data directly in the App, from your Profile. The export is a JSON file: a structured copy of your stored data, plus your sign-in record (email, name, avatar, sign-in providers, and the dates your account was created and last signed in).
+You can download your stored data directly in the App, from your Profile (in the new version of the App under Profile → Privacy and data). The file is created on your phone; where you save or send it is your decision, and that copy is then outside our control. The export is a JSON file: a structured copy of your stored data, plus your sign-in record (email, name, avatar, sign-in providers, and the dates your account was created and last signed in).
 
 The export does not include, and the App tells you this when you export:
 
 - audio: it is never stored, so there is nothing to export,
-- copies being processed by Google as our processor,
+- copies being processed by our processors (Google; in the new version of the App also OpenRouter and ElevenLabs, which keep nothing after the response),
+- messages you sent through the website's contact form or deletion form: they are not linked to your account, are therefore not deleted with the account either, and expire after 60 days; write to us for a copy or earlier deletion,
 - server logs,
-- notification tokens (Eduvia stores none: reminders are local),
+- copies of your push token at Apple or Google (the token stored with us is included in the export),
 - copies held by RevenueCat,
 - the internal customer identifier we create for RevenueCat,
 - internal service records about usage and costs.
@@ -390,7 +397,7 @@ The App uses AI to recognize your speech, correct you, analyze sessions and esti
 
 ### Who sees your conversations
 
-No human reads your conversations as a matter of routine. Only the Controller, a single person, can look at Transcripts, and only when it is needed: to handle a support request from you, to investigate an error, or to check the quality of the tutor. A conversation is then opened by its session identifier, not by your name. No third party reads your conversations.
+We analyse how the App is used and, where needed, individual conversations, to improve Eduvia and to understand why people end their subscription; the legal basis is our legitimate interest (Art. 6(1)(f) GDPR), and you can object by writing to us. No human reads your conversations as a matter of routine. Only the Controller, a single person, can look at Transcripts, and only when it is needed for that, or to handle a support request from you, to investigate an error, or to check the quality of the tutor. A conversation is then normally opened by its session identifier; where needed, we find an account by its email address. No third party reads your conversations.
 
 To develop the App we use development tools, including AI coding assistants. They receive the App's source code, but not the content of your conversations and not server logs containing personal data; for error analysis they receive at most anonymised excerpts without identifiers.
 
@@ -417,7 +424,7 @@ Website: <https://geteduvia.com>
 
 ## 18. Changelog
 
-**Version 1.5 (2026-12-XX)**: New version of the App. There, your speech is turned into text during the conversation by ElevenLabs' speech recognition, which we use through OpenRouter (both USA); Google's Gemini model then receives the recognized text instead of the audio and receives audio only when this conversion fails for an utterance, as long as you have not acknowledged the voice processing notice, and in the set-phrase (Redemittel) exercise. Nothing changes in older versions of the App: there, audio still goes to Gemini in the EU. OpenRouter is a new processor with a transfer to the USA (Standard Contractual Clauses), and ElevenLabs is its sub-processor; neither keeps audio or text after the response or uses them for training (Sections 4, 5, 8, 9 and 13). Also newly described: the voice processing notice before you first speak and your stored acknowledgement (Sections 3.1 and 9), the practice data of the new version of the App and the app version per session (Section 3.3), and the in-conversation helpers and the spoken answer in the set-phrase (Redemittel) exercise, which go to Gemini (Section 4). Section 2 now names the features of the new version of the App, and Section 3.1 its conversation settings. The announcement of a separate consent step for sensitive topics in App update 1.0.3 is removed: Section 3.5 describes how this works without such a step. No legal basis has changed.
+**Version 1.5 (2026-12-XX)**: New version of the App. There, your speech is turned into text during the conversation by ElevenLabs' speech recognition, which we use through OpenRouter (both USA); Google's Gemini model then receives the recognized text instead of the audio and receives audio only when this conversion fails for an utterance, as long as you have not acknowledged the voice processing notice, and in the set-phrase (Redemittel) exercise. Nothing changes in older versions of the App: there, audio still goes to Gemini in the EU. OpenRouter is a new processor with a transfer to the USA (Standard Contractual Clauses), and ElevenLabs is its sub-processor; neither keeps audio or text after the response or uses them for training (Sections 4, 5, 8, 9 and 13). Also newly described: the voice processing notice before you first speak and your stored acknowledgement (Sections 3.1 and 9), the practice data of the new version of the App and the app version per session (Section 3.3), and the in-conversation helpers and the spoken answer in the set-phrase (Redemittel) exercise, which go to Gemini (Section 4). Section 2 now names the features of the new version of the App, and Section 3.1 its conversation settings. After a check of this Policy against the code of the server and both apps, the following is also described more precisely or corrected: the temporary file with your spoken answer in the set-phrase (Redemittel) exercise (Sections 3.7 and 4), what a suggested reply sends to Gemini (Section 4), Tutor Memory also from the placement conversation and topics you turned down (Sections 3.2 and 4), further stored settings, session and subscription details (Sections 3.1, 3.3 and 3.4), what is stored on your phone (Section 3.7), what a crash report contains (Sections 5 and 7), RevenueCat before sign-in, Sign in with Apple on Android and Google Play's rating sheet (Section 5), the reminder before a trial ends (Section 6), that our server logs contain no IP addresses (Sections 5 and 9), the path to account deletion and export in the new version, and that form messages are not part of the export (Section 10). New from this version: if you allow notifications, our server stores your device's push token so that we can send you push notifications through Apple (APNs) or Google (Firebase Cloud Messaging); the earlier statement that there are no push tokens is removed (Sections 3.4, 5, 6 and 9). The statement that the App contains no exam simulations is replaced: some exercises train in exam format and are not an official exam (Sections 2 and 3.1). Section 13 now says explicitly that we analyse how the App is used and, where needed, individual conversations, to improve Eduvia and to understand why people end their subscription, on the basis of our legitimate interest (Section 8). The announcement of a separate consent step for sensitive topics in App update 1.0.3 is removed: Section 3.5 describes how this works without such a step. No legal basis has changed.
 
 **Version 1.4 (2026-10-16)**: The website geteduvia.com now asks for consent in a cookie banner and, only if you agree, uses the Meta Pixel to measure our advertising on Facebook and Instagram. Meta is a new recipient and joint controller for this (Sections 3.9, 3.11, 5, 8 and 9). The pixel is never loaded on the pages with a form and is not used in the App. Nothing changes for data processed in the App.
 

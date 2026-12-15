@@ -33,7 +33,7 @@ Eduvia is an app for practicing spoken German with an AI voice tutor ("Thorsten"
 
 The interface and content are available in ten languages.
 
-Eduvia is a conversation practice tool, not exam preparation software: the App contains no exam simulations (Section 3). Thorsten is an artificial intelligence, not a human teacher.
+Eduvia is a conversation practice tool, not an official exam: some exercises train in the format of typical exam tasks, and their scores are practice estimates (Section 3). Thorsten is an artificial intelligence, not a human teacher.
 
 ## 2. Scope of license
 
@@ -49,7 +49,7 @@ You must comply with applicable third-party terms when using the App, including 
 
 Eduvia is an independent tool for practicing spoken German. It is not affiliated with, endorsed by, sponsored by or otherwise connected to telc gGmbH, Goethe-Institut e.V., the German Federal Office for Migration and Refugees (BAMF) or any other examination body, language school or authority. Examination names are trademarks of their respective owners.
 
-You can set an examination as your personal learning goal. This only guides the topics of your conversations; the App contains no exam simulations and does not reproduce official examination content.
+You can set an examination as your personal learning goal. This only guides the topics of your conversations; the App does not reproduce official examination content. Some exercises train in the format of typical exam tasks (for example the DTZ picture description); they are training, not an official exam, and their scores are practice estimates with no official meaning.
 
 **No guarantee of results.** CEFR level estimates and accuracy figures in the App are informational study aids. They are not official results and have no legal effect, for example on residence, citizenship or integration course matters. The App does not provide legal or immigration advice. The Licensor is not an accredited school or examination center, and the App issues no certificates.
 
@@ -276,7 +276,7 @@ For questions about a purchase, contact [Apple Support](https://support.apple.co
 
 ## 27. Changelog
 
-**Version 1.2 (2026-12-XX)**: The section on AI content now names speech recognition by ElevenLabs through OpenRouter, which turns your speech into text in the new version of the App. Your rights and obligations do not change.
+**Version 1.2 (2026-12-XX)**: The section on AI content now names speech recognition by ElevenLabs through OpenRouter, which turns your speech into text in the new version of the App. Sections 1 and 3 now say that some exercises train in exam format and are not an official exam, instead of saying that the App contains no exam simulations. Your rights and obligations do not change.
 
 **Version 1.1 (2026-09-10)**: Android release. These Terms now cover both the App Store and Google Play. The Apple-specific clauses (Apple's EULA, the Apple-branded-device usage rules, Apple's warranty remedy and Apple's third-party-beneficiary right) are scoped to App Store users and no longer apply to Google Play users, and purchase, cancellation and refund routes are stated for each store separately.
 

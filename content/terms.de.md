@@ -33,7 +33,7 @@ Eduvia ist eine App zum Üben von gesprochenem Deutsch mit einem KI-Sprachtutor 
 
 Oberfläche und Inhalte sind in zehn Sprachen verfügbar.
 
-Eduvia ist ein Werkzeug für Gesprächspraxis, keine Prüfungsvorbereitungssoftware: Die App enthält keine Prüfungssimulationen (Abschnitt 3). Thorsten ist eine künstliche Intelligenz, kein menschlicher Lehrer.
+Eduvia ist ein Werkzeug für Gesprächspraxis, keine offizielle Prüfung: Einige Übungen trainieren im Format typischer Prüfungsaufgaben, ihre Punkte sind Übungsschätzungen (Abschnitt 3). Thorsten ist eine künstliche Intelligenz, kein menschlicher Lehrer.
 
 ## 2. Lizenzumfang
 
@@ -49,7 +49,7 @@ Bei der Nutzung der App müssen Sie die anwendbaren Bedingungen Dritter einhalte
 
 Eduvia ist ein unabhängiges Werkzeug zum Üben von gesprochenem Deutsch. Es ist weder verbunden mit noch unterstützt, gesponsert oder anderweitig autorisiert von der telc gGmbH, dem Goethe-Institut e.V., dem Bundesamt für Migration und Flüchtlinge (BAMF) oder irgendeinem anderen Prüfungsanbieter, einer Sprachschule oder Behörde. Prüfungsnamen sind Marken ihrer jeweiligen Inhaber.
 
-Sie können eine Prüfung als Ihr persönliches Lernziel festlegen. Das steuert nur die Themen Ihrer Gespräche; die App enthält keine Prüfungssimulationen und gibt keine offiziellen Prüfungsinhalte wieder.
+Sie können eine Prüfung als Ihr persönliches Lernziel festlegen. Das steuert nur die Themen Ihrer Gespräche; die App gibt keine offiziellen Prüfungsinhalte wieder. Einige Übungen trainieren im Format typischer Prüfungsaufgaben (zum Beispiel die Bildbeschreibung des DTZ); sie sind Training, keine offizielle Prüfung, und ihre Punkte sind Übungsschätzungen ohne offizielle Bedeutung.
 
 **Keine Erfolgsgarantie.** CEFR-Niveau-Einschätzungen und Genauigkeitswerte in der App sind informative Lernhilfen. Sie sind keine offiziellen Ergebnisse und haben keine rechtliche Wirkung, etwa in Aufenthalts-, Einbürgerungs- oder Integrationskursfragen. Die App bietet keine Rechts- oder Migrationsberatung. Der Lizenzgeber ist keine akkreditierte Schule und kein Prüfungszentrum, und die App stellt keine Zertifikate aus.
 
@@ -276,7 +276,7 @@ Bei Fragen zu einem Kauf wenden Sie sich für den App Store an den [Apple Suppor
 
 ## 27. Änderungsprotokoll
 
-**Version 1.2 (2026-12-XX)**: Der Abschnitt zu KI-Inhalten nennt jetzt die Spracherkennung durch ElevenLabs über OpenRouter, die in der neuen Version der App Ihre Sprache in Text umwandelt. Ihre Rechte und Pflichten ändern sich nicht.
+**Version 1.2 (2026-12-XX)**: Der Abschnitt zu KI-Inhalten nennt jetzt die Spracherkennung durch ElevenLabs über OpenRouter, die in der neuen Version der App Ihre Sprache in Text umwandelt. Die Abschnitte 1 und 3 sagen jetzt, dass einige Übungen im Prüfungsformat trainieren und keine offizielle Prüfung sind, statt dass die App keine Prüfungssimulationen enthält. Ihre Rechte und Pflichten ändern sich nicht.
 
 **Version 1.1 (2026-09-10)**: Android-Release. Diese Bedingungen gelten nun für den App Store und für Google Play. Die Apple-spezifischen Klauseln (Apples EULA, die Nutzungsregeln für Apple-Geräte, Apples Gewährleistungsabhilfe und Apples Recht als Drittbegünstigter) gelten ausdrücklich nur für Nutzerinnen und Nutzer aus dem App Store und nicht für Google Play; Kauf, Kündigung und Erstattung sind für jeden Store getrennt beschrieben.
 
