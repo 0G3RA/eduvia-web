@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Gültig ab: 2026-10-16 · Version 1.4
+Gültig ab: 2026-12-XX · Version 1.5
 
 Diese Datenschutzerklärung ("Erklärung") beschreibt, wie Oleh Herasymenko ("wir", "uns", "unser") Ihre personenbezogenen Daten verarbeitet und schützt, wenn Sie die mobile Anwendung Eduvia (die "App") nutzen.
 
@@ -20,10 +20,10 @@ Website: <https://geteduvia.com>
 ## Das Wichtigste in Kürze
 
 - Eduvia ist eine App für Sprechtraining mit einem KI-Sprachtutor. Damit sie funktioniert, muss sie Ihre Stimme verarbeiten und sich merken, worüber Sie sprechen.
-- **Wir speichern Ihre Stimme nie.** Audio geht an Googles Gemini-KI, damit der Tutor Sie versteht. Wir schreiben es nie in Dateien oder in unsere Datenbank; bei Google kann es bis zu 24 Stunden in einem Zwischenspeicher liegen (Abschnitt 4). Gespeichert werden nur Text-Transkripte.
+- **Wir speichern Ihre Stimme nie.** Damit der Tutor Sie versteht, wird Ihre Sprache während des Gesprächs in Text umgewandelt. In der neuen Version der App schickt unser Server das Audio dafür über den Dienst OpenRouter an die Spracherkennung von ElevenLabs; beide sind US-Unternehmen, und beide bewahren weder das Audio noch den Text auf, sobald die Anfrage beantwortet ist (Abschnitt 4). In älteren Versionen der App, und immer dann, wenn diese Umwandlung für eine Äußerung fehlschlägt, geht das Audio wie bisher an Googles Gemini-KI in der EU; dort kann es bis zu 24 Stunden in einem Zwischenspeicher liegen (Abschnitt 4). Wir selbst schreiben Audio nie in Dateien oder in unsere Datenbank. Gespeichert werden nur Text-Transkripte.
 - **Gespräche werden als Text gespeichert**, solange Ihr Konto besteht. Ein einzelnes Gespräch können Sie nicht löschen, aber Sie können jederzeit Ihr ganzes Konto in der App löschen, und alles wird mit ihm gelöscht.
 - **Der Tutor merkt sich Sie.** Nach jedem freien Gespräch speichert die KI kurze persönliche Fakten, die Sie erzählt haben (zum Beispiel über Ihre Arbeit oder Familie), damit das nächste Gespräch natürlich weitergehen kann.
-- **Ihre Daten liegen in Frankfurt (Deutschland, EU).** Auch das Verstehen Ihrer Sprache durch Googles Gemini-Modell findet in der EU statt. Google trainiert damit keine Modelle.
+- **Ihre Daten liegen in Frankfurt (Deutschland, EU).** Googles Gemini-Modell, das die Antworten des Tutors erzeugt, arbeitet ebenfalls in der EU, und Google trainiert damit keine Modelle. Nur die Umwandlung Ihrer Sprache in Text in der neuen Version der App findet außerhalb der EU statt, bei OpenRouter und ElevenLabs, ohne dass dort etwas aufbewahrt oder für Training verwendet wird (Abschnitt 4).
 - **Analyse ist aus**, bis Sie sie einschalten. **Absturzberichte sind an** und können ausgeschaltet werden.
 - **Die Website nutzt das Meta Pixel nur, wenn Sie zustimmen**, im Cookie-Banner, um unsere Werbung zu messen. Die App nutzt es nicht.
 - **Erinnerungen sind lokal.** Sie werden auf Ihrem Telefon geplant. Nichts wird von unseren Servern gesendet, und es gibt keine Push-Token.
@@ -37,7 +37,7 @@ Website: <https://geteduvia.com>
 - **Verantwortlicher**: Oleh Herasymenko, der über Zwecke und Mittel der Verarbeitung entscheidet.
 - **Sie, Nutzer**: jede Person, die die App nutzt.
 - **App**: die mobile Anwendung Eduvia aus dem App Store und aus Google Play.
-- **KI-Tutor ("Thorsten")**: der automatische Sprachtutor der App. Er führt Gesprächsübungen auf Deutsch und erzeugt Rückmeldungen mit Googles Gemini-Modellen. Thorsten ist Software, kein Mensch.
+- **KI-Tutor ("Thorsten")**: der automatische Sprachtutor der App. Er führt Gesprächsübungen auf Deutsch und erzeugt Rückmeldungen mit Googles Gemini-Modellen; in der neuen Version der App wird Ihre Sprache dafür von der Spracherkennung von ElevenLabs, die wir über OpenRouter nutzen, in Text umgewandelt (Abschnitt 4). Thorsten ist Software, kein Mensch.
 - **Übungssitzung**: eine gesprochene Übung mit dem KI-Tutor: ein freies Gespräch oder eines der Rollenspiel-Szenarien.
 - **Sprachdaten**: die Audioaufnahme Ihrer Sprache während einer Übungssitzung.
 - **Transkript**: die Textaufzeichnung einer Übungssitzung: Ihre Äußerungen, wie die KI sie erkannt hat, die Antworten des Tutors sowie die angezeigten Korrekturen, Hinweise und Übersetzungen.
@@ -60,6 +60,7 @@ Eduvia ist ein unabhängiges Übungswerkzeug. Die App enthält keine Prüfungssi
 - Ihre Erinnerungseinstellungen: ob Erinnerungen an sind, die tägliche Erinnerung mit Stunde und Minute, Streak-Erinnerungen, Wochenfortschritt und fällige Wörter zur Wiederholung.
 - Ihre Tutor-Einstellungen: Sprechgeschwindigkeit, automatisches Vorlesen der Wortkarten und Mikrofonmodus (freihändig oder Push-to-talk).
 - Ihre zwei Datenschutz-Entscheidungen mit Datum: Analyse an oder aus, Absturzberichte an oder aus (Abschnitt 7).
+- Ihre Bestätigung des Hinweises zur Sprachverarbeitung, den die neue Version der App vor dem ersten Sprechen zeigt: die Version des Hinweises, den Zeitpunkt (Zeit unseres Servers), die Sprache, in der er angezeigt wurde, und die App-Version. Wir speichern die erste Bestätigung jeder Version des Hinweises als Nachweis, dass wir Sie informiert haben (Abschnitte 4 und 9).
 - Ihre Interessen. Sie prägen die Gesprächsthemen.
 - Ihr Lernziel: die Art des Ziels (Alltag, Arbeit, Prüfung oder Sprache erhalten); wenn Sie eine Beschreibung oder einen Prüfungsnamen hinzufügen, werden auch diese gespeichert. Der Prüfungsname steuert nur die Gesprächsthemen; die App enthält keine Prüfungssimulationen.
 - Eine interne Kundenkennung für RevenueCat (rcAppUserId), die wir erzeugen. Sie ist weder Ihr Name noch Ihre E-Mail-Adresse.
@@ -95,17 +96,19 @@ Wichtig zu wissen:
 - Ihre wiederkehrenden Schwachstellen: Fehlerkategorien, ihre Häufigkeit, die betroffenen Sitzungen, der Trend und wie oft wir sie Ihnen gezeigt haben.
 - Ihr Wortschatz: jedes gespeicherte Wort mit Übersetzung, Status, Wortart, Genus und Artikel, Aussprache, dem ersten Satz, in dem es vorkam, samt Übersetzung, der Herkunftssitzung und den Daten der Intervallwiederholung (Wiederholungen, Leichtigkeit, Intervall, Aussetzer und nächster Wiederholungstermin).
 - Ihr Fortschritt: CEFR-Niveau mit Verlauf, Sitzungszähler, Streaks, Statistiken je Szenario und eine Schätzung der Zeit bis zum nächsten Niveau.
+- Ihre Übungen außerhalb der Gespräche in der neuen Version der App: Ihre Wortsammlungen und deren Reihenfolge, Ihr Stand bei den Redemitteln (Wiederholungsdaten je Wendung und ob Ihre gesprochene Antwort verstanden wurde, nie ihr Wortlaut), Stellen aus Ihren Gesprächen, an denen Sie ein gespeichertes Wort verwendet haben, Ihre Ergebnisse in Übungen und im Wörter-Test sowie welche Bedienhinweise die App Ihnen schon gezeigt hat.
+- Mit welcher App-Version und auf welcher Plattform (iOS oder Android) eine Sitzung geführt wurde.
 
 ### 3.4 Technische Daten und Betriebsdaten
 
-- KI-Nutzungsdaten: Anzahl der KI-Aufrufe, Token und geschätzte Kosten je Sitzung, je Monat und insgesamt. Wir nutzen sie nur, um den Dienst vor Missbrauch zu schützen und unsere eigenen Kosten zu kontrollieren. Es sind interne Betriebsdaten und nicht Teil Ihres Datenexports.
+- KI-Nutzungsdaten: Anzahl der KI-Aufrufe, Token und geschätzte Kosten je Sitzung, je Monat und insgesamt, für die Spracherkennung die Anzahl der Aufrufe und ihre Kosten. Wir nutzen sie nur, um den Dienst vor Missbrauch zu schützen und unsere eigenen Kosten zu kontrollieren. Es sind interne Betriebsdaten und nicht Teil Ihres Datenexports.
 - Abonnementdaten: Ihr Abo-Status und ob es sich verlängert, der Beginn des laufenden Nutzungsfensters, der Zeitpunkt des letzten Abgleichs mit RevenueCat, der Nutzungszähler des Fensters sowie zugehörige technische Angaben von RevenueCat (etwa Store und Umgebung des Kaufs).
 - Server-Protokolle: siehe Abschnitt 3.6.
 - Push-Token: keine. Eduvia sendet keine Push-Mitteilungen von Servern (Abschnitt 6).
 
 ### 3.5 Besondere Kategorien von Daten im freien Gespräch (Art. 9 DSGVO)
 
-Wir fragen Sie nicht nach sensiblen Daten, und die App hat dafür keine Felder. Aber Eduvia ist ein freies Gespräch: **Sie entscheiden, worüber Sie sprechen**. Wenn Sie dem Tutor von Ihrer Gesundheit, Ihrer Herkunft, Ihrer Religion, Ihrem Aufenthaltsstatus oder anderen sensiblen Dingen erzählen, wird das Teil des Text-Transkripts und kann Teil des Tutor-Gedächtnisses werden.
+Wir fragen Sie nicht nach sensiblen Daten, und die App hat dafür keine Felder. Aber Eduvia ist ein freies Gespräch: **Sie entscheiden, worüber Sie sprechen**. Wenn Sie dem Tutor von Ihrer Gesundheit, Ihrer Herkunft, Ihrer Religion, Ihrem Aufenthaltsstatus oder anderen sensiblen Dingen erzählen, wird das Teil des Text-Transkripts und kann Teil des Tutor-Gedächtnisses werden. Was Sie sagen, geht in der neuen Version der App außerdem als Audio über OpenRouter an ElevenLabs, um in Text umgewandelt zu werden, und als Text an Google Gemini (Abschnitt 4); alle drei verarbeiten es nur dafür.
 
 Wir verarbeiten solche Informationen **nur, um das Gespräch zu führen und Ihnen die Sprache beizubringen**. Nie für Profiling. Nie für Werbung. Nie zur Weitergabe an Dritte.
 
@@ -160,7 +163,7 @@ Was das Pixel nicht erhält: Auf den Seiten mit einem Formular (Kontaktformular 
 
 Damit Ihre Entscheidung respektiert wird, speichert die Website Ihre Einwilligungsentscheidung (mit Datum) im lokalen Speicher Ihres Browsers. Das ist dafür unbedingt erforderlich (§25 Abs. 2 Nr. 2 TDDDG); der Eintrag bleibt, bis Sie Ihre Browserdaten löschen, und wird nie an uns oder an Dritte gesendet.
 
-## 4. Was wir an Google Gemini senden
+## 4. Was wir an Google Gemini, OpenRouter und ElevenLabs senden
 
 Der KI-Tutor arbeitet mit Googles Gemini-Modellen. Für jede Übungssitzung enthält die Anfrage an Gemini:
 
@@ -171,7 +174,7 @@ Der KI-Tutor arbeitet mit Googles Gemini-Modellen. Für jede Übungssitzung enth
 - offene Themen, nach denen gefragt werden kann,
 - Ihre wiederkehrenden Grammatik-Schwachstellen, damit der Tutor Übung ins Gespräch einweben kann,
 - den Szenario-Kontext: die Rolle des Tutors, die Situation und Ihre Ziele,
-- **das Audio jeder Äußerung, die Sie sprechen**,
+- **was Sie sagen**: in der neuen Version der App den Text jeder Äußerung, wie die Spracherkennung ihn erkannt hat (siehe "Spracherkennung über OpenRouter und ElevenLabs" unten), zusammen mit den Hinweisen unserer eigenen Grammatikprüfung zu dieser Äußerung, und nur wenn die Erkennung für eine Äußerung fehlschlägt, stattdessen das Audio dieser Äußerung; in älteren Versionen der App, und solange Sie den Hinweis zur Sprachverarbeitung nicht bestätigt haben, **das Audio jeder Äußerung, die Sie sprechen**; wenn Sie eine Nachricht tippen, statt zu sprechen, den getippten Text,
 - Ihre letzten Äußerungen in der Sitzung.
 
 Wird ein Gespräch länger, fasst ein eigener Gemini-Aufruf die älteren Gesprächsrunden zu einer kurzen Zusammenfassung zusammen, damit der Kontext kurz bleibt. Diese Anfrage enthält die älteren Runden des Gesprächs als Text; die Zusammenfassung wird mit der Sitzung gespeichert (Abschnitt 3.3).
@@ -179,6 +182,8 @@ Wird ein Gespräch länger, fasst ein eigener Gemini-Aufruf die älteren Gesprä
 Außerhalb einer laufenden Sitzung nutzen wir Gemini außerdem für:
 
 - Text, den Sie von der App übersetzen lassen,
+- die Hilfen, die Sie im Gespräch antippen: für einen Antwortvorschlag die letzte Äußerung des Tutors, für eine Worterklärung das angetippte Wort mit seinem Satz,
+- in der Übung zu den Redemitteln das Audio Ihrer gesprochenen Antwort, damit Gemini sie in Text umwandelt und wir sie mit der Wendung vergleichen können; wie alles Audio wird es bei uns nicht gespeichert,
 - die Erzeugung von Reader-Texten (die Anfrage enthält Ihr Niveau und, falls gewählt, ein Thema),
 - die Auswertung nach der Sitzung: das vollständige Sitzungs-Transkript zusammen mit Ihren gespeicherten Fakten, Ihren wiederkehrenden Schwachstellen und den Szenario-Zielen,
 - Ihre gespeicherten Wörter: um Wortkarten zu vervollständigen, senden wir Ihre gespeicherten Wörter zusammen mit dem Satz, aus dem jedes Wort stammt,
@@ -189,7 +194,7 @@ Außerhalb einer laufenden Sitzung nutzen wir Gemini außerdem für:
 
 ### Wo diese Verarbeitung stattfindet
 
-Ihre Kontodaten werden in Google Cloud Firestore in der Region Frankfurt (Deutschland, EU) gespeichert. Unsere API und die Sprachsynthese laufen auf Hetzner-Servern in Deutschland. Während des Gesprächs prüft unser eigenes Grammatikprüfprogramm den Text Ihrer deutschen Äußerungen, damit die Auswertung Ihre Fehler zuverlässiger findet. Es ist ein von uns selbst trainiertes Modell, läuft auf einem Hetzner-Server in Helsinki (Finnland, EU), ist nur über unser internes Netz erreichbar und speichert und protokolliert Ihre Sätze nicht; seine Hinweise werden mit Ihrem Transkript in Frankfurt gespeichert (Abschnitt 3.3). Für das Verstehen von Sprache und die Erzeugung der Tutor-Antworten nutzen wir Googles Gemini-Modell über Vertex AI. Seit dem 22. September 2026 werden alle diese Anfragen (das laufende Gespräch ebenso wie die Auswertung und die übrigen oben genannten Aufrufe) in der EU-Region von Google Cloud verarbeitet. Grundlage ist das Google Cloud Data Processing Addendum, mit dem Google als unser Auftragsverarbeiter tätig ist. Google verwendet Ihre Daten nicht zum Training seiner Modelle.
+Ihre Kontodaten werden in Google Cloud Firestore in der Region Frankfurt (Deutschland, EU) gespeichert. Unsere API und die Sprachsynthese laufen auf Hetzner-Servern in Deutschland. Während des Gesprächs prüft unser eigenes Grammatikprüfprogramm den Text Ihrer deutschen Äußerungen, damit die Auswertung Ihre Fehler zuverlässiger findet. Es ist ein von uns selbst trainiertes Modell, läuft auf einem Hetzner-Server in Helsinki (Finnland, EU), ist nur über unser internes Netz erreichbar und speichert und protokolliert Ihre Sätze nicht; seine Hinweise werden mit Ihrem Transkript in Frankfurt gespeichert (Abschnitt 3.3). In der neuen Version der App wird Ihre Sprache über OpenRouter von ElevenLabs in Text umgewandelt (siehe unten). Für die Erzeugung der Tutor-Antworten, und für das Verstehen von Sprache überall dort, wo diese Spracherkennung nicht zum Einsatz kommt oder fehlschlägt, nutzen wir Googles Gemini-Modell über Vertex AI. Seit dem 22. September 2026 werden alle Anfragen an Gemini (das laufende Gespräch ebenso wie die Auswertung und die übrigen oben genannten Aufrufe) in der EU-Region von Google Cloud verarbeitet. Grundlage ist das Google Cloud Data Processing Addendum, mit dem Google als unser Auftragsverarbeiter tätig ist. Google verwendet Ihre Daten nicht zum Training seiner Modelle.
 
 ### Was Google mit den Anfragen tut
 
@@ -199,11 +204,23 @@ Google speichert den Inhalt einer Anfrage nicht dauerhaft, hält ihn aber kurzze
 - **Missbrauchskontrolle bis zu 90 Tage.** Wenn Googles automatische Sicherheitsfilter eine Anfrage als möglichen Missbrauch einstufen, kann Google diese Anfrage bis zu 90 Tage protokollieren, um den Missbrauch zu prüfen, ebenfalls in der EU-Region.
 - **Nie für Training.** Weder der Zwischenspeicher noch diese Protokolle werden zum Training von Modellen verwendet.
 
+### Spracherkennung über OpenRouter und ElevenLabs
+
+Dieser Abschnitt gilt für die neue Version der App, und erst, nachdem Sie den Hinweis zur Sprachverarbeitung bestätigt haben, den sie vor dem ersten Sprechen zeigt. Während Sie sprechen, schickt unser Server das Audio Ihrer Äußerung in Abschnitten, die er an Sprechpausen schneidet, an OpenRouter, Inc. (New York, USA); ein kurzer Abschnitt kann zusammen mit dem folgenden noch einmal gesendet werden, damit kein Wort zerschnitten wird. OpenRouter ist ein Vermittlungsdienst für KI-Modelle und leitet jede Anfrage an das Spracherkennungsmodell "Scribe v2" von ElevenLabs weiter (Eleven Labs Inc., New York, USA). Zurück kommt der erkannte Text; dieser Text ist Ihre Zeile im Transkript, und ihn erhält der Tutor.
+
+- **Was OpenRouter und ElevenLabs erhalten:** nur das Audio der Abschnitte Ihrer Äußerung und technische Angaben zur Anfrage (das Modell, die Sprache Deutsch, das Audioformat und unsere Vorgaben zur Weiterleitung). Die Anfrage kommt von unserem Server, nicht von Ihrem Telefon: Sie erhalten **weder Ihren Namen noch Ihre E-Mail-Adresse, Ihre Nutzerkennung, eine Sitzungskennung, Ihre IP-Adresse oder eine Gerätekennung**.
+- **Keine Aufbewahrung.** Wir lassen jede Anfrage ausschließlich an Anbieter weiterleiten, die nach den Angaben von OpenRouter keine Daten speichern ("Zero Data Retention"). OpenRouter bewahrt Audio und Text nach der Antwort nicht auf, abgesehen von einer kurzen technischen Zwischenspeicherung, die für die Übertragung nötig ist; ElevenLabs ist für dieses Modell bei OpenRouter als Anbieter ohne Datenspeicherung eingetragen. Ausgenommen sind nur Fälle, in denen ein Gesetz die Aufbewahrung verlangt oder in denen OpenRouters automatische Prüfung einen Inhalt als mögliche Darstellung sexuellen Kindesmissbrauchs einstuft.
+- **Nie für Training.** Weder OpenRouter noch ElevenLabs verwenden Ihre Aufnahmen zum Training von Modellen; wir haben das in unserem OpenRouter-Konto und in jeder Anfrage ausgeschlossen. Niemand erstellt daraus eine Stimmkopie oder ein Stimmprofil.
+- **Was OpenRouter festhält:** technische Angaben zu jeder Anfrage (Zeitpunkt, IP-Adresse unseres Servers, Modell, Anbieter, Dauer des Audios) für Abrechnung und Betrieb. Diese Angaben enthalten keinen Inhalt Ihrer Äußerung und nichts, was OpenRouter Ihnen als Person zuordnen könnte. OpenRouter bewahrt sie so lange auf, wie es vernünftigerweise nötig ist; eine feste Frist nennt OpenRouter nicht.
+- **Ort und Garantien.** Die Spracherkennung kann in den USA oder im Vereinigten Königreich stattfinden; einen genauen Ort sagt uns weder OpenRouter noch ElevenLabs verbindlich zu, und eine Verarbeitung in der EU ist für dieses Modell nicht verfügbar. OpenRouter ist unser Auftragsverarbeiter (Art. 28 DSGVO) nach seinem Data Processing Agreement, ElevenLabs ist Unterauftragsverarbeiter von OpenRouter. Die Übermittlung an OpenRouter in die USA stützt sich auf die Standardvertragsklauseln der Europäischen Kommission (Modul 2), die Teil dieses Data Processing Agreement sind (Art. 46 Abs. 2 lit. c DSGVO). Eleven Labs Inc. ist nach dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO).
+- **Wenn die Erkennung fehlschlägt.** Antwortet die Spracherkennung für eine Äußerung nicht rechtzeitig oder mit einem Fehler, geht das Audio dieser einen Äußerung an Gemini in der EU. Hört sie nur Geräusche und kein Wort, wird das Audio nicht an Gemini gesendet; der Tutor bittet Sie dann, es zu wiederholen.
+- **Bevor Sie zum ersten Mal sprechen**, zeigt die App einen kurzen Hinweis, dass ElevenLabs über OpenRouter Ihre Sprache in Text umwandelt; Ihre Bestätigung speichern wir (Abschnitt 3.1). Solange Sie ihn nicht bestätigt haben, senden wir nichts an OpenRouter oder ElevenLabs; Ihre Sprache geht dann wie in älteren Versionen der App an Gemini in der EU.
+
 ### Was mit Ihrer Stimme passiert
 
-Ihr Audio geht als Teil der Anfrage an Gemini. Wir schreiben es nie in Dateien und speichern es nie in unserer Datenbank. Bei Google gilt für das Audio dasselbe wie für jede andere Anfrage: Es kann bis zu 24 Stunden im Zwischenspeicher liegen und, falls die Sicherheitsfilter anschlagen, bis zu 90 Tage zur Missbrauchskontrolle protokolliert werden; nie für Training. Bei uns gespeichert wird nur das Text-Transkript.
+In der neuen Version der App geht Ihr Audio über OpenRouter an ElevenLabs, wird dort in Text umgewandelt und danach nicht aufbewahrt (siehe oben). In älteren Versionen der App, solange Sie den Hinweis zur Sprachverarbeitung nicht bestätigt haben, wenn die Umwandlung für eine Äußerung fehlschlägt und in der Übung zu den Redemitteln geht das Audio als Teil der Anfrage an Gemini; bei Google gilt dafür dasselbe wie für jede andere Anfrage: Es kann bis zu 24 Stunden im Zwischenspeicher liegen und, falls die Sicherheitsfilter anschlagen, bis zu 90 Tage zur Missbrauchskontrolle protokolliert werden; nie für Training. Wir selbst schreiben Ihr Audio nie in Dateien und speichern es nie in unserer Datenbank. Bei uns gespeichert wird nur das Text-Transkript.
 
-Wir erstellen keine Stimmprofile und nutzen Ihre Stimme nicht, um Sie zu identifizieren. Ihre Stimme wird nur verarbeitet, um zu verstehen, was Sie gesagt haben.
+Weder wir noch OpenRouter, ElevenLabs oder Google erstellen Stimmprofile, und niemand nutzt Ihre Stimme, um Sie zu identifizieren. Ihre Stimme wird nur verarbeitet, um zu verstehen, was Sie gesagt haben.
 
 ## 5. Wer sonst Daten erhält
 
@@ -213,7 +230,9 @@ Wir setzen die folgenden Anbieter ein, um die App zu betreiben.
 | --- | --- | --- | --- |
 | Google: Firebase Authentication und Google Sign-In | Anmeldung, auf beiden Plattformen | Nutzerkennung, E-Mail, Anmeldemethode und Zeitpunkt | Globale (US-)Infrastruktur; Google Cloud DPA, SCC, EU-US Data Privacy Framework |
 | Google: Cloud Firestore | Hauptdatenbank | Alle Konto- und Lerndaten | Frankfurt (europe-west3), EU |
-| Google: Vertex AI (Gemini) | Sprachverstehen, Tutor-Antworten, Sitzungsauswertung | Audio Ihrer Äußerungen sowie der in Abschnitt 4 genannte Kontext | EU-Region; Google Cloud DPA; kein Modelltraining; Zwischenspeicher bis 24 Stunden, Missbrauchsprotokoll bis 90 Tage nur bei Treffer der Sicherheitsfilter (Abschnitt 4) |
+| Google: Vertex AI (Gemini) | Tutor-Antworten, Sitzungsauswertung; Sprachverstehen überall dort, wo die Spracherkennung über OpenRouter nicht zum Einsatz kommt oder fehlschlägt (Abschnitt 4) | Text Ihrer Äußerungen oder, in den in Abschnitt 4 genannten Fällen, ihr Audio, sowie der in Abschnitt 4 genannte Kontext | EU-Region; Google Cloud DPA; kein Modelltraining; Zwischenspeicher bis 24 Stunden, Missbrauchsprotokoll bis 90 Tage nur bei Treffer der Sicherheitsfilter (Abschnitt 4) |
+| OpenRouter, Inc. | Vermittlung der Spracherkennung in der neuen Version der App: leitet das Audio Ihrer Äußerungen an ElevenLabs weiter und den Text zurück (Abschnitt 4) | Nur das Audio Ihrer Äußerungen, ohne Name, E-Mail-Adresse, Nutzerkennung, Sitzungskennung, IP-Adresse oder Gerätekennung | USA; Data Processing Agreement (Art. 28 DSGVO) mit Standardvertragsklauseln (Modul 2); Zero Data Retention: keine Aufbewahrung nach der Antwort; kein Modelltraining |
+| Eleven Labs Inc. (ElevenLabs), Unterauftragsverarbeiter von OpenRouter | Spracherkennung: Umwandlung Ihrer Sprache in Text (Abschnitt 4) | Das von OpenRouter weitergeleitete Audio, ohne Angaben zu Ihrer Person | USA oder Vereinigtes Königreich, genauer Ort nicht zugesagt; bei OpenRouter als Anbieter ohne Datenspeicherung eingetragen; kein Modelltraining; EU-US Data Privacy Framework |
 | Google: Firebase Analytics | Produktanalyse | App-Ereignisse, nur mit Ihrer Einwilligung (Abschnitt 7) | DPA, SCC, DPF |
 | Google: Firebase Crashlytics | Absturzberichte | Absturz- und Fehlerberichte: Stacktraces, Gerätemodell, OS- und App-Version, Breadcrumb-Ereignisse und technische Kontextschlüssel (Abschnitt 7); dazu bei jedem App-Start eine Firebase-Installationskennung, die die Firebase-SDKs zur Identifizierung dieser Installation erzeugen. Das Abschalten der Absturzberichte beendet die Berichte; die Installationskennung kann von den Firebase-SDKs weiterhin erzeugt werden | DPA, SCC, DPF |
 | Hetzner Online GmbH | Hosting unserer API, der Sprachsynthese und unserer Grammatikprüfung | Datenverkehr während der Übertragung sowie die technischen Protokolle aus Abschnitt 3.6 (IP-Adressen und möglicherweise kurze Gesprächsausschnitte), 7 Tage aufbewahrt; keine Datenbank mit Ihren Daten | Deutschland und Finnland, EU; Auftragsverarbeitungsvertrag (AV-Vertrag) |
@@ -264,16 +283,16 @@ Das sind zwei verschiedene Dinge mit zwei verschiedenen Regeln.
 
 ## 8. Rechtsgrundlagen im Überblick
 
-- **Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO)**: alles, was nötig ist, um den von Ihnen gewünschten Dienst zu erbringen: Übungssitzungen einschließlich der Verarbeitung Ihrer Sprachdaten, Transkripte, Tutor-Gedächtnis, Rückmeldungen und Auswertungen, Wortschatz und Fortschritt, Personalisierung, Abonnementverwaltung sowie Export und Löschung in der App. Die Sprachverarbeitung ist für einen Sprachtutor technisch notwendig, und jede Aufnahme geschieht innerhalb einer Sitzung, die Sie gestartet haben.
+- **Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO)**: alles, was nötig ist, um den von Ihnen gewünschten Dienst zu erbringen: Übungssitzungen einschließlich der Verarbeitung Ihrer Sprachdaten (auch ihrer Umwandlung in Text über OpenRouter und ElevenLabs), Transkripte, Tutor-Gedächtnis, Rückmeldungen und Auswertungen, Wortschatz und Fortschritt, Personalisierung, Abonnementverwaltung sowie Export und Löschung in der App. Die Sprachverarbeitung ist für einen Sprachtutor technisch notwendig, und jede Aufnahme geschieht innerhalb einer Sitzung, die Sie gestartet haben.
 - **Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, §25 Abs. 1 TDDDG)**: Firebase Analytics, eine eigene Entscheidung auf einem eigenen Bildschirm; das Meta Pixel auf dieser Website, über das Sie im Cookie-Banner entscheiden (Abschnitt 3.11). **Ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO)**: sensible Informationen, die Sie im Gespräch teilen, in dem in Abschnitt 3.5 beschriebenen Sinn (einen eigenen Schritt dafür führen wir mit dem App-Update 1.0.3 ein; bis dahin sagen wir Ihnen, was passiert, und Sie entscheiden, was Sie sagen).
-- **Berechtigte Interessen (Art. 6 Abs. 1 lit. f DSGVO)**: Absturzberichte (mit Ihrem Widerspruchsrecht), Sicherheit und Missbrauchsschutz, Server-Protokolle und interne KI-Nutzungsdaten zur Kostenkontrolle.
+- **Berechtigte Interessen (Art. 6 Abs. 1 lit. f DSGVO)**: Absturzberichte (mit Ihrem Widerspruchsrecht), Sicherheit und Missbrauchsschutz, Server-Protokolle und interne KI-Nutzungsdaten zur Kostenkontrolle, sowie der Nachweis, dass wir Sie vor dem ersten Sprechen über die Sprachverarbeitung informiert haben (Abschnitt 3.1).
 - **Rechtliche Verpflichtung (Art. 6 Abs. 1 lit. c DSGVO)**: soweit Gesetze eine Verarbeitung verlangen.
 
 So widerrufen oder widersprechen Sie: Analyse über den Schalter in Ihrem Profil; das Meta Pixel über den Link „Cookies“ unten auf jeder Seite dieser Website; Absturzberichte im Profil unter Datenschutz; Mitteilungen und Mikrofon in den Einstellungen Ihres Telefons (ohne Mikrofon funktionieren die Sprachfunktionen nicht mehr, alles andere weiter); sensible Themen, indem Sie sie nicht ansprechen oder Ihr Konto löschen.
 
 ## 9. Wo Ihre Daten liegen und wie lange
 
-Ihre Kontodaten werden in Google Cloud Firestore in Frankfurt (Deutschland, EU) gespeichert. Auf unseren eigenen Servern liegt keine Datenbank mit Ihren Daten. Die einzigen personenbezogenen Daten, die dort ruhen, sind die technischen Protokolle aus Abschnitt 3.6, die sich innerhalb von 7 Tagen selbst löschen. Die Anfragen an Googles Gemini-Modell werden in der EU-Region von Google Cloud verarbeitet (Abschnitt 4).
+Ihre Kontodaten werden in Google Cloud Firestore in Frankfurt (Deutschland, EU) gespeichert. Auf unseren eigenen Servern liegt keine Datenbank mit Ihren Daten. Die einzigen personenbezogenen Daten, die dort ruhen, sind die technischen Protokolle aus Abschnitt 3.6, die sich innerhalb von 7 Tagen selbst löschen. Die Anfragen an Googles Gemini-Modell werden in der EU-Region von Google Cloud verarbeitet. Die Umwandlung Ihrer Sprache in Text in der neuen Version der App findet bei OpenRouter und ElevenLabs außerhalb der EU statt, ohne Aufbewahrung nach der Antwort (Abschnitt 4).
 
 | Daten | Wie lange |
 | --- | --- |
@@ -287,6 +306,9 @@ Ihre Kontodaten werden in Google Cloud Firestore in Frankfurt (Deutschland, EU) 
 | Abonnementdaten | Solange Ihr Konto besteht; Ihr RevenueCat-Eintrag wird bei der Kontolöschung gelöscht |
 | Anfragen an Gemini im Zwischenspeicher bei Google | Bis zu 24 Stunden |
 | Anfragen an Gemini, die Googles Sicherheitsfilter als möglichen Missbrauch einstufen | Bis zu 90 Tage bei Google |
+| Audio und erkannter Text bei OpenRouter und ElevenLabs | Keine Aufbewahrung nach der Antwort (Zero Data Retention), mit den in Abschnitt 4 genannten Ausnahmen |
+| Technische Angaben zu jeder Anfrage bei OpenRouter (Zeitpunkt, IP-Adresse unseres Servers, Modell, Anbieter, Dauer; ohne Inhalt) | So lange, wie es vernünftigerweise nötig ist; OpenRouter nennt keine feste Frist |
+| Ihre Bestätigung des Hinweises zur Sprachverarbeitung (Abschnitt 3.1) | Solange Ihr Konto besteht; wird mit dem Konto gelöscht |
 | Analysedaten (nur mit Ihrer Einwilligung) | 2 Monate bei Google |
 | Absturzberichte | 90 Tage bei Google |
 | Cookies des Meta Pixels _fbp und _fbc in Ihrem Browser (nur mit Ihrer Einwilligung) | Bis zu 90 Tage, oder bis Sie die Einwilligung widerrufen oder die Cookies löschen |
@@ -359,6 +381,7 @@ Die App nutzt KI, um Ihre Sprache zu erkennen, Sie zu korrigieren, Sitzungen aus
 ## 13. Sicherheit
 
 - Der gesamte Datenverkehr zwischen der App und unseren Servern ist verschlüsselt (TLS).
+- Auch die Verbindung von unserem Server zu OpenRouter ist verschlüsselt (TLS). Unser Server legt in jeder Anfrage fest, dass nur ElevenLabs und nur ein Endpunkt ohne Datenspeicherung sie bearbeiten darf; kann OpenRouter das nicht erfüllen, lehnt es die Anfrage nach eigenen Angaben ab, statt sie anderswohin zu leiten.
 - Die App hat keinen direkten Zugriff auf die Datenbank. Die Datenbank weist alle Client-Anfragen ab; alles läuft über unsere API, und jede Anfrage wird gegen Ihr Firebase-Anmelde-Token geprüft.
 - Der Datenzugriff ist je Nutzer isoliert.
 - Unsere Server laufen in ISO-27001-zertifizierten Hetzner-Rechenzentren in Deutschland und Finnland; die Datenbank läuft in Googles Region Frankfurt.
@@ -393,6 +416,8 @@ E-Mail: <thevaltorna@gmail.com>
 Website: <https://geteduvia.com>
 
 ## 18. Änderungsprotokoll
+
+**Version 1.5 (2026-12-XX)**: Neue Version der App. Ihre Sprache wird dort während des Gesprächs durch die Spracherkennung von ElevenLabs in Text umgewandelt, die wir über OpenRouter nutzen (beide USA); Googles Gemini-Modell erhält dann den erkannten Text statt des Audios und erhält Audio nur noch, wenn diese Umwandlung für eine Äußerung fehlschlägt, solange Sie den Hinweis zur Sprachverarbeitung nicht bestätigt haben, und in der Übung zu den Redemitteln. In älteren Versionen der App ändert sich nichts: Dort geht Audio weiter an Gemini in der EU. OpenRouter ist ein neuer Auftragsverarbeiter mit Übermittlung in die USA (Standardvertragsklauseln), ElevenLabs sein Unterauftragsverarbeiter; beide bewahren weder Audio noch Text nach der Antwort auf und verwenden sie nicht für Training (Abschnitte 4, 5, 8, 9 und 13). Neu beschrieben sind außerdem: der Hinweis zur Sprachverarbeitung vor dem ersten Sprechen und Ihre gespeicherte Bestätigung (Abschnitte 3.1 und 9), die Übungsdaten der neuen Version der App und die App-Version je Sitzung (Abschnitt 3.3) sowie die Hilfen im Gespräch und die gesprochene Antwort in der Übung zu den Redemitteln, die an Gemini gehen (Abschnitt 4). Keine Rechtsgrundlage hat sich geändert.
 
 **Version 1.4 (2026-10-16)**: Die Website geteduvia.com fragt jetzt in einem Cookie-Banner nach Ihrer Einwilligung und nutzt, nur wenn Sie zustimmen, das Meta Pixel, um unsere Werbung auf Facebook und Instagram zu messen. Meta ist dafür ein neuer Empfänger und gemeinsam mit uns verantwortlich (Abschnitte 3.9, 3.11, 5, 8 und 9). Auf den Seiten mit einem Formular wird das Pixel nie geladen, und in der App wird es nicht eingesetzt. Für Daten, die in der App verarbeitet werden, ändert sich nichts.
 

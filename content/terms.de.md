@@ -1,6 +1,6 @@
 # Nutzungsbedingungen (EULA)
 
-Gültig ab: 2026-09-10 · Version 1.1
+Gültig ab: 2026-12-XX · Version 1.2
 
 Diese Endnutzer-Lizenzvereinbarung ("Vereinbarung", "Bedingungen") ist ein rechtsverbindlicher Vertrag zwischen Ihnen und Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland ("Lizenzgeber", "wir", "uns"), über die Nutzung der mobilen Anwendung Eduvia (die "App") aus dem App Store und aus Google Play.
 
@@ -55,7 +55,7 @@ Sie können eine Prüfung als Ihr persönliches Lernziel festlegen. Das steuert 
 
 ## 4. KI-Inhalte
 
-Das Verstehen Ihrer Sprache durch den Tutor sowie seine Antworten, Korrekturen, Übersetzungen, Zusammenfassungen und Niveau-Einschätzungen werden von einem KI-Modell (Google Gemini) erzeugt und können Fehler enthalten. KI-Rückmeldungen sind automatisiert und ungefähr; sie sind nicht gleichwertig mit der Bewertung durch eine qualifizierte menschliche Prüferin oder einen Prüfer. Für Ihre eigenen Entscheidungen bleiben Sie selbst verantwortlich, auch dafür, ob und wann Sie sich zu einer echten Prüfung anmelden.
+In der neuen Version der App wird Ihre Sprache von einem KI-Spracherkennungsdienst (ElevenLabs, über OpenRouter) in Text umgewandelt, in älteren Versionen der App von einem KI-Modell (Google Gemini); die Antworten des Tutors, Korrekturen, Übersetzungen, Zusammenfassungen und Niveau-Einschätzungen erzeugt ein KI-Modell (Google Gemini). All das kann Fehler enthalten; auch kann die Erkennung ein Wort anders verstehen, als Sie es gesagt haben. KI-Rückmeldungen sind automatisiert und ungefähr; sie sind nicht gleichwertig mit der Bewertung durch eine qualifizierte menschliche Prüferin oder einen Prüfer. Für Ihre eigenen Entscheidungen bleiben Sie selbst verantwortlich, auch dafür, ob und wann Sie sich zu einer echten Prüfung anmelden.
 
 Einzelheiten der Sprachverarbeitung, einschließlich der genauen Angaben, welche Daten wohin übertragen werden, stehen in der [Datenschutzerklärung](https://geteduvia.com/privacy/de/). Das Mikrofon ist nur während einer von Ihnen gestarteten Übungssitzung aktiv; die App hört nicht im Hintergrund mit.
 
@@ -275,6 +275,8 @@ Website: <https://geteduvia.com>
 Bei Fragen zu einem Kauf wenden Sie sich für den App Store an den [Apple Support](https://support.apple.com) und für Google Play an den [Google-Play-Support](https://support.google.com/googleplay).
 
 ## 27. Änderungsprotokoll
+
+**Version 1.2 (2026-12-XX)**: Der Abschnitt zu KI-Inhalten nennt jetzt die Spracherkennung durch ElevenLabs über OpenRouter, die in der neuen Version der App Ihre Sprache in Text umwandelt. Ihre Rechte und Pflichten ändern sich nicht.
 
 **Version 1.1 (2026-09-10)**: Android-Release. Diese Bedingungen gelten nun für den App Store und für Google Play. Die Apple-spezifischen Klauseln (Apples EULA, die Nutzungsregeln für Apple-Geräte, Apples Gewährleistungsabhilfe und Apples Recht als Drittbegünstigter) gelten ausdrücklich nur für Nutzerinnen und Nutzer aus dem App Store und nicht für Google Play; Kauf, Kündigung und Erstattung sind für jeden Store getrennt beschrieben.
 
