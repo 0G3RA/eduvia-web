@@ -55,6 +55,8 @@
   .pg-pricing .pr-th,.pg-pricing .pr-row{grid-template-columns:minmax(0,1fr) 76px 52px}
   .pg-pricing .pr-d{display:none}
   .pg-pricing .pr-m{display:inline}
+  /* the «soon» pill in the 52px Pro column: wraps instead of overflowing */
+  .pg-pricing .pr-c .soon{height:auto;min-height:24px;padding:4px 4px;font-size:10px;line-height:1.15;white-space:normal;text-align:center;justify-content:center;max-width:52px;box-sizing:border-box;letter-spacing:-0.1px}
   .pg-pricing .pr-pay{gap:24px}
   .pg-pricing .pr-pay-h{font-size:28px;letter-spacing:-1.1px}
   .pg-pricing .pr-faq{flex:1 1 100%;padding:4px 22px}
