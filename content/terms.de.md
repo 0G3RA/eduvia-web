@@ -4,9 +4,9 @@ Gültig ab: 2026-12-XX · Version 1.2
 
 Diese Endnutzer-Lizenzvereinbarung ("Vereinbarung", "Bedingungen") ist ein rechtsverbindlicher Vertrag zwischen Ihnen und Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland ("Lizenzgeber", "wir", "uns"), über die Nutzung der mobilen Anwendung Eduvia (die "App") aus dem App Store und aus Google Play.
 
-Mit dem Herunterladen, Installieren oder Nutzen der App stimmen Sie diesen Bedingungen zu. Wenn Sie nicht einverstanden sind, nutzen Sie die App nicht.
+Mit dem Anlegen eines Kontos stimmen Sie diesen Bedingungen zu. Wenn Sie nicht einverstanden sind, nutzen Sie die App nicht.
 
-**Mindestalter:** Sie müssen mindestens 16 Jahre alt sein, um die App zu nutzen. Mit der Nutzung bestätigen Sie, dass Sie diese Voraussetzung erfüllen.
+**Mindestalter:** Sie müssen mindestens 16 Jahre alt sein, um die App zu nutzen. Mit der Nutzung bestätigen Sie, dass Sie diese Voraussetzung erfüllen. Wenn Sie noch nicht 18 Jahre alt sind, brauchen Sie für den Abschluss eines Abonnements die Zustimmung Ihrer Erziehungsberechtigten.
 
 **Es kommt darauf an, aus welchem Store Sie die App bezogen haben.** In diesen Bedingungen bezeichnet "Ihr Store" den Store, aus dem Sie die App bezogen haben: den App Store oder Google Play. Gilt ein Abschnitt nur für einen der beiden, steht das in seiner Überschrift oder in seinen ersten Worten.
 
@@ -21,14 +21,15 @@ Mit dem Herunterladen, Installieren oder Nutzen der App stimmen Sie diesen Bedin
 Eduvia ist eine App zum Üben von gesprochenem Deutsch mit einem KI-Sprachtutor ("Thorsten"). Sie bietet:
 
 - freie Gespräche zu jedem Thema, angepasst an Ihr Niveau,
-- 202 Rollenspiel-Szenarien von A1 bis C1, in denen der Tutor eine Rolle spielt (zum Beispiel Arzt, Vermieter oder Kassierer) und Sie eine Liste von Zielen haben,
+- über 200 Rollenspiel-Szenarien von A1 bis C1, in denen der Tutor eine Rolle spielt (zum Beispiel Arzt, Vermieter oder Kassierer) und Sie eine Liste von Zielen haben,
 - Korrekturen im laufenden Gespräch,
 - eine Auswertung nach jeder Sitzung: eine Zusammenfassung in Ihrer Sprache, Ihre Fehler mit Kategorien, eine Genauigkeitsquote, neue Wörter und eine CEFR-Niveau-Einschätzung,
 - ein langfristiges Tutor-Gedächtnis, damit Gespräche dort anknüpfen können, wo sie aufgehört haben,
 - die Erfassung wiederkehrender Fehler, auf die der Tutor in späteren Gesprächen zurückkommt,
 - einen Wortschatztrainer mit mehreren Übungsmodi und Intervallwiederholung,
 - Fortschrittsstatistiken: CEFR-Niveau, Streaks, Sitzungsstatistiken und eine Schätzung der Zeit bis zum nächsten Niveau,
-- den Reader: kurze deutsche Texte mit zeilenweiser Übersetzung und Audio,
+- je nach Version der App den Reader: kurze deutsche Texte mit zeilenweiser Übersetzung und Audio,
+- in der neuen Version der App außerdem: einen Tagesplan, Gespräche über Bilder, kurze Fragerunden, einen Trainer für Redemittel, Wortsammlungen mit einem Wörter-Test und eine Durchsicht Ihrer Fehler nach dem Gespräch,
 - die Übersetzung jeder Tutor-Äußerung in Ihre Sprache.
 
 Oberfläche und Inhalte sind in zehn Sprachen verfügbar.
@@ -72,7 +73,7 @@ Sie müssen mindestens 16 Jahre alt sein, um die App zu nutzen. Sie verpflichten
 - die App nicht für rechtswidrige Zwecke zu nutzen,
 - nicht zu versuchen, Systemanweisungen (Prompts) auszulesen, Nutzungsschutzmechanismen zu umgehen oder den Betrieb des Dienstes zu stören,
 - Inhalte oder KI-Ausgaben nicht zu scrapen, massenhaft herunterzuladen oder systematisch zu sammeln, auch nicht zum Aufbau von Datensätzen oder Konkurrenzprodukten,
-- die App nicht zurückzuentwickeln, zu dekompilieren oder zu disassemblieren,
+- die App nicht zurückzuentwickeln, zu dekompilieren oder zu disassemblieren, soweit das Gesetz dies nicht zwingend erlaubt (§§ 69d, 69e UrhG),
 - Ihre Anmeldedaten nicht mit anderen zu teilen.
 
 Der Lizenzgeber kann Konten, die gegen diese Regeln verstoßen, sperren oder kündigen (Abschnitt 10).
@@ -102,10 +103,10 @@ Der Zugriff auf Ihre eigenen Daten wird nie eingeschränkt: weder durch das Abon
 
 ### Was Eduvia Pro erfordert
 
-- Live-Gesprächssitzungen mit dem Tutor: freie Gespräche und alle 202 Szenarien,
-- die Wortschatz-Übungsmodi (Ihre Wortliste selbst ist kostenlos; das Üben damit erfordert Pro),
+- Live-Gesprächssitzungen mit dem Tutor: freie Gespräche, alle Szenarien und in der neuen Version der App Gespräche über Bilder und Fragerunden,
+- in älteren Versionen der App die Wortschatz-Übungsmodi (Ihre Wortliste selbst ist kostenlos). In der neuen Version der App sind die Wörter mit ihren Übungen und die Redemittel kostenlos; gesprochene Antworten bei den Redemitteln sind ohne Pro auf 20 am Tag begrenzt,
 - die Übersetzung von Äußerungen,
-- den Reader.
+- den Reader, soweit Ihre Version der App ihn enthält.
 
 ### Tarife und Preise
 
@@ -120,7 +121,7 @@ Die kostenlose Testphase gibt es nur beim Jahrestarif; der Monatstarif hat keine
 
 Ein Abonnement kann nicht von einem Store in den anderen übertragen werden. Es schaltet jedoch das Eduvia-Konto frei, auf dem es aktiviert wurde: Wenn Sie Eduvia auf einem iPhone und auf einem Android-Telefon nutzen, deckt ein Abonnement beide ab; abgerechnet wird es weiterhin über den Store, in dem Sie es gekauft haben.
 
-### Unbegrenzte Praxis und faire Nutzung
+### Keine Zählung von Sitzungen, faire Nutzung
 
 Pro ist nicht durch die Anzahl der Sitzungen, durch Minuten oder durch Nachrichten begrenzt: Nichts davon wird gezählt. Zum Schutz vor automatisierter oder missbräuchlicher Nutzung besteht stattdessen ein monatliches Nutzungsbudget, das sich nach dem Rechenaufwand Ihrer Sitzungen bemisst und nicht nach deren Anzahl. Beim üblichen täglichen Lernen wird es nicht erreicht. Die App zeigt Ihnen Ihr aktuelles Budget im Abo-Bereich und, falls Sie es erreichen, das genaue Datum der Erneuerung. Das Budget erneuert sich monatlich ab dem Tag Ihrer Zahlung, auch bei einem Jahresabonnement. Aus technischen Stabilitätsgründen ist eine einzelne Live-Sitzung in ihrer Länge begrenzt (derzeit etwa 50 Minuten); die nächste Sitzung können Sie sofort starten. Der Zugriff auf Ihre eigenen Daten, also Gesprächsverlauf, Zusammenfassungen und Wortschatz, wird zu keinem Zeitpunkt eingeschränkt.
 
@@ -128,7 +129,7 @@ Pro ist nicht durch die Anzahl der Sitzungen, durch Minuten oder durch Nachricht
 
 - Zahlungen wickelt Ihr Store ab: Apple In-App-Kauf im App Store, Google Play Billing bei Google Play. Der Abonnementstatus wird über RevenueCat verwaltet (siehe Datenschutzerklärung).
 - Die Zahlung wird bei Kaufbestätigung über Ihre Apple-ID oder Ihr Google-Play-Konto abgerechnet.
-- Abonnements verlängern sich automatisch, wenn sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt werden. Verwalten und kündigen Sie unter iOS in Einstellungen → Ihr Name → Abonnements und unter Android in der Google-Play-App → Zahlungen und Abos → Abos.
+- Abonnements verlängern sich automatisch, wenn sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt werden. Verwalten und kündigen Sie unter iOS in Einstellungen → Ihr Name → Abonnements und unter Android in der Google-Play-App → Zahlungen und Abos → Abos. Soweit wir selbst Ihr Vertragspartner für das Abonnement sind, können Sie es nach der ersten Verlängerung jederzeit mit einer Frist von einem Monat kündigen; bereits gezahlte Beträge für die Zeit danach erstatten wir anteilig.
 - Nach der Kündigung bleibt der Pro-Zugang bis zum Ende des bezahlten Zeitraums bestehen.
 - Ein Abonnement ist mit dem Eduvia-Konto verknüpft, auf dem es aktiviert wurde, und schaltet nur dieses Konto frei. Solange dieses Konto besteht, kann das Abonnement nicht auf ein anderes Konto übertragen werden; nach der Löschung Ihres Kontos können Sie es über "Käufe wiederherstellen" auf einem neuen Konto aktivieren.
 - Wenn Sie die App neu installieren oder ein neues Konto anlegen, nutzen Sie "Käufe wiederherstellen" in der App, um ein aktives Abonnement wiederherzustellen. "Käufe wiederherstellen" wirkt innerhalb des Stores, in dem das Abonnement gekauft wurde.
@@ -142,11 +143,13 @@ Käufe wickelt Ihr Store ab, nicht wir, und Erstattungen richten sich nach den R
 
 **Google Play.** Eine Erstattung beantragen Sie in der Google-Play-App oder unter [play.google.com](https://play.google.com/store/account/subscriptions). Über Erstattungen entscheidet Google nach seinen eigenen Richtlinien. Verweist Google Sie an uns, schreiben Sie an <thevaltorna@gmail.com>; wir wickeln die Erstattung dann über die Google Play Console ab.
 
-**Verbraucher in der EU und im EWR, Widerrufsrecht.** Ihnen steht bei einem Kauf digitaler Inhalte ein gesetzliches Widerrufsrecht von 14 Tagen zu, vorbehaltlich der gesetzlichen Ausnahmen. Die Zahlung zieht Ihr Store ein, und je nach Store und Land ist Verkäufer des Abonnements entweder der Store-Betreiber oder der Lizenzgeber. Damit Sie in keinem Fall ohne Adresse dastehen: Richten Sie Ihren Widerruf entweder auf dem oben genannten Weg an den Store oder an uns unter <thevaltorna@gmail.com>, ganz wie Sie möchten. Ein an uns gerichteter Widerruf ist wirksam; ist der Store der Verkäufer, leiten wir ihn weiter und unterstützen Ihr Anliegen.
+**Verbraucher in der EU und im EWR, Widerrufsrecht.** Sie können Ihre Vertragserklärung innerhalb von 14 Tagen ab Vertragsschluss (bei einer Testphase: ab deren Beginn) ohne Angabe von Gründen widerrufen. Dafür genügt eine eindeutige Erklärung, etwa eine E-Mail an <thevaltorna@gmail.com> oder das Muster-Widerrufsformular unten. Zur Wahrung der Frist reicht es, die Erklärung vor Fristablauf abzusenden. Für Käufe über einen Store richtet sich die Erstattung nach einem Widerruf nach den Regeln des Stores; soweit wir selbst der Verkäufer sind, erstatten wir alle Zahlungen innerhalb von 14 Tagen. Die Zahlung zieht Ihr Store ein, und je nach Store und Land ist Verkäufer des Abonnements entweder der Store-Betreiber oder der Lizenzgeber. Damit Sie in keinem Fall ohne Adresse dastehen: Richten Sie Ihren Widerruf entweder auf dem oben genannten Weg an den Store oder an uns unter <thevaltorna@gmail.com>, ganz wie Sie möchten. Ein an uns gerichteter Widerruf ist wirksam; ist der Store der Verkäufer, leiten wir ihn weiter und unterstützen Ihr Anliegen.
+
+**Muster-Widerrufsformular.** (Wenn Sie den Vertrag widerrufen wollen, können Sie diesen Text verwenden; er ist nicht vorgeschrieben.) An Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, E-Mail: <thevaltorna@gmail.com>: Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über die Erbringung der folgenden Dienstleistung: Abonnement Eduvia Pro. Bestellt am: [Datum]. Name des Verbrauchers: [Name]. E-Mail-Adresse des Kontos oder des Stores: [Adresse]. Datum: [Datum].
 
 ## 10. Beendigung
 
-**Durch Sie:** Sie können diese Vereinbarung jederzeit beenden, indem Sie Ihr Konto in der App löschen (in Ihrem Profil, im Bereich "Gefahrenzone" ganz unten) und die App deinstallieren.
+**Durch Sie:** Sie können diese Vereinbarung jederzeit beenden, indem Sie Ihr Konto in der App löschen (in der neuen Version der App unter Profil → Datenschutz und Daten → Konto löschen, in älteren Versionen in Ihrem Profil im Bereich "Gefahrenzone" ganz unten) und die App deinstallieren.
 
 **Durch den Lizenzgeber:** Der Lizenzgeber kann Ihren Zugang mit angemessener Ankündigung sperren oder kündigen, wenn Sie gegen diese Bedingungen oder die Bedingungen Ihres Stores verstoßen. Bei schwerwiegenden Verstößen, Betrug, Missbrauch oder wenn das Gesetz es verlangt, kann die Beendigung sofort erfolgen.
 
@@ -154,7 +157,7 @@ Mit der Beendigung endet Ihre Lizenz zur Nutzung der App. Die Abschnitte 3, 4, 1
 
 ## 11. Kontolöschung
 
-Sie können Ihr Konto in der App löschen: Öffnen Sie Ihr Profil und scrollen Sie zum Bereich "Gefahrenzone" ganz unten.
+Sie können Ihr Konto in der App löschen: in der neuen Version der App unter Profil → Datenschutz und Daten → Konto löschen; in älteren Versionen öffnen Sie Ihr Profil und scrollen zum Bereich "Gefahrenzone" ganz unten.
 
 Die Löschung läuft in dieser Reihenfolge ab:
 
@@ -172,23 +175,23 @@ Ebenfalls wichtig:
 
 ## 12. Geistiges Eigentum und Open-Source-Komponenten
 
-Der Lizenzgeber ist Inhaber der Rechte an Code und Design der App, den 202 Szenarien, den Lerntexten, den Prompts und der Marke Eduvia, jeweils geschützt durch die anwendbaren Gesetze zum geistigen Eigentum. Sie erhalten eine beschränkte, nicht ausschließliche, nicht übertragbare Lizenz zur Nutzung der App nach diesen Bedingungen.
+Der Lizenzgeber ist Inhaber der Rechte an Code und Design der App, den Szenarien, den Lerntexten, den Prompts und der Marke Eduvia, jeweils geschützt durch die anwendbaren Gesetze zum geistigen Eigentum. Sie erhalten eine beschränkte, nicht ausschließliche, nicht übertragbare Lizenz zur Nutzung der App nach diesen Bedingungen.
 
 In der App genannte Prüfungsnamen sind Marken ihrer jeweiligen Inhaber (Abschnitt 3) und werden Ihnen nicht lizenziert.
 
-Sie dürfen die App und ihre Inhalte nicht kopieren, verändern oder abgeleitete Werke daraus erstellen, keine Inhalte, Prompts oder KI-Ausgaben extrahieren oder scrapen, keine Schutzrechtsvermerke entfernen und die Marke Eduvia nicht ohne vorherige schriftliche Erlaubnis nutzen.
+Sie dürfen die App und ihre Inhalte nicht kopieren, verändern oder abgeleitete Werke daraus erstellen, keine Inhalte, Prompts oder KI-Ausgaben extrahieren oder scrapen, keine Schutzrechtsvermerke entfernen und die Marke Eduvia nicht ohne vorherige schriftliche Erlaubnis nutzen. Rechte, die Ihnen das Gesetz zwingend einräumt (§§ 69d, 69e UrhG), bleiben unberührt.
 
 Die App und der Dienst enthalten Open-Source-Komponenten, darunter die Sprachsynthese Piper auf unseren Servern und die Sprachaktivitätserkennung (Voice Activity Detection) auf dem Gerät. Die Liste der Komponenten und Lizenzen finden Sie unter <https://geteduvia.com/third-party-notices>. Nichts in diesen Bedingungen beschränkt Rechte, die Ihnen diese Open-Source-Lizenzen einräumen.
 
 ## 13. Beschaffenheit des Dienstes und Ihre gesetzlichen Rechte
 
-Die App wird in dem Zustand bereitgestellt, in dem sie sich befindet, und soweit verfügbar. Wir versprechen nicht,
+Zur Beschaffenheit der App gehört,
 
-- dass die App ohne Unterbrechungen oder Fehler läuft,
-- dass KI-Inhalte, Korrekturen, Übersetzungen oder Niveau-Einschätzungen richtig, vollständig oder für Ihre Zwecke geeignet sind,
-- dass die Nutzung der App zum Bestehen einer Prüfung oder zum Erreichen eines Sprachniveaus führt.
+- dass kurze Unterbrechungen, etwa für Wartung, vorkommen können,
+- dass KI-Inhalte, Korrekturen, Übersetzungen und Niveau-Einschätzungen Fehler enthalten können (Abschnitt 4),
+- dass ein bestimmter Lernerfolg, etwa das Bestehen einer Prüfung oder das Erreichen eines Sprachniveaus, nicht geschuldet ist.
 
-Ihre gesetzlichen Rechte als Verbraucher, einschließlich der gesetzlichen Gewährleistungsrechte, bleiben von diesem Abschnitt unberührt.
+Ihre gesetzlichen Rechte bei Mängeln (§§ 327 ff. BGB) bestehen uneingeschränkt.
 
 **Nur App Store:** Entspricht die App einer anwendbaren Gewährleistung nicht, können Sie Apple benachrichtigen; Apple erstattet Ihnen dann den (etwaigen) Kaufpreis der App. Soweit gesetzlich zulässig, trifft Apple darüber hinaus keine Gewährleistungspflicht für die App. Alle sonstigen Ansprüche, Verluste, Haftungen, Schäden, Kosten oder Aufwendungen, die auf eine Nichterfüllung einer Gewährleistung zurückzuführen sind, liegen allein in der Verantwortung des Lizenzgebers.
 
@@ -203,7 +206,7 @@ Der Lizenzgeber haftet unbeschränkt:
 
 Bei einfacher Fahrlässigkeit haftet der Lizenzgeber nur für die Verletzung wesentlicher Vertragspflichten, also solcher Pflichten, deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung Sie regelmäßig vertrauen dürfen. In diesem Fall ist die Haftung auf den vertragstypischen, bei Vertragsschluss vorhersehbaren Schaden begrenzt.
 
-Im Übrigen ist die Haftung für einfache Fahrlässigkeit ausgeschlossen. Zwingende gesetzliche Haftung bleibt unberührt.
+Im Übrigen ist die Haftung für einfache Fahrlässigkeit ausgeschlossen. Zwingende gesetzliche Haftung bleibt unberührt, ebenso die Haftung nach der DSGVO. Diese Regeln gelten auch für unsere gesetzlichen Vertreter und Erfüllungsgehilfen.
 
 ## 15. Wartung und Support
 
@@ -251,7 +254,7 @@ Sollte eine Bestimmung dieser Bedingungen unwirksam sein oder werden, bleiben di
 
 ## 23. Gesamte Vereinbarung
 
-Diese Bedingungen bilden zusammen mit der [Datenschutzerklärung](https://geteduvia.com/privacy/de/) die gesamte Vereinbarung zwischen Ihnen und dem Lizenzgeber über die App.
+Diese Bedingungen bilden die gesamte Vereinbarung zwischen Ihnen und dem Lizenzgeber über die App. Wie wir Ihre Daten verarbeiten, steht in der [Datenschutzerklärung](https://geteduvia.com/privacy/de/), der Sie bei der Anmeldung zustimmen. Individuelle Abreden haben Vorrang (§ 305b BGB).
 
 ## 24. Freistellung
 
@@ -276,7 +279,7 @@ Bei Fragen zu einem Kauf wenden Sie sich für den App Store an den [Apple Suppor
 
 ## 27. Änderungsprotokoll
 
-**Version 1.2 (2026-12-XX)**: Der Abschnitt zu KI-Inhalten nennt jetzt die Spracherkennung durch ElevenLabs über OpenRouter, die in der neuen Version der App Ihre Sprache in Text umwandelt. Die Abschnitte 1 und 3 sagen jetzt, dass einige Übungen im Prüfungsformat trainieren und keine offizielle Prüfung sind, statt dass die App keine Prüfungssimulationen enthält. Ihre Rechte und Pflichten ändern sich nicht.
+**Version 1.2 (2026-12-XX)**: Der Abschnitt zu KI-Inhalten nennt jetzt die Spracherkennung durch ElevenLabs über OpenRouter, die in der neuen Version der App Ihre Sprache in Text umwandelt. Die Abschnitte 1 und 3 sagen jetzt, dass einige Übungen im Prüfungsformat trainieren und keine offizielle Prüfung sind, statt dass die App keine Prüfungssimulationen enthält. Nach einer rechtlichen Durchsicht außerdem: Die Bedingungen gelten mit dem Anlegen eines Kontos (Einleitung); Abschnitt 1 und Abschnitt 8 nennen die Funktionen der neuen Version der App und was dort kostenlos ist (Wörter und Redemittel, gesprochene Antworten ohne Pro bis zu 20 am Tag); die Überschrift "Unbegrenzte Praxis" heißt jetzt "Keine Zählung von Sitzungen, faire Nutzung"; Abschnitt 8 gibt Ihnen ein monatliches Kündigungsrecht nach der ersten Verlängerung, soweit wir selbst Ihr Vertragspartner sind; Abschnitt 9 beschreibt das Widerrufsrecht genauer und enthält ein Muster-Widerrufsformular; die Abschnitte 13 und 14 beschreiben die Beschaffenheit der App statt eines Ausschlusses und stellen klar, dass Ihre gesetzlichen Mängelrechte und die Haftung nach der DSGVO uneingeschränkt gelten; Abschnitt 23 verweist für die Datenverarbeitung auf die Datenschutzerklärung, der Sie bei der Anmeldung zustimmen; wer noch nicht 18 ist, braucht für ein Abonnement die Zustimmung der Erziehungsberechtigten. Keine dieser Änderungen schränkt Ihre Rechte ein.
 
 **Version 1.1 (2026-09-10)**: Android-Release. Diese Bedingungen gelten nun für den App Store und für Google Play. Die Apple-spezifischen Klauseln (Apples EULA, die Nutzungsregeln für Apple-Geräte, Apples Gewährleistungsabhilfe und Apples Recht als Drittbegünstigter) gelten ausdrücklich nur für Nutzerinnen und Nutzer aus dem App Store und nicht für Google Play; Kauf, Kündigung und Erstattung sind für jeden Store getrennt beschrieben.
 

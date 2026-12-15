@@ -4,9 +4,9 @@ Effective Date: 2026-12-XX · Version 1.2
 
 This End User License Agreement ("Agreement", "Terms") is a legal agreement between you and Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland ("Licensor", "we", "us", "our"), governing your use of the mobile application Eduvia (the "App"), available on the App Store and on Google Play.
 
-By downloading, installing or using the App, you agree to these Terms. If you do not agree, do not use the App.
+By creating an account you agree to these Terms. If you do not agree, do not use the App.
 
-**Age requirement:** You must be at least 16 years old to use the App. By using the App, you confirm that you meet this requirement.
+**Age requirement:** You must be at least 16 years old to use the App. By using the App, you confirm that you meet this requirement. If you are under 18, you need your parents' or guardians' consent to take out a subscription.
 
 **Which store you obtained the App from matters.** Throughout these Terms, "your store" means the store you obtained the App from: the App Store or Google Play. Where a section applies to only one of them, its heading or its first words say so.
 
@@ -21,14 +21,15 @@ By downloading, installing or using the App, you agree to these Terms. If you do
 Eduvia is an app for practicing spoken German with an AI voice tutor ("Thorsten"). It offers:
 
 - free conversation on any topic, adapted to your level,
-- 202 role-play scenarios from A1 to C1, in which the tutor plays a role (for example a doctor, a landlord or a cashier) and you have a list of goals,
+- more than 200 role-play scenarios from A1 to C1, in which the tutor plays a role (for example a doctor, a landlord or a cashier) and you have a list of goals,
 - live corrections during the conversation,
 - an analysis after each session: a summary in your language, your mistakes with categories, an accuracy percentage, new words and a CEFR level estimate,
 - a long-term tutor memory, so conversations can continue where they left off,
 - tracking of recurring mistakes, which the tutor returns to in later conversations,
 - a vocabulary trainer with several training modes and spaced repetition,
 - progress statistics: CEFR level, streaks, session statistics and an estimate of the time to your next level,
-- the Reader: short German texts with line-by-line translation and audio,
+- depending on the version of the App, the Reader: short German texts with line-by-line translation and audio,
+- in the new version of the App also: a daily plan, conversations about pictures, short question rounds, a trainer for set phrases (Redemittel), word collections with a word test, and a review of your mistakes after the conversation,
 - translation of any tutor phrase into your language.
 
 The interface and content are available in ten languages.
@@ -72,7 +73,7 @@ You must be at least 16 years old to use the App. You agree that you will:
 - not use the App for unlawful purposes,
 - not attempt to extract system prompts, bypass usage protections or interfere with the operation of the service,
 - not scrape, mass-download or systematically collect content or AI outputs, including to build datasets or competing products,
-- not reverse engineer, decompile or disassemble the App,
+- not reverse engineer, decompile or disassemble the App, except where the law mandatorily permits it (§§ 69d, 69e of the German Copyright Act),
 - not share your sign-in credentials with others.
 
 The Licensor may suspend or terminate accounts that violate these rules (Section 10).
@@ -102,10 +103,10 @@ Viewing your own data is never limited: not by the subscription and not by the f
 
 ### What requires Eduvia Pro
 
-- live conversation sessions with the tutor: free conversation and all 202 scenarios,
-- the vocabulary training modes (your word list itself is free; training with it requires Pro),
+- live conversation sessions with the tutor: free conversation, all scenarios and, in the new version of the App, conversations about pictures and question rounds,
+- in older versions of the App, the vocabulary training modes (your word list itself is free). In the new version of the App, words with their exercises and the set phrases (Redemittel) are free; spoken answers in the set-phrase exercise are limited to 20 a day without Pro,
 - translation of utterances,
-- the Reader.
+- the Reader, where your version of the App includes it.
 
 ### Plans and prices
 
@@ -120,7 +121,7 @@ The free trial exists only on the yearly plan; the monthly plan has no trial. Wh
 
 A subscription cannot be moved from one store to the other. It does, however, unlock the Eduvia account it was activated on, so if you use Eduvia on both an iPhone and an Android phone, one subscription covers both; it stays billed by the store you bought it in.
 
-### Unlimited practice and fair use
+### No session counting, fair use
 
 Pro is not limited by the number of sessions, by minutes, or by messages: we do not count any of those. To protect the service from automated and abusive load, a monthly usage budget applies instead, measured by the computing cost of your sessions rather than by their number. Ordinary daily learning does not reach it. The App shows your current budget on the subscription screen and, if you ever reach it, the exact date it renews. The budget renews monthly from your payment date, including on the yearly plan. For technical stability, a single live session is limited in length (currently about 50 minutes); you can start the next session right away. Viewing your own data (your conversation history, summaries and vocabulary) is never limited.
 
@@ -128,7 +129,7 @@ Pro is not limited by the number of sessions, by minutes, or by messages: we do 
 
 - Payments are processed by your store: Apple In-App Purchase on the App Store, Google Play Billing on Google Play. Subscription state is managed via RevenueCat (see the Privacy Policy).
 - Payment is charged to your Apple ID or to your Google Play account at confirmation of purchase.
-- Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Manage and cancel on iOS in Settings → your name → Subscriptions, and on Android in the Google Play app → Payments and subscriptions → Subscriptions.
+- Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Manage and cancel on iOS in Settings → your name → Subscriptions, and on Android in the Google Play app → Payments and subscriptions → Subscriptions. Where we ourselves are your contracting party for the subscription, you may terminate it after the first renewal at any time with one month's notice; we refund amounts already paid for the time after that pro rata.
 - After cancellation, access to Pro continues until the end of the paid period.
 - A subscription is linked to the Eduvia account it was activated on and unlocks only that account. It cannot be moved to another account while that account exists; after you delete your account, you can activate it on a new account with Restore Purchases.
 - If you reinstall the App or create a new account, use Restore Purchases in the App to restore an active subscription. Restore Purchases works within the store the subscription was bought in.
@@ -142,11 +143,13 @@ Purchases are processed by your store, not by us, and refunds follow that store'
 
 **Google Play.** Request a refund in the Google Play app, or at [play.google.com](https://play.google.com/store/account/subscriptions). Google decides on refunds under its own policies. If Google refers you to us, write to <thevaltorna@gmail.com> and we will process it through the Google Play Console.
 
-**EU and EEA consumers, right of withdrawal.** You have a statutory right to withdraw from a purchase of digital content within 14 days, subject to the statutory exceptions. Payment is collected by your store, and depending on the store and on your country the seller of the subscription is either the store operator or the Licensor. So that this can never leave you without an address: send your withdrawal either to the store, using the route above, or to us at <thevaltorna@gmail.com>, whichever you prefer. A withdrawal sent to us is valid; where the store is the seller, we forward it and support your request.
+**EU and EEA consumers, right of withdrawal.** You may withdraw from the contract within 14 days of its conclusion (with a trial: from the start of the trial) without giving reasons. A clear statement is enough, for example an email to <thevaltorna@gmail.com> or the model withdrawal form below. Sending it before the period ends is sufficient. For purchases made through a store, the refund after a withdrawal follows the store's rules; where we ourselves are the seller, we refund all payments within 14 days. Payment is collected by your store, and depending on the store and on your country the seller of the subscription is either the store operator or the Licensor. So that this can never leave you without an address: send your withdrawal either to the store, using the route above, or to us at <thevaltorna@gmail.com>, whichever you prefer. A withdrawal sent to us is valid; where the store is the seller, we forward it and support your request.
+
+**Model withdrawal form.** (If you want to withdraw from the contract, you can use this text; it is not mandatory.) To Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, email: <thevaltorna@gmail.com>: I hereby give notice that I withdraw from my contract for the provision of the following service: Eduvia Pro subscription. Ordered on: [date]. Name of consumer: [name]. Email address of the account or of the store: [address]. Date: [date].
 
 ## 10. Termination
 
-**By you:** You can end this Agreement at any time by deleting your account in the App (your Profile, the Danger zone section at the bottom) and uninstalling the App.
+**By you:** You can end this Agreement at any time by deleting your account in the App (in the new version of the App under Profile → Privacy and data → Delete account, in older versions in your Profile, the Danger zone section at the bottom) and uninstalling the App.
 
 **By the Licensor:** The Licensor may suspend or terminate your access with reasonable notice if you breach these Terms or the terms of your store. In cases of material breach, fraud, abuse, or where required by law, termination may be immediate.
 
@@ -154,7 +157,7 @@ Upon termination, your license to use the App ends. Sections 3, 4, 12, 13, 14, 1
 
 ## 11. Account deletion
 
-You can delete your account in the App: open your Profile and scroll to the Danger zone section at the bottom.
+You can delete your account in the App: in the new version of the App under Profile → Privacy and data → Delete account; in older versions, open your Profile and scroll to the Danger zone section at the bottom.
 
 Deletion happens in this order:
 
@@ -172,23 +175,23 @@ Also important:
 
 ## 12. Intellectual property and open-source components
 
-The Licensor owns the App's code and design, the 202 scenarios, the learning texts, the prompts and the Eduvia brand, all protected by applicable intellectual property laws. You receive a limited, non-exclusive, non-transferable license to use the App under these Terms.
+The Licensor owns the App's code and design, the scenarios, the learning texts, the prompts and the Eduvia brand, all protected by applicable intellectual property laws. You receive a limited, non-exclusive, non-transferable license to use the App under these Terms.
 
 Examination names mentioned in the App are trademarks of their respective owners (Section 3) and are not licensed to you.
 
-You may not copy, modify or create derivative works of the App or its content, extract or scrape content, prompts or AI outputs, remove proprietary notices, or use the Eduvia branding without prior written permission.
+You may not copy, modify or create derivative works of the App or its content, extract or scrape content, prompts or AI outputs, remove proprietary notices, or use the Eduvia branding without prior written permission. Rights that the law mandatorily grants you (§§ 69d, 69e of the German Copyright Act) remain unaffected.
 
 The App and the service include open-source components, including the Piper text-to-speech engine on our servers and the on-device voice activity detection. The list of components and licenses is available at <https://geteduvia.com/third-party-notices>. Nothing in these Terms limits any rights you have under those open-source licenses.
 
 ## 13. Service quality and your statutory rights
 
-The App is provided as it is and as available. We do not promise that:
+It is part of the nature of the App that:
 
-- the App will run without interruptions or errors,
-- AI-generated content, corrections, translations or level estimates will be accurate, complete or suitable for your purposes,
-- using the App will lead to passing any examination or reaching any language level.
+- short interruptions, for example for maintenance, can occur,
+- AI-generated content, corrections, translations and level estimates can contain errors (Section 4),
+- no particular learning outcome, such as passing an examination or reaching a language level, is owed.
 
-Your statutory rights as a consumer, including statutory warranty rights, remain unaffected by this section.
+Your statutory rights in case of defects (§§ 327 et seq. of the German Civil Code) apply in full.
 
 **App Store only:** in the event of any failure of the App to conform to an applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any) of the App to you. To the maximum extent permitted by applicable law, Apple has no other warranty obligation with respect to the App. Any other claims, losses, liabilities, damages, costs or expenses attributable to any failure to conform to any warranty are the sole responsibility of the Licensor.
 
@@ -203,7 +206,7 @@ The Licensor is liable without limitation:
 
 In cases of slight negligence, the Licensor is liable only for the breach of essential contractual obligations, meaning obligations whose fulfillment makes the proper performance of the contract possible in the first place and on whose fulfillment you may regularly rely. In these cases, liability is limited to the damage that is typical for this type of contract and foreseeable at the time the contract was concluded.
 
-Any further liability for slight negligence is excluded. Mandatory statutory liability remains unaffected.
+Any further liability for slight negligence is excluded. Mandatory statutory liability remains unaffected, as does liability under the GDPR. These rules also apply to our legal representatives and vicarious agents.
 
 ## 15. Maintenance and support
 
@@ -251,7 +254,7 @@ If a provision of these Terms is or becomes invalid, the remaining provisions re
 
 ## 23. Entire agreement
 
-These Terms, together with the [Privacy Policy](https://geteduvia.com/privacy), form the entire agreement between you and the Licensor regarding the App.
+These Terms form the entire agreement between you and the Licensor regarding the App. How we process your data is described in the [Privacy Policy](https://geteduvia.com/privacy), which you agree to when you sign in. Individually agreed terms take precedence.
 
 ## 24. Indemnification
 
@@ -276,7 +279,7 @@ For questions about a purchase, contact [Apple Support](https://support.apple.co
 
 ## 27. Changelog
 
-**Version 1.2 (2026-12-XX)**: The section on AI content now names speech recognition by ElevenLabs through OpenRouter, which turns your speech into text in the new version of the App. Sections 1 and 3 now say that some exercises train in exam format and are not an official exam, instead of saying that the App contains no exam simulations. Your rights and obligations do not change.
+**Version 1.2 (2026-12-XX)**: The section on AI content now names speech recognition by ElevenLabs through OpenRouter, which turns your speech into text in the new version of the App. Sections 1 and 3 now say that some exercises train in exam format and are not an official exam, instead of saying that the App contains no exam simulations. After a legal review, also: the Terms apply when you create an account (introduction); Sections 1 and 8 name the features of the new version of the App and what is free there (words and set phrases, spoken answers without Pro up to 20 a day); the heading "Unlimited practice" is now "No session counting, fair use"; Section 8 gives you a monthly right to terminate after the first renewal where we ourselves are your contracting party; Section 9 describes the right of withdrawal more precisely and contains a model withdrawal form; Sections 13 and 14 describe the nature of the App instead of an exclusion and make clear that your statutory rights in case of defects and liability under the GDPR apply in full; Section 23 refers to the Privacy Policy for data processing, which you agree to when you sign in; anyone under 18 needs their parents' or guardians' consent for a subscription. None of these changes restricts your rights.
 
 **Version 1.1 (2026-09-10)**: Android release. These Terms now cover both the App Store and Google Play. The Apple-specific clauses (Apple's EULA, the Apple-branded-device usage rules, Apple's warranty remedy and Apple's third-party-beneficiary right) are scoped to App Store users and no longer apply to Google Play users, and purchase, cancellation and refund routes are stated for each store separately.
 
