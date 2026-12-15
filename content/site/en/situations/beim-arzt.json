@@ -36,9 +36,8 @@
     "button": "Try it in Eduvia"
   },
   "more": {
-    "h": "Other situations",
-    "r1": { "href": "#", "chip": "Situations", "title": "An appointment at the Jobcenter: the conversation step by step" },
-    "r2": { "href": "#", "chip": "Situations", "title": "Flat viewing: questions for the landlord" },
-    "r3": { "href": "../bild-beschreiben/", "chip": "Describing a picture", "title": "Bild beschreiben: describing a photo in the exam" }
+    "h": "Read next",
+    "r1": { "href": "../bild-beschreiben/", "chip": "Describing a picture", "title": "Bild beschreiben: describing a photo in the exam" },
+    "r2": { "href": "../../compare/", "chip": "Comparison", "title": "Eduvia or a regular AI chat for spoken German" }
   }
 }

@@ -79,5 +79,6 @@
     "errTitle": "Qualcosa è andato storto",
     "errText": "Controlla la connessione e riprova. Il testo del messaggio è rimasto nel modulo.",
     "errButton": "Riprova"
-  }
+  },
+  "soon": "Presto"
 }

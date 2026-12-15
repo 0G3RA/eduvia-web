@@ -4,7 +4,7 @@
     "eyebrow": "Pratik",
     "titleLight": "Gerçek hayattan",
     "titleBold": "sohbetleri çalış",
-    "lead": "Tek sekmede altı format. Bugün neye ihtiyacın varsa onu seç: serbestçe konuşmak, doktor ziyaretini prova etmek ya da hazır ifadeler öğrenmek.",
+    "lead": "Tek sekmede altı format, yakında bir tane daha. Bugün neye ihtiyacın varsa onu seç: serbestçe konuşmak, doktor ziyaretini prova etmek ya da hazır ifadeler öğrenmek.",
     "button": "Eduvia'yı indir",
     "note": "İlk sohbet ücretsiz"
   },
@@ -17,14 +17,16 @@
     "c1d": "Plansız ve süresiz, istediğin konuda.",
     "c2t": "Rol oyunu",
     "c2d": "Hayattan durumlar: Jobcenter, doktor, kira.",
-    "c3t": "Birlikte planlayalım",
-    "c3d": "Thorsten ile cümle cümle anlaşırsın.",
+    "c3t": "Hataları ayıklama",
+    "c3d": "Thorsten ile hataların üzerine kurulu bir sohbet.",
     "c4t": "Resmi anlat",
     "c4d": "Fotoğrafta ne gördüğünü anlatırsın.",
     "c5t": "Hızlı sorular",
     "c5d": "Açılmak için kısa bir ısınma.",
     "c6t": "Redemittel",
-    "c6d": "Sohbet ve Prüfung için hazır ifadeler."
+    "c6d": "Sohbet ve Prüfung için hazır ifadeler.",
+    "c7t": "Birlikte planlayalım",
+    "c7d": "Thorsten ile cümle cümle anlaşırsın."
   },
   "free": {
     "eyebrow": "Serbest sohbet",
@@ -59,7 +61,7 @@
     "eyebrow": "Resmi anlat",
     "titleLight": "Kelimeyi bilmiyor musun?",
     "titleBold": "Fotoğrafa dokun",
-    "text": "Hayattan gerçek fotoğraflar: kasa, tren istasyonu, mutfak. Bir nesneye dokunursun ve kelimeyi artikeliyle görürsün. Sonra her şeyi Thorsten'e anlatırsın.",
+    "text": "Gündelik durumlardan fotoğraflar: kasa, tren istasyonu, mutfak. Bir nesneye dokunursun ve kelimeyi artikeliyle görürsün. Sonra her şeyi Thorsten'e anlatırsın.",
     "r1n": "Fotoğraftaki noktalar",
     "r1v": "kelime, artikel, çoğul",
     "r2n": "Sohbet",
@@ -67,7 +69,7 @@
   },
   "rede": {
     "eyebrow": "Redemittel",
-    "titleLight": "1000'den fazla",
+    "titleLight": "999",
     "titleBold": "Redemittel",
     "text": "İfadeler porsiyon porsiyon gelir. Dinlersin, tekrarlarsın ve hemen kısa bir sohbette kullanırsın. Eski ifadeler tekrara geri döner.",
     "r1n": "Konular",

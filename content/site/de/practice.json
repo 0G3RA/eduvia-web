@@ -4,7 +4,7 @@
     "eyebrow": "Üben",
     "titleLight": "Übe Gespräche",
     "titleBold": "aus dem Alltag",
-    "lead": "Sechs Formate in einem Tab. Wähl, was du heute brauchst: frei sprechen, den Arztbesuch proben oder fertige Wendungen lernen.",
+    "lead": "Sechs Formate in einem Tab, ein weiteres kommt bald. Wähl, was du heute brauchst: frei sprechen, den Arztbesuch proben oder fertige Wendungen lernen.",
     "button": "Eduvia laden",
     "note": "Erstes Gespräch kostenlos"
   },
@@ -17,14 +17,16 @@
     "c1d": "Ohne Plan und Timer, über jedes Thema.",
     "c2t": "Rollenspiel",
     "c2d": "Situationen aus dem Alltag: Jobcenter, Arzt, Wohnung.",
-    "c3t": "Gemeinsam planen",
-    "c3d": "Du einigst dich mit Thorsten, Satz für Satz.",
+    "c3t": "Fehler ausmerzen",
+    "c3d": "Ein Gespräch mit Thorsten über deine Fehler.",
     "c4t": "Bild beschreiben",
     "c4d": "Du erzählst, was du auf dem Foto siehst.",
     "c5t": "Schnelle Fragen",
     "c5d": "Ein kurzes Aufwärmen, um ins Sprechen zu kommen.",
     "c6t": "Redemittel",
-    "c6d": "Fertige Wendungen für Gespräch und Prüfung."
+    "c6d": "Fertige Wendungen für Gespräch und Prüfung.",
+    "c7t": "Gemeinsam planen",
+    "c7d": "Du einigst dich mit Thorsten, Satz für Satz."
   },
   "free": {
     "eyebrow": "Freies Gespräch",
@@ -59,7 +61,7 @@
     "eyebrow": "Bild beschreiben",
     "titleLight": "Dir fehlt ein Wort?",
     "titleBold": "Tippe aufs Foto",
-    "text": "Echte Fotos aus dem Alltag: Kasse, Bahnhof, Küche. Du tippst auf einen Gegenstand und siehst das Wort mit Artikel. Dann beschreibst du Thorsten alles.",
+    "text": "Fotos aus dem Alltag: Kasse, Bahnhof, Küche. Du tippst auf einen Gegenstand und siehst das Wort mit Artikel. Dann beschreibst du Thorsten alles.",
     "r1n": "Punkte auf dem Foto",
     "r1v": "Wort, Artikel, Plural",
     "r2n": "Gespräch",
@@ -67,7 +69,7 @@
   },
   "rede": {
     "eyebrow": "Redemittel",
-    "titleLight": "Über 1000",
+    "titleLight": "999",
     "titleBold": "Redemittel",
     "text": "Die Wendungen kommen in Portionen. Du hörst zu, sprichst nach und benutzt sie gleich in einem kurzen Gespräch. Alte Wendungen kommen zur Wiederholung zurück.",
     "r1n": "Themen",

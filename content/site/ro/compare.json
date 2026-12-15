@@ -2,7 +2,7 @@
   "sample": true,
   "hero": {
     "eyebrow": "Comparație",
-    "titleLight": "Eduvia sau ChatGPT",
+    "titleLight": "Eduvia sau un chat cu AI",
     "titleBold": "pentru germană",
     "lead": "Un chat știe să vorbească germana. Eduvia e făcută ca din aceste conversații să rămână ceva."
   },
@@ -26,7 +26,7 @@
     },
     "r4": {
       "name": "Formatele de Prüfung",
-      "eduvia": "Descrierea imaginii, Să planificăm împreună, Redemittel, jocuri de rol.",
+      "eduvia": "Descrierea imaginii, Redemittel, jocuri de rol. În curând: Să planificăm împreună.",
       "chat": "Le poți construi singur, dacă știi formatul și te pricepi la prompturi."
     },
     "r5": {

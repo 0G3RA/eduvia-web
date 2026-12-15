@@ -4,7 +4,7 @@
     "eyebrow": "Pratica",
     "titleLight": "Allena le conversazioni",
     "titleBold": "della vita reale",
-    "lead": "Sei formati in una sola scheda. Scegli ciò che ti serve oggi: parlare liberamente, provare una visita dal medico o imparare frasi pronte.",
+    "lead": "Sei formati in una sola scheda, e presto un altro. Scegli ciò che ti serve oggi: parlare liberamente, provare una visita dal medico o imparare frasi pronte.",
     "button": "Scarica Eduvia",
     "note": "La prima conversazione è gratis"
   },
@@ -17,14 +17,16 @@
     "c1d": "Senza piano e senza timer, su qualsiasi tema.",
     "c2t": "Gioco di ruolo",
     "c2d": "Scene di vita reale: Jobcenter, medico, affitto.",
-    "c3t": "Pianifichiamo insieme",
-    "c3d": "Ti metti d'accordo con Thorsten battuta dopo battuta.",
+    "c3t": "Via gli errori",
+    "c3d": "Una conversazione con Thorsten sui tuoi errori.",
     "c4t": "Descrivi l'immagine",
     "c4d": "Racconti cosa vedi nella foto.",
     "c5t": "Domande veloci",
     "c5d": "Un breve riscaldamento per sciogliersi.",
     "c6t": "Redemittel",
-    "c6d": "Frasi pronte per la conversazione e la Prüfung."
+    "c6d": "Frasi pronte per la conversazione e la Prüfung.",
+    "c7t": "Pianifichiamo insieme",
+    "c7d": "Ti metti d'accordo con Thorsten battuta dopo battuta."
   },
   "free": {
     "eyebrow": "Conversazione libera",
@@ -59,7 +61,7 @@
     "eyebrow": "Descrivi l'immagine",
     "titleLight": "Non sai una parola?",
     "titleBold": "Tocca la foto",
-    "text": "Foto vere di vita quotidiana: cassa, stazione, cucina. Tocchi un oggetto e vedi la parola con l'articolo. Poi descrivi tutto a Thorsten.",
+    "text": "Foto di situazioni quotidiane: cassa, stazione, cucina. Tocchi un oggetto e vedi la parola con l'articolo. Poi descrivi tutto a Thorsten.",
     "r1n": "Punti sulla foto",
     "r1v": "parola, articolo, plurale",
     "r2n": "Conversazione",
@@ -67,7 +69,7 @@
   },
   "rede": {
     "eyebrow": "Redemittel",
-    "titleLight": "Oltre 1000",
+    "titleLight": "999",
     "titleBold": "Redemittel",
     "text": "Le frasi arrivano a piccole dosi. Ascolti, ripeti e le usi subito in una breve conversazione. Le frasi già viste tornano nel ripasso.",
     "r1n": "Temi",

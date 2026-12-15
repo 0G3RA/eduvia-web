@@ -31,8 +31,8 @@
     "text": "Przypadki, rodzajniki, szyk zdania. Przy każdej regule widać, czy błąd jest nowy, powtarza się, czy już znika.",
     "k1": "Kategorie",
     "v1": "przypadki, czasowniki, rodzajniki i inne",
-    "k2": "Strona reguły",
-    "v2": "wyjaśnienie i twoje przykłady",
+    "k2": "Status",
+    "v2": "świeża, słabnie lub pokonana",
     "k3": "Trend",
     "v3": "ile razy w tygodniu"
   },

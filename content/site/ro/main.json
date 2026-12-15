@@ -8,8 +8,6 @@
     "storeIn": "Descarcă din",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "qr": "Cod QR",
-    "qrTitle": "Sau îndreaptă camera telefonului",
     "qrText": "Prima conversație e gratuită · explicații în 10 limbi"
   },
   "stats": {
@@ -17,7 +15,7 @@
     "t1": "o conversație fără oprire",
     "n2": "200+",
     "t2": "situații din viață, de la A1 la C1",
-    "n3": "1000+",
+    "n3": "999",
     "t3": "Redemittel pentru conversație și Prüfung",
     "n4": "10",
     "t4": "limbi în care explică Thorsten"
@@ -55,7 +53,7 @@
     "eyebrow": "Practică",
     "titleLight": "Exersează conversații",
     "titleBold": "din viața reală",
-    "text": "Șase formate într-o singură filă. Alegi ce-ți trebuie azi: o conversație liberă sau repetiția unei vizite la medic.",
+    "text": "Șase formate într-o singură filă, iar în curând încă unul. Alegi ce-ți trebuie azi: o conversație liberă sau repetiția unei vizite la medic.",
     "c1t": "Joc de rol",
     "c1d": "Jobcenter, medic, închirierea unei locuințe. Întâi aici, apoi în realitate.",
     "c2t": "Descrie o imagine",
@@ -74,9 +72,9 @@
     "eyebrow": "Pregătire pentru Prüfung",
     "titleLight": "Proba orală",
     "titleBold": "fără surprize",
-    "text": "Descrierea imaginii, planificarea în doi și peste 1000 de Redemittel. Exersezi exact ce va trebui să spui la examen.",
+    "text": "Descrierea imaginii, jocuri de rol și 999 de Redemittel, iar în curând și planificarea în doi. Exersezi exact ce va trebui să spui la examen.",
     "p1": "Descrierea imaginii",
-    "p2": "Să planificăm împreună",
+    "p2": "Să planificăm împreună · în curând",
     "p3": "Redemittel",
     "button": "Pregătește-te cu Eduvia"
   },
@@ -109,9 +107,8 @@
     "link": "Ce arată progresul"
   },
   "founder": {
-    "photo": "Fotografia lui Oleg",
     "eyebrow": "Cine o face",
-    "quote": "La curs mi se spunea să vorbesc mai mult, dar n-aveam cu cine. Așa că am făcut Eduvia: întâi pentru mine, iar acum o folosesc colegii mei de curs și profesorii.",
+    "quote": "La curs mi se spunea să vorbesc mai mult, dar n-aveam cu cine. Așa că am făcut Eduvia, la început doar pentru mine.",
     "name": "Oleg, dezvoltatorul Eduvia",
     "about": "locuiește în Germania și se pregătește singur pentru Prüfung",
     "link": "Despre proiect"
@@ -126,7 +123,7 @@
       "sub": "fără card și fără termen",
       "f1": "Prima conversație și analiza ei",
       "f2": "Vocabular și cartonașe",
-      "f3": "Redemittel",
+      "f3": "Redemittel, până la 20 de răspunsuri vocale pe zi",
       "f4": "Progresul și istoricul conversațiilor",
       "button": "Descarcă"
     },
@@ -137,7 +134,7 @@
       "per": "pe an",
       "sub": "adică circa {perMonth} pe lună, cu {savePct}% mai avantajos",
       "f1": "Toate conversațiile cu Thorsten, până la 50 min",
-      "f2": "Joc de rol, Descrie o imagine, Să planificăm împreună",
+      "f2": "Joc de rol, Descrie o imagine, Eliminarea greșelilor, Să planificăm împreună (în curând)",
       "f3": "Corectări și cuvinte noi în timpul conversației",
       "f4": "Thorsten îți împletește punctele slabe",
       "button": "Încearcă gratuit"
@@ -154,17 +151,14 @@
     "renewNote": "Abonamentul se reînnoiește automat până îl anulezi din App Store sau Google Play."
   },
   "reviews": {
-    "eyebrow": "Recenzii",
-    "titleLight": "Ce spun cei",
-    "titleBold": "care deja vorbesc",
+    "eyebrow": "Încredere",
+    "titleLight": "Bine de știut",
+    "titleBold": "înainte de descărcare",
     "link": "Întrebări și răspunsuri",
-    "quote": "[Citat din recenzie. Două-trei propoziții, cu vorbele omului.]",
-    "name": "[Nume]",
-    "who": "[nivel · cine e]",
     "t1t": "Vocea nu se stochează",
-    "t1d": "Audio e necesar doar în timpul conversației.",
+    "t1d": "Nu păstrăm înregistrări, doar textul conversației.",
     "t2t": "Fără reclame",
-    "t2d": "Nimeni nu-ți vinde datele.",
+    "t2d": "Nu îți vindem datele.",
     "t3t": "Anulezi oricând",
     "t3d": "Din setările App Store sau Google Play."
   }

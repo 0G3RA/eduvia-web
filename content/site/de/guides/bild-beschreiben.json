@@ -39,8 +39,7 @@
   },
   "more": {
     "h": "Weiterlesen",
-    "r1": { "href": "#", "chip": "Planen", "title": "Gemeinsam etwas planen: So einigst du dich mit dem Partner" },
-    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel für die eigene Meinung und Widerspruch" },
-    "r3": { "href": "../beim-arzt/", "chip": "Situationen", "title": "Beim Arzt: Was du sagst und was du fragst" }
+    "r1": { "href": "../beim-arzt/", "chip": "Situationen", "title": "Beim Arzt: Was du sagst und was du fragst" },
+    "r2": { "href": "../../compare/", "chip": "Vergleich", "title": "Eduvia oder normaler KI-Chat für gesprochenes Deutsch" }
   }
 }

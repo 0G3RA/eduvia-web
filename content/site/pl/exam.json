@@ -14,9 +14,9 @@
     "t1": "Opowiadanie o sobie",
     "d1": "W swobodnej rozmowie i szybkich pytaniach: kim jesteś, skąd, czym się zajmujesz.",
     "t2": "Opis obrazka",
-    "d2": "Prawdziwe zdjęcia, słowa pod palcem i rozmowa z Thorstenem o tym, co widać.",
+    "d2": "Zdjęcia z codziennych sytuacji, słowa pod palcem i rozmowa z Thorstenem o tym, co widać.",
     "t3": "Wspólne planowanie",
-    "d3": "Zaplanujmy razem: proponujesz, reagujesz, ustalasz.",
+    "d3": "Zaplanujmy razem (wkrótce): proponujesz, reagujesz, ustalasz.",
     "t4": "Redemittel",
     "d4": "Gotowe zwroty do opisu, opinii, zgody i propozycji.",
     "t5": "Dialogi z życia",
@@ -42,7 +42,7 @@
     "eyebrow": "Redemittel",
     "titleLight": "Zwroty, od których",
     "titleBold": "zaczyna się odpowiedź",
-    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Ponad 1000 zwrotów w porcjach, z treningiem w rozmowie.",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> 999 zwrotów w porcjach, z treningiem w rozmowie.",
     "link": "Więcej o formacie"
   },
   "limits": {

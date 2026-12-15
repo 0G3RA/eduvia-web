@@ -4,7 +4,7 @@
     "eyebrow": "Practică",
     "titleLight": "Exersează conversații",
     "titleBold": "din viața reală",
-    "lead": "Șase formate într-o singură filă. Alegi ce-ți trebuie azi: o conversație liberă, repetiția unei vizite la medic sau fraze gata făcute.",
+    "lead": "Șase formate într-o singură filă, iar în curând încă unul. Alegi ce-ți trebuie azi: o conversație liberă, repetiția unei vizite la medic sau fraze gata făcute.",
     "button": "Descarcă Eduvia",
     "note": "Prima conversație e gratuită"
   },
@@ -17,14 +17,16 @@
     "c1d": "Fără plan și fără cronometru, pe orice temă.",
     "c2t": "Joc de rol",
     "c2d": "Situații din viață: Jobcenter, medic, chirie.",
-    "c3t": "Să planificăm împreună",
-    "c3d": "Cazi de acord cu Thorsten, replică după replică.",
+    "c3t": "Eliminarea greșelilor",
+    "c3d": "O conversație cu Thorsten pe greșelile tale.",
     "c4t": "Descrie o imagine",
     "c4d": "Povestești ce vezi în fotografie.",
     "c5t": "Întrebări rapide",
     "c5d": "O scurtă încălzire, ca să te pornești.",
     "c6t": "Redemittel",
-    "c6d": "Fraze gata făcute pentru conversație și Prüfung."
+    "c6d": "Fraze gata făcute pentru conversație și Prüfung.",
+    "c7t": "Să planificăm împreună",
+    "c7d": "Cazi de acord cu Thorsten, replică după replică."
   },
   "free": {
     "eyebrow": "Conversație liberă",
@@ -59,7 +61,7 @@
     "eyebrow": "Descrie o imagine",
     "titleLight": "Nu știi un cuvânt?",
     "titleBold": "Atinge fotografia",
-    "text": "Fotografii reale din viață: casa de marcat, gara, bucătăria. Atingi un obiect și vezi cuvântul cu articol. Apoi îi descrii totul lui Thorsten.",
+    "text": "Fotografii din situații de zi cu zi: casa de marcat, gara, bucătăria. Atingi un obiect și vezi cuvântul cu articol. Apoi îi descrii totul lui Thorsten.",
     "r1n": "Puncte pe fotografie",
     "r1v": "cuvânt, articol, plural",
     "r2n": "Conversația",
@@ -67,7 +69,7 @@
   },
   "rede": {
     "eyebrow": "Redemittel",
-    "titleLight": "Peste 1000",
+    "titleLight": "999",
     "titleBold": "Redemittel",
     "text": "Frazele vin pe porții. Asculți, repeți și le folosești imediat într-o conversație scurtă. Frazele vechi revin la recapitulare.",
     "r1n": "Teme",

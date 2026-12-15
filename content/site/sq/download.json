@@ -1,10 +1,9 @@
 {
   "metaTitle": "Shkarkimi · Eduvia",
   "eyebrow": "Shkarkimi",
-  "titleLight": "Drejto kamerën",
-  "titleBold": "dhe shkarko Eduvia",
-  "lead": "Skano kodin me telefon. Ai hap vetë App Store ose Google Play.",
-  "qr": "Kodi QR",
+  "titleLight": "Shkarko",
+  "titleBold": "Eduvia",
+  "lead": "Zgjidh dyqanin: App Store për iPhone ose Google Play për Android.",
   "qrTitle": "Biseda e parë është falas",
   "qrText": "iPhone dhe Android. Hyrje me Apple ose Google.",
   "storePre": "Shkarko në",

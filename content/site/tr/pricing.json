@@ -10,7 +10,7 @@
     "sub": "kart yok, süre sınırı yok",
     "f1": "İlk sohbet ve analizi",
     "f2": "Sözlük ve kartlar",
-    "f3": "Redemittel",
+    "f3": "Redemittel, günde 20 sesli cevaba kadar",
     "f4": "İlerleme ve sohbet geçmişi",
     "button": "İndir"
   },
@@ -21,7 +21,7 @@
     "per": "yıllık",
     "sub": "aylık yaklaşık {perMonth}, %{savePct} daha avantajlı",
     "f1": "Thorsten ile 50 dakikaya kadar tüm sohbetler",
-    "f2": "Rol oyunu, Resmi anlat, Birlikte planlayalım",
+    "f2": "Rol oyunu, Resmi anlat, Hataları ayıklama, Birlikte planlayalım (yakında)",
     "f3": "Sohbet sırasında düzeltmeler ve yeni kelimeler",
     "f4": "Thorsten zayıf yanlarını sohbete yerleştirir",
     "button": "Ücretsiz dene"
@@ -56,11 +56,12 @@
     "r4": "İlerleme ve analiz geçmişi",
     "r5": "50 dakikaya kadar serbest sohbet",
     "r6": "Rol oyunu",
-    "r7": "Birlikte planlayalım",
+    "r7": "Hataları ayıklama",
     "r8": "Resmi anlat",
     "r9": "Hızlı sorular",
     "r10": "Sohbet sırasında düzeltmeler ve yeni kelimeler",
-    "r11": "Thorsten zayıf yanlarını sohbete yerleştirir"
+    "r11": "Thorsten zayıf yanlarını sohbete yerleştirir",
+    "r12": "Birlikte planlayalım"
   },
   "faq": {
     "title": "Ödeme",

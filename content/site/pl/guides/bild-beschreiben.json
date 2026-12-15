@@ -39,8 +39,7 @@
   },
   "more": {
     "h": "Czytaj dalej",
-    "r1": { "href": "#", "chip": "Planowanie", "title": "Gemeinsam etwas planen: jak dogadać się z partnerem" },
-    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel, by wyrazić opinię i się nie zgodzić" },
-    "r3": { "href": "../beim-arzt/", "chip": "Sytuacje", "title": "U lekarza: co powiedzieć i o co zapytać" }
+    "r1": { "href": "../beim-arzt/", "chip": "Sytuacje", "title": "U lekarza: co powiedzieć i o co zapytać" },
+    "r2": { "href": "../../compare/", "chip": "Porównanie", "title": "Eduvia czy zwykły czat z AI do mówienia po niemiecku" }
   }
 }

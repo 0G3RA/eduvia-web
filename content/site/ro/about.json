@@ -4,7 +4,6 @@
   "titleLight": "Eduvia a făcut-o un cursant",
   "titleBold": "nu o corporație",
   "lead": "O scrie un singur dezvoltator, care învață și el germana în Germania și se pregătește singur pentru Prüfung.",
-  "photo": "Fotografia lui Oleg",
   "story": {
     "eyebrow": "Povestea",
     "title": "Mi se spunea să vorbesc mai mult. Dar n-aveam cu cine.",
@@ -21,9 +20,11 @@
     "t2": "Septembrie 2026",
     "d2": "Lansarea în App Store.",
     "t3": "Octombrie 2026",
-    "d3": "Lansarea pe Google Play. Propriul model de detectare a greșelilor.",
-    "t4": "Decembrie 2026",
-    "d4": "Versiunea 2: design nou și formate noi de practică."
+    "d3": "Lansarea pe Google Play.",
+    "t4": "Noiembrie 2026",
+    "d4": "Propriul model de detectare a greșelilor.",
+    "t5": "Decembrie 2026",
+    "d5": "Versiunea 2: design nou și formate noi de practică."
   },
   "values": {
     "eyebrow": "Principii",
@@ -32,7 +33,7 @@
     "t1": "Vocea nu se stochează",
     "d1": "Nu păstrăm înregistrări ale vocii tale, doar textul conversației.",
     "t2": "Fără reclame",
-    "d2": "Eduvia trăiește din abonamente. Nimeni nu-ți vinde datele.",
+    "d2": "Eduvia trăiește din abonamente. Nu îți vindem datele.",
     "t3": "Preț corect",
     "d3": "Abonamentul costă exact cât să poți vorbi aproape fără limite.",
     "t4": "Propriul model de greșeli",
@@ -40,6 +41,6 @@
     "t5": "Explicații în limba ta",
     "d5": "10 limbi, printre ele ucraineana, engleza și turca.",
     "t6": "Feedbackul devine funcții",
-    "d6": "Versiunea 2 a fost construită din cererile a peste 200 de oameni."
+    "d6": "Versiunea 2 a fost construită din feedbackul și cererile utilizatorilor."
   }
 }

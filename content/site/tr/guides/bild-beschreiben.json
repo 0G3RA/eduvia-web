@@ -39,8 +39,7 @@
   },
   "more": {
     "h": "Okumaya devam et",
-    "r1": { "href": "#", "chip": "Planlama", "title": "Gemeinsam etwas planen: partnerle nasıl anlaşılır" },
-    "r2": { "href": "#", "chip": "Redemittel", "title": "Görüş bildirmek ve itiraz etmek için Redemittel" },
-    "r3": { "href": "../beim-arzt/", "chip": "Durumlar", "title": "Doktorda: ne söylemeli, ne sormalı" }
+    "r1": { "href": "../beim-arzt/", "chip": "Durumlar", "title": "Doktorda: ne söylemeli, ne sormalı" },
+    "r2": { "href": "../../compare/", "chip": "Karşılaştırma", "title": "Konuşma Almancası için Eduvia mı, yapay zekâ sohbeti mi" }
   }
 }

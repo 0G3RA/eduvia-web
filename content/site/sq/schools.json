@@ -13,7 +13,7 @@
     "t2": "Tema nga libri",
     "d2": "Lojëra me role nga jeta: mjeku, Jobcenter, banesa, puna.",
     "t3": "Përgatitje për pjesën me gojë",
-    "d3": "Përshkrimi i figurës, planifikimi i përbashkët dhe Redemittel.",
+    "d3": "Përshkrimi i figurës, lojëra me role dhe Redemittel. Së shpejti: Planifikojmë bashkë.",
     "t4": "Analizë pas çdo bisede",
     "d4": "Nxënësi i sheh gabimet e veta dhe mund t'ia tregojë analizën mësuesit.",
     "t5": "Shpjegime në gjuhën amtare",
@@ -38,10 +38,8 @@
     "titleBold": "me grupin?",
     "text": "Na shkruani sa nxënës keni. Biem dakord për një kod promocional për grupin dhe ju dërgojmë një udhëzim të shkurtër për nxënësit."
   },
-  "form": {
-    "school": "Shkolla ose kursi",
-    "email": "Email",
-    "message": "Sa nxënës keni dhe në cilin nivel",
-    "send": "Dërgo"
+  "mail": {
+    "note": "Na shkruani një email: emri i shkollës ose kursit, sa nxënës keni dhe në çfarë niveli. Përgjigjet vetë zhvilluesi.",
+    "button": "Na shkruani"
   }
 }

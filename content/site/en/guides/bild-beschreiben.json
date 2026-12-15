@@ -39,8 +39,7 @@
   },
   "more": {
     "h": "Read next",
-    "r1": { "href": "#", "chip": "Planning", "title": "Gemeinsam etwas planen: how to reach an agreement with your partner" },
-    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel for giving your opinion and disagreeing" },
-    "r3": { "href": "../beim-arzt/", "chip": "Situations", "title": "At the doctor: what to say and what to ask" }
+    "r1": { "href": "../beim-arzt/", "chip": "Situations", "title": "At the doctor: what to say and what to ask" },
+    "r2": { "href": "../../compare/", "chip": "Comparison", "title": "Eduvia or a regular AI chat for spoken German" }
   }
 }

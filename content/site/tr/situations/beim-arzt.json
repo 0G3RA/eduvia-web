@@ -36,9 +36,8 @@
     "button": "Eduvia'da dene"
   },
   "more": {
-    "h": "Diğer durumlar",
-    "r1": { "href": "#", "chip": "Durumlar", "title": "Jobcenter randevusu: adım adım konuşma" },
-    "r2": { "href": "#", "chip": "Durumlar", "title": "Ev görme: ev sahibine sorulacaklar" },
-    "r3": { "href": "../bild-beschreiben/", "chip": "Resim anlatma", "title": "Bild beschreiben: fotoğraf nasıl anlatılır" }
+    "h": "Okumaya devam et",
+    "r1": { "href": "../bild-beschreiben/", "chip": "Resim anlatma", "title": "Bild beschreiben: fotoğraf nasıl anlatılır" },
+    "r2": { "href": "../../compare/", "chip": "Karşılaştırma", "title": "Konuşma Almancası için Eduvia mı, yapay zekâ sohbeti mi" }
   }
 }

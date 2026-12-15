@@ -4,7 +4,6 @@
   "titleLight": "Eduvię stworzył uczeń,",
   "titleBold": "a nie korporacja",
   "lead": "Tworzy ją jeden programista, który sam uczy się niemieckiego w Niemczech i sam przygotowuje się do Prüfung.",
-  "photo": "Zdjęcie Olega",
   "story": {
     "eyebrow": "Historia",
     "title": "Mówiono mi, żebym więcej mówił. Nie miałem z kim.",
@@ -21,9 +20,11 @@
     "t2": "Wrzesień 2026",
     "d2": "Premiera w App Store.",
     "t3": "Październik 2026",
-    "d3": "Premiera w Google Play. Własny model wykrywania błędów.",
-    "t4": "Grudzień 2026",
-    "d4": "Wersja 2: nowy wygląd i formaty ćwiczeń."
+    "d3": "Premiera w Google Play.",
+    "t4": "Listopad 2026",
+    "d4": "Własny model wykrywania błędów.",
+    "t5": "Grudzień 2026",
+    "d5": "Wersja 2: nowy wygląd i formaty ćwiczeń."
   },
   "values": {
     "eyebrow": "Zasady",
@@ -32,7 +33,7 @@
     "t1": "Głos nie jest zapisywany",
     "d1": "Nie zapisujemy nagrań twojego głosu, tylko tekst rozmowy.",
     "t2": "Bez reklam",
-    "d2": "Eduvia utrzymuje się z subskrypcji. Nikt nie sprzedaje twoich danych.",
+    "d2": "Eduvia utrzymuje się z subskrypcji. Nie sprzedajemy twoich danych.",
     "t3": "Uczciwa cena",
     "d3": "Subskrypcja kosztuje dokładnie tyle, żeby można było mówić prawie bez ograniczeń.",
     "t4": "Własny model błędów",
@@ -40,6 +41,6 @@
     "t5": "W twoim języku",
     "d5": "10 języków, w tym ukraiński, angielski i turecki.",
     "t6": "Opinie stają się funkcjami",
-    "d6": "Wersja 2 powstała z próśb ponad 200 osób."
+    "d6": "Wersja 2 powstała z opinii i próśb użytkowników."
   }
 }

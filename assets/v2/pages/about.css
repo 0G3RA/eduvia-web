@@ -15,7 +15,7 @@
 /* section heads (S34) */
 .pg-about .ab-shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px}
 /* path: step cards (S28, S29, S55, S30) */
-.pg-about .ab-steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.pg-about .ab-steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
 .pg-about .ab-step{padding:22px;border-radius:var(--r-28);background:#FFFFFF;box-shadow:var(--sh-card);display:flex;flex-direction:column;gap:10px}
 .pg-about .ab-num{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800}
 .pg-about .ab-st{font-size:19px;font-weight:800;letter-spacing:-0.4px;margin-top:8px}

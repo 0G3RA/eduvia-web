@@ -13,7 +13,7 @@
     "t2": "Tematy z podręcznika",
     "d2": "Odgrywanie ról z życia: lekarz, Jobcenter, mieszkanie, praca.",
     "t3": "Przygotowanie do części ustnej",
-    "d3": "Opis obrazka, wspólne planowanie i Redemittel.",
+    "d3": "Opis obrazka, odgrywanie ról i Redemittel. Wkrótce: Zaplanujmy razem.",
     "t4": "Omówienie po każdej rozmowie",
     "d4": "Uczeń widzi swoje błędy i może pokazać omówienie nauczycielowi.",
     "t5": "Wyjaśnienia w języku ojczystym",
@@ -38,10 +38,8 @@
     "titleBold": "z grupą?",
     "text": "Prosimy napisać, ilu mają Państwo uczniów. Ustalimy kod promocyjny dla grupy i wyślemy krótką instrukcję dla uczniów."
   },
-  "form": {
-    "school": "Szkoła lub kurs",
-    "email": "E-mail",
-    "message": "Ilu mają Państwo uczniów i na jakim poziomie",
-    "send": "Wyślij"
+  "mail": {
+    "note": "Prosimy o e-mail: nazwa szkoły lub kursu, liczba uczniów i ich poziom. Odpowiada osobiście twórca aplikacji.",
+    "button": "Napisz e-mail"
   }
 }

@@ -13,7 +13,7 @@
     "t2": "Ders kitabındaki konular",
     "d2": "Hayattan rol oyunları: doktor, Jobcenter, konut, iş.",
     "t3": "Sözlü bölüme hazırlık",
-    "d3": "Resim anlatma, birlikte planlama ve Redemittel.",
+    "d3": "Resim anlatma, rol oyunları ve Redemittel. Yakında: Birlikte planlayalım.",
     "t4": "Her sohbetten sonra analiz",
     "d4": "Öğrenci hatalarını görür ve analizi öğretmene gösterebilir.",
     "t5": "Ana dilde açıklamalar",
@@ -38,10 +38,8 @@
     "titleBold": "ister misiniz?",
     "text": "Kaç öğrenciniz olduğunu yazın. Grup için bir promosyon kodu üzerinde anlaşalım ve öğrenciler için kısa bir kılavuz gönderelim."
   },
-  "form": {
-    "school": "Okul ya da kurs",
-    "email": "E-posta",
-    "message": "Kaç öğrenciniz var ve hangi seviyede",
-    "send": "Gönder"
+  "mail": {
+    "note": "Bize e-posta yazın: okulun ya da kursun adı, öğrenci sayısı ve seviyesi. Geliştiricinin kendisi yanıtlar.",
+    "button": "E-posta yazın"
   }
 }

@@ -4,7 +4,7 @@
     "eyebrow": "Praktikë",
     "titleLight": "Ushtro biseda",
     "titleBold": "nga jeta e vërtetë",
-    "lead": "Gjashtë formate në një skedë. Zgjidh çfarë të duhet sot: të flasësh lirshëm, të provosh vizitën te mjeku apo të mësosh fraza të gatshme.",
+    "lead": "Gjashtë formate në një skedë, së shpejti edhe një. Zgjidh çfarë të duhet sot: të flasësh lirshëm, të provosh vizitën te mjeku apo të mësosh fraza të gatshme.",
     "button": "Shkarko Eduvia",
     "note": "Biseda e parë është falas"
   },
@@ -17,14 +17,16 @@
     "c1d": "Pa plan dhe pa kohëmatës, për çdo temë.",
     "c2t": "Lojë me role",
     "c2d": "Situata nga jeta: Jobcenter, mjeku, qiraja.",
-    "c3t": "Planifikojmë bashkë",
-    "c3d": "Merresh vesh me Thorsten replikë pas replike.",
+    "c3t": "Shkulja e gabimeve",
+    "c3d": "Një bisedë me Thorsten mbi gabimet e tua.",
     "c4t": "Përshkruaj figurën",
     "c4d": "Tregon çfarë sheh në foto.",
     "c5t": "Pyetje të shpejta",
     "c5d": "Një ngrohje e shkurtër për t'u çliruar.",
     "c6t": "Redemittel",
-    "c6d": "Fraza të gatshme për bisedë dhe Prüfung."
+    "c6d": "Fraza të gatshme për bisedë dhe Prüfung.",
+    "c7t": "Planifikojmë bashkë",
+    "c7d": "Merresh vesh me Thorsten replikë pas replike."
   },
   "free": {
     "eyebrow": "Bisedë e lirë",
@@ -59,7 +61,7 @@
     "eyebrow": "Përshkruaj figurën",
     "titleLight": "Nuk e di fjalën?",
     "titleBold": "Prek foton",
-    "text": "Foto të vërteta nga jeta: arka, stacioni, kuzhina. Prek një send dhe sheh fjalën me nyjën. Pastaj ia përshkruan gjithçka Thorsten.",
+    "text": "Foto nga situata të përditshme: arka, stacioni, kuzhina. Prek një send dhe sheh fjalën me nyjën. Pastaj ia përshkruan gjithçka Thorsten.",
     "r1n": "Pikat në foto",
     "r1v": "fjala, nyja, shumësi",
     "r2n": "Bisedë",
@@ -67,7 +69,7 @@
   },
   "rede": {
     "eyebrow": "Redemittel",
-    "titleLight": "Mbi 1000",
+    "titleLight": "999",
     "titleBold": "Redemittel",
     "text": "Frazat vijnë në pjesë. Dëgjon, përsërit dhe i përdor menjëherë në një bisedë të shkurtër. Frazat e vjetra kthehen për përsëritje.",
     "r1n": "Temat",

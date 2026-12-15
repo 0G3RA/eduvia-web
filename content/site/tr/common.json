@@ -79,5 +79,6 @@
     "errTitle": "Bir şeyler ters gitti",
     "errText": "İnternet bağlantını kontrol et ve tekrar dene. Mesajının metnini formda sakladık.",
     "errButton": "Tekrar dene"
-  }
+  },
+  "soon": "Yakında"
 }

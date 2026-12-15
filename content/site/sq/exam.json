@@ -14,9 +14,9 @@
     "t1": "Prezantimi i vetes",
     "d1": "Në bisedën e lirë dhe në pyetjet e shpejta: kush je, nga vjen, me çfarë merresh.",
     "t2": "Përshkrimi i figurës",
-    "d2": "Foto të vërteta, fjalë me prekje dhe bisedë me Thorsten për atë që sheh.",
+    "d2": "Foto nga situata të përditshme, fjalë me prekje dhe bisedë me Thorsten për atë që sheh.",
     "t3": "Planifikimi i përbashkët",
-    "d3": "Planifikojmë bashkë: propozon, reagon, merresh vesh.",
+    "d3": "Planifikojmë bashkë (së shpejti): propozon, reagon, merresh vesh.",
     "t4": "Redemittel",
     "d4": "Fraza të gatshme për përshkrim, mendim, pajtim dhe propozim.",
     "t5": "Dialogë nga jeta",
@@ -42,7 +42,7 @@
     "eyebrow": "Redemittel",
     "titleLight": "Frazat me të cilat",
     "titleBold": "fillon përgjigjja",
-    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Mbi 1000 fraza në pjesë, me stërvitje në bisedë.",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> 999 fraza në pjesë, me stërvitje në bisedë.",
     "link": "Më shumë për formatin"
   },
   "limits": {

@@ -90,4 +90,35 @@
     if (e.shiftKey && (document.activeElement === first || !menu.contains(document.activeElement))) { e.preventDefault(); last.focus(); }
     else if (!e.shiftKey && (document.activeElement === last || !menu.contains(document.activeElement))) { e.preventDefault(); first.focus(); }
   });
+
+  // ---- store campaign label (ported 1:1 from assets/site.js; Privacy Policy Section 3.9) ----
+  // Store campaign attribution. The App Store counts installs per `ct` (App Store Connect →
+  // App Analytics → Campaigns, provider token pt), Google Play per the `referrer` utm_campaign.
+  // An ad that lands here with ?ct=… (or utm_campaign=…) passes its campaign through, so an install
+  // from a Meta ad shows up under that ad's campaign; a plain visit counts as site_<lang>.
+  // Nothing is stored: the value lives only in this page's URL and the outgoing link.
+  var PT = "128637089";
+  var q = new URLSearchParams(location.search);
+  var clean = function (v) { return v && /^[A-Za-z0-9_.-]{1,40}$/.test(v) ? v : null; };
+  var lang = (document.documentElement.getAttribute("lang") || "uk").split("-")[0];
+  var passed = clean(q.get("ct")) || clean(q.get("utm_campaign"));
+  var ct = passed || "site_" + lang;
+  document.querySelectorAll('a[href*="apps.apple.com/app/"]').forEach(function (a) {
+    var m = a.getAttribute("href").match(/id(\d+)/);
+    if (m) a.href = "https://apps.apple.com/app/apple-store/id" + m[1] + "?pt=" + PT + "&ct=" + encodeURIComponent(ct) + "&mt=8";
+  });
+  document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (a) {
+    var u = new URL(a.getAttribute("href"));
+    u.searchParams.set("referrer", "utm_source=geteduvia.com&utm_medium=website&utm_campaign=" + ct);
+    a.href = u.toString();
+  });
+  // Keep the campaign when the visitor switches language, so the ad's ct is not lost on /de/ etc.
+  if (passed) {
+    document.querySelectorAll('a[hreflang]').forEach(function (a) {
+      var u = new URL(a.href, location.href);
+      if (u.origin !== location.origin) return;
+      u.searchParams.set("ct", ct);
+      a.href = u.toString();
+    });
+  }
 })();

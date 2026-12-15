@@ -10,7 +10,7 @@
     "sub": "bez kartice i bez roka",
     "f1": "Prvi razgovor i njegova analiza",
     "f2": "Rečnik i kartice",
-    "f3": "Redemittel",
+    "f3": "Redemittel, do 20 odgovora glasom dnevno",
     "f4": "Napredak i istorija razgovora",
     "button": "Preuzmi"
   },
@@ -21,7 +21,7 @@
     "per": "godišnje",
     "sub": "to je oko {perMonth} mesečno, {savePct}% povoljnije",
     "f1": "Svi razgovori sa Thorstenom do 50 min",
-    "f2": "Igra uloga, Opiši sliku, Planirajmo zajedno",
+    "f2": "Igra uloga, Opiši sliku, Iskorenjivanje grešaka, Planirajmo zajedno (uskoro)",
     "f3": "Ispravke i nove reči tokom razgovora",
     "f4": "Thorsten upliće tvoje slabe tačke",
     "button": "Probaj besplatno"
@@ -56,11 +56,12 @@
     "r4": "Napredak i istorija analiza",
     "r5": "Slobodan razgovor do 50 min",
     "r6": "Igra uloga",
-    "r7": "Planirajmo zajedno",
+    "r7": "Iskorenjivanje grešaka",
     "r8": "Opiši sliku",
     "r9": "Brza pitanja",
     "r10": "Ispravke i nove reči tokom razgovora",
-    "r11": "Thorsten upliće tvoje slabe tačke"
+    "r11": "Thorsten upliće tvoje slabe tačke",
+    "r12": "Planirajmo zajedno"
   },
   "faq": {
     "title": "O plaćanju",

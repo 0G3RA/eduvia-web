@@ -84,6 +84,8 @@ export async function legalV2Builds({ pages, contentDir, marked, UI, ROUTES, bas
       lang: { ...shell.lang, og: page.lang === 'de' ? 'de_DE' : 'en_US', legal: page.lang },
       baseRoute: route,
       route,
+      // The site language menu opens the same document in EN/DE (C17), not that language's home.
+      langAlt: page.switch ? { en: page.switch.en, de: page.switch.de } : null,
       dict: {
         common: shell.common,
         page: {

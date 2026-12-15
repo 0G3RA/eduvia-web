@@ -1,10 +1,9 @@
 {
   "metaTitle": "Preuzimanje · Eduvia",
   "eyebrow": "Preuzimanje",
-  "titleLight": "Usmeri kameru",
-  "titleBold": "i preuzmi Eduviu",
-  "lead": "Skeniraj kod telefonom. Sam će otvoriti App Store ili Google Play.",
-  "qr": "QR kod",
+  "titleLight": "Preuzmi",
+  "titleBold": "Eduviu",
+  "lead": "Izaberi prodavnicu: App Store za iPhone ili Google Play za Android.",
   "qrTitle": "Prvi razgovor je besplatan",
   "qrText": "iPhone i Android. Prijava preko Apple-a ili Google-a.",
   "storePre": "Preuzmi sa",

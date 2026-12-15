@@ -8,8 +8,6 @@
     "storeIn": "Pobierz z",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "qr": "Kod QR",
-    "qrTitle": "Albo zeskanuj telefonem",
     "qrText": "Pierwsza rozmowa bezpłatna · wyjaśnienia w 10 językach"
   },
   "stats": {
@@ -17,7 +15,7 @@
     "t1": "jedna rozmowa bez przerw",
     "n2": "200+",
     "t2": "sytuacji z życia od A1 do C1",
-    "n3": "1000+",
+    "n3": "999",
     "t3": "Redemittel do rozmowy i na Prüfung",
     "n4": "10",
     "t4": "języków, w których Thorsten tłumaczy"
@@ -55,7 +53,7 @@
     "eyebrow": "Ćwiczenia",
     "titleLight": "Przećwicz rozmowy",
     "titleBold": "z codzienności",
-    "text": "Sześć formatów w jednej karcie. Wybierz, czego dziś potrzebujesz: swobodnie pogadać czy przećwiczyć wizytę u lekarza.",
+    "text": "Sześć formatów w jednej karcie, wkrótce kolejny. Wybierz, czego dziś potrzebujesz: swobodnie pogadać czy przećwiczyć wizytę u lekarza.",
     "c1t": "Odgrywanie ról",
     "c1d": "Jobcenter, lekarz, wynajem mieszkania. Najpierw tutaj, potem naprawdę.",
     "c2t": "Opisz obrazek",
@@ -74,9 +72,9 @@
     "eyebrow": "Przygotowanie do Prüfung",
     "titleLight": "Część ustna",
     "titleBold": "bez stresu",
-    "text": "Opis obrazka, wspólne planowanie i ponad 1000 Redemittel. Ćwiczysz dokładnie to, co trzeba będzie powiedzieć na egzaminie.",
+    "text": "Opis obrazka, odgrywanie ról i 999 Redemittel, a wkrótce także wspólne planowanie. Ćwiczysz dokładnie to, co trzeba będzie powiedzieć na egzaminie.",
     "p1": "Opis obrazka",
-    "p2": "Zaplanujmy razem",
+    "p2": "Zaplanujmy razem · wkrótce",
     "p3": "Redemittel",
     "button": "Przygotuj się z Eduvią"
   },
@@ -109,9 +107,8 @@
     "link": "Co pokazują postępy"
   },
   "founder": {
-    "photo": "Zdjęcie Olega",
     "eyebrow": "Kto to tworzy",
-    "quote": "Na kursach mówiono mi, żebym więcej mówił, a nie miałem z kim. Dlatego zrobiłem Eduvię: najpierw dla siebie, teraz korzystają z niej koledzy z kursu i nauczyciele.",
+    "quote": "Na kursach mówiono mi, żebym więcej mówił, a nie miałem z kim. Dlatego zrobiłem Eduvię, na początku dla siebie.",
     "name": "Oleg, twórca Eduvii",
     "about": "mieszka w Niemczech i sam przygotowuje się do Prüfung",
     "link": "O projekcie"
@@ -126,7 +123,7 @@
       "sub": "bez karty i bez limitu czasu",
       "f1": "Pierwsza rozmowa i jej omówienie",
       "f2": "Słownik i fiszki",
-      "f3": "Redemittel",
+      "f3": "Redemittel, do 20 odpowiedzi głosem dziennie",
       "f4": "Postępy i historia rozmów",
       "button": "Pobierz"
     },
@@ -137,7 +134,7 @@
       "per": "rocznie",
       "sub": "to około {perMonth} miesięcznie, {savePct}% taniej",
       "f1": "Wszystkie rozmowy z Thorstenem do 50 min",
-      "f2": "Odgrywanie ról, Opisz obrazek, Zaplanujmy razem",
+      "f2": "Odgrywanie ról, Opisz obrazek, Wykorzenianie błędów, Zaplanujmy razem (wkrótce)",
       "f3": "Poprawki i nowe słowa w trakcie rozmowy",
       "f4": "Thorsten wplata twoje słabe punkty",
       "button": "Wypróbuj za darmo"
@@ -154,17 +151,14 @@
     "renewNote": "Subskrypcja odnawia się automatycznie, dopóki nie anulujesz jej w App Store lub Google Play."
   },
   "reviews": {
-    "eyebrow": "Opinie",
-    "titleLight": "Co mówią ci,",
-    "titleBold": "którzy już mówią",
+    "eyebrow": "Zaufanie",
+    "titleLight": "Warto wiedzieć",
+    "titleBold": "przed pobraniem",
     "link": "Pytania i odpowiedzi",
-    "quote": "[Cytat z opinii. Dwa, trzy zdania słowami tej osoby.]",
-    "name": "[Imię]",
-    "who": "[poziom · kto to]",
     "t1t": "Głos nie jest zapisywany",
-    "t1d": "Dźwięk jest potrzebny tylko podczas rozmowy.",
+    "t1d": "Nie zapisujemy nagrań, tylko tekst rozmowy.",
     "t2t": "Bez reklam",
-    "t2d": "Nikt nie sprzedaje twoich danych.",
+    "t2d": "Nie sprzedajemy twoich danych.",
     "t3t": "Anulujesz w każdej chwili",
     "t3d": "W ustawieniach App Store lub Google Play."
   }

@@ -39,8 +39,7 @@
   },
   "more": {
     "h": "Lexo më tej",
-    "r1": { "href": "#", "chip": "Planifikimi", "title": "Gemeinsam etwas planen: si të merresh vesh me partnerin" },
-    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel për të thënë mendimin dhe për të kundërshtuar" },
-    "r3": { "href": "../beim-arzt/", "chip": "Situata", "title": "Te mjeku: çfarë të thuash dhe çfarë të pyesësh" }
+    "r1": { "href": "../beim-arzt/", "chip": "Situata", "title": "Te mjeku: çfarë të thuash dhe çfarë të pyesësh" },
+    "r2": { "href": "../../compare/", "chip": "Krahasimi", "title": "Eduvia apo një chat me IA për gjermanishten e folur" }
   }
 }

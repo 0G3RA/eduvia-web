@@ -8,8 +8,6 @@
     "storeIn": "Preuzmi sa",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "qr": "QR kod",
-    "qrTitle": "Ili usmeri kameru telefona",
     "qrText": "Prvi razgovor je besplatan · objašnjenja na 10 jezika"
   },
   "stats": {
@@ -17,7 +15,7 @@
     "t1": "jedan razgovor bez prekida",
     "n2": "200+",
     "t2": "situacija iz života od A1 do C1",
-    "n3": "1000+",
+    "n3": "999",
     "t3": "Redemittel za razgovor i Prüfung",
     "n4": "10",
     "t4": "jezika na kojima Thorsten objašnjava"
@@ -55,7 +53,7 @@
     "eyebrow": "Vežba",
     "titleLight": "Uvežbaj razgovore",
     "titleBold": "iz stvarnog života",
-    "text": "Šest formata na jednoj kartici. Biraj šta ti danas treba: slobodno da pričaš ili da uvežbaš posetu lekaru.",
+    "text": "Šest formata na jednoj kartici, uskoro još jedan. Biraj šta ti danas treba: slobodno da pričaš ili da uvežbaš posetu lekaru.",
     "c1t": "Igra uloga",
     "c1d": "Jobcenter, lekar, iznajmljivanje stana. Prvo ovde, pa onda uživo.",
     "c2t": "Opiši sliku",
@@ -74,9 +72,9 @@
     "eyebrow": "Priprema za Prüfung",
     "titleLight": "Usmeni deo",
     "titleBold": "bez iznenađenja",
-    "text": "Opis slike, zajedničko planiranje i više od 1000 Redemittel. Vežbaš baš ono što ćeš morati da kažeš na ispitu.",
+    "text": "Opis slike, igre uloga i 999 Redemittel, a uskoro i zajedničko planiranje. Vežbaš baš ono što ćeš morati da kažeš na ispitu.",
     "p1": "Opis slike",
-    "p2": "Planirajmo zajedno",
+    "p2": "Planirajmo zajedno · uskoro",
     "p3": "Redemittel",
     "button": "Pripremi se uz Eduviu"
   },
@@ -109,9 +107,8 @@
     "link": "Šta pokazuje napredak"
   },
   "founder": {
-    "photo": "Fotografija Oleha",
     "eyebrow": "Ko ovo pravi",
-    "quote": "Na kursu su mi govorili da više pričam, a nisam imao s kim. Zato sam napravio Eduviu: prvo za sebe, a sada je koriste moji drugovi s kursa i nastavnici.",
+    "quote": "Na kursu su mi govorili da više pričam, a nisam imao s kim. Zato sam napravio Eduviu, isprva samo za sebe.",
     "name": "Oleh, programer Eduvie",
     "about": "živi u Nemačkoj i sam se sprema za Prüfung",
     "link": "O projektu"
@@ -126,7 +123,7 @@
       "sub": "bez kartice i bez roka",
       "f1": "Prvi razgovor i njegova analiza",
       "f2": "Rečnik i kartice",
-      "f3": "Redemittel",
+      "f3": "Redemittel, do 20 odgovora glasom dnevno",
       "f4": "Napredak i istorija razgovora",
       "button": "Preuzmi"
     },
@@ -137,7 +134,7 @@
       "per": "godišnje",
       "sub": "to je oko {perMonth} mesečno, {savePct}% povoljnije",
       "f1": "Svi razgovori sa Thorstenom do 50 min",
-      "f2": "Igra uloga, Opiši sliku, Planirajmo zajedno",
+      "f2": "Igra uloga, Opiši sliku, Iskorenjivanje grešaka, Planirajmo zajedno (uskoro)",
       "f3": "Ispravke i nove reči tokom razgovora",
       "f4": "Thorsten upliće tvoje slabe tačke",
       "button": "Probaj besplatno"
@@ -154,17 +151,14 @@
     "renewNote": "Pretplata se automatski obnavlja dok je ne otkažeš u App Store-u ili Google Play-u."
   },
   "reviews": {
-    "eyebrow": "Utisci",
-    "titleLight": "Šta kažu oni",
-    "titleBold": "koji već govore",
+    "eyebrow": "Poverenje",
+    "titleLight": "Dobro je znati",
+    "titleBold": "pre preuzimanja",
     "link": "Pitanja i odgovori",
-    "quote": "[Citat iz utiska. Dve-tri rečenice rečima te osobe.]",
-    "name": "[Ime]",
-    "who": "[nivo · ko je to]",
     "t1t": "Glas se ne čuva",
-    "t1d": "Audio je potreban samo tokom razgovora.",
+    "t1d": "Ne čuvamo snimke, samo tekst razgovora.",
     "t2t": "Bez reklama",
-    "t2d": "Niko ne prodaje tvoje podatke.",
+    "t2d": "Ne prodajemo tvoje podatke.",
     "t3t": "Otkaži bilo kada",
     "t3d": "U podešavanjima App Store-a ili Google Play-a."
   }

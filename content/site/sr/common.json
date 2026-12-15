@@ -79,5 +79,6 @@
     "errTitle": "Nešto nije u redu",
     "errText": "Proveri internet i pokušaj ponovo. Tekst poruke smo sačuvali u formi.",
     "errButton": "Pokušaj ponovo"
-  }
+  },
+  "soon": "Uskoro"
 }

@@ -4,7 +4,7 @@
     "eyebrow": "Practice",
     "titleLight": "Practice conversations",
     "titleBold": "from real life",
-    "lead": "Six formats in one tab. Pick what you need today: a free chat, a rehearsal of your doctor's visit or learning ready-made phrases.",
+    "lead": "Six formats in one tab, with one more coming soon. Pick what you need today: a free chat, a rehearsal of your doctor's visit or learning ready-made phrases.",
     "button": "Download Eduvia",
     "note": "First conversation is free"
   },
@@ -17,14 +17,16 @@
     "c1d": "No plan and no timer, on any topic.",
     "c2t": "Role play",
     "c2d": "Real-life situations: Jobcenter, the doctor, renting.",
-    "c3t": "Let's plan together",
-    "c3d": "You and Thorsten agree on a plan, line by line.",
+    "c3t": "Rooting out mistakes",
+    "c3d": "A conversation with Thorsten built on your mistakes.",
     "c4t": "Describe a picture",
     "c4d": "You say what you see in the photo.",
     "c5t": "Quick questions",
     "c5d": "A short warm-up to get you talking.",
     "c6t": "Redemittel",
-    "c6d": "Ready-made phrases for conversations and the Prüfung."
+    "c6d": "Ready-made phrases for conversations and the Prüfung.",
+    "c7t": "Let's plan together",
+    "c7d": "You and Thorsten agree on a plan, line by line."
   },
   "free": {
     "eyebrow": "Free talk",
@@ -59,7 +61,7 @@
     "eyebrow": "Describe a picture",
     "titleLight": "Don't know a word?",
     "titleBold": "Tap the photo",
-    "text": "Real photos from everyday life: a checkout, a station, a kitchen. Tap an object and see the word with its article. Then describe it all to Thorsten.",
+    "text": "Photos of everyday situations: a checkout, a station, a kitchen. Tap an object and see the word with its article. Then describe it all to Thorsten.",
     "r1n": "Spots on the photo",
     "r1v": "word, article, plural",
     "r2n": "Conversation",
@@ -67,7 +69,7 @@
   },
   "rede": {
     "eyebrow": "Redemittel",
-    "titleLight": "Over 1000",
+    "titleLight": "999",
     "titleBold": "Redemittel",
     "text": "Phrases come in small batches. You listen, repeat and use them right away in a short conversation. Older phrases come back for review.",
     "r1n": "Topics",

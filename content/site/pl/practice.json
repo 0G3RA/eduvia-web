@@ -4,7 +4,7 @@
     "eyebrow": "Ćwiczenia",
     "titleLight": "Przećwicz rozmowy",
     "titleBold": "z codzienności",
-    "lead": "Sześć formatów w jednej karcie. Wybierz, czego dziś potrzebujesz: swobodnie pogadać, przećwiczyć wizytę u lekarza czy nauczyć się gotowych zwrotów.",
+    "lead": "Sześć formatów w jednej karcie, wkrótce kolejny. Wybierz, czego dziś potrzebujesz: swobodnie pogadać, przećwiczyć wizytę u lekarza czy nauczyć się gotowych zwrotów.",
     "button": "Pobierz Eduvię",
     "note": "Pierwsza rozmowa bezpłatna"
   },
@@ -17,14 +17,16 @@
     "c1d": "Bez planu i minutnika, na dowolny temat.",
     "c2t": "Odgrywanie ról",
     "c2d": "Sytuacje z życia: Jobcenter, lekarz, wynajem.",
-    "c3t": "Zaplanujmy razem",
-    "c3d": "Ustalasz coś z Thorstenem kwestia po kwestii.",
+    "c3t": "Wykorzenianie błędów",
+    "c3d": "Rozmowa z Thorstenem na twoich błędach.",
     "c4t": "Opisz obrazek",
     "c4d": "Opowiadasz, co widzisz na zdjęciu.",
     "c5t": "Szybkie pytania",
     "c5d": "Krótka rozgrzewka, żeby się rozgadać.",
     "c6t": "Redemittel",
-    "c6d": "Gotowe zwroty do rozmowy i na Prüfung."
+    "c6d": "Gotowe zwroty do rozmowy i na Prüfung.",
+    "c7t": "Zaplanujmy razem",
+    "c7d": "Ustalasz coś z Thorstenem kwestia po kwestii."
   },
   "free": {
     "eyebrow": "Swobodna rozmowa",
@@ -59,7 +61,7 @@
     "eyebrow": "Opisz obrazek",
     "titleLight": "Nie znasz słowa?",
     "titleBold": "Dotknij zdjęcia",
-    "text": "Prawdziwe zdjęcia z życia: kasa, dworzec, kuchnia. Dotykasz przedmiotu i widzisz słowo z rodzajnikiem. Potem opisujesz wszystko Thorstenowi.",
+    "text": "Zdjęcia z codziennych sytuacji: kasa, dworzec, kuchnia. Dotykasz przedmiotu i widzisz słowo z rodzajnikiem. Potem opisujesz wszystko Thorstenowi.",
     "r1n": "Punkty na zdjęciu",
     "r1v": "słowo, rodzajnik, liczba mnoga",
     "r2n": "Rozmowa",
@@ -67,7 +69,7 @@
   },
   "rede": {
     "eyebrow": "Redemittel",
-    "titleLight": "Ponad 1000",
+    "titleLight": "999",
     "titleBold": "Redemittel",
     "text": "Zwroty przychodzą w porcjach. Słuchasz, powtarzasz i od razu używasz ich w krótkiej rozmowie. Starsze zwroty wracają do powtórki.",
     "r1n": "Tematy",

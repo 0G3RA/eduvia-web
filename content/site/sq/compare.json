@@ -2,7 +2,7 @@
   "sample": true,
   "hero": {
     "eyebrow": "Krahasimi",
-    "titleLight": "Eduvia apo ChatGPT",
+    "titleLight": "Eduvia apo një chat me IA",
     "titleBold": "për gjermanishten",
     "lead": "Chat-i di të flasë gjermanisht. Eduvia është bërë që nga këto biseda të mbetet diçka."
   },
@@ -26,7 +26,7 @@
     },
     "r4": {
       "name": "Formatet e Prüfung",
-      "eduvia": "Përshkrimi i figurës, Planifikojmë bashkë, Redemittel, lojëra me role.",
+      "eduvia": "Përshkrimi i figurës, Redemittel, lojëra me role. Së shpejti: Planifikojmë bashkë.",
       "chat": "Mund t'i ndërtosh vetë, nëse e njeh formatin dhe di të shkruash kërkesa."
     },
     "r5": {

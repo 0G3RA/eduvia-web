@@ -10,10 +10,7 @@
 <a class="mn-store" href="{{$.appStore}}"><span class="mn-store-in"><span class="mn-store-s">{{page.hero.storeIn}}</span><span class="mn-store-n">{{page.hero.appStore}}</span></span></a>
 <a class="mn-store" href="{{$.googlePlay}}"><span class="mn-store-in"><span class="mn-store-s">{{page.hero.storeIn}}</span><span class="mn-store-n">{{page.hero.googlePlay}}</span></span></a>
 </div>
-<div class="mn-qr">
-<div class="mn-qr-slot" data-picture-slot="contain">{{page.hero.qr}}</div>
-<div><div class="mn-qr-t">{{page.hero.qrTitle}}</div><div class="mn-qr-s">{{page.hero.qrText}}</div></div>
-</div>
+<div class="mn-qr"><span class="mn-qr-s">{{page.hero.qrText}}</span></div>
 </div>
 {{phone-pair PhFix PhTalk}}
 </div>
@@ -69,7 +66,7 @@
 <div class="mn-pgrid">
 <div class="mn-pcard g-sand"><div class="mn-pcard-t"><h3 class="mn-pcard-h">{{page.practice.c1t}}</h3><p class="mn-pcard-d">{{page.practice.c1d}}</p></div><div class="mn-pcard-ph">{{phone PhScenes}}</div></div>
 <div class="mn-pcard g-green"><div class="mn-pcard-t"><h3 class="mn-pcard-h">{{page.practice.c2t}}</h3><p class="mn-pcard-d">{{page.practice.c2d}}</p></div><div class="mn-pcard-ph">{{phone PhBild}}</div></div>
-<div class="mn-pcard g-sky"><div class="mn-pcard-t"><h3 class="mn-pcard-h">{{page.practice.c3t}}</h3><p class="mn-pcard-d">{{page.practice.c3d}}</p></div><div class="mn-pcard-ph">{{phone PhPlan}}</div></div>
+<div class="mn-pcard g-sky"><div class="mn-pcard-t"><h3 class="mn-pcard-h">{{page.practice.c3t}} <span class="soon">{{common.soon}}</span></h3><p class="mn-pcard-d">{{page.practice.c3d}}</p></div><div class="mn-pcard-ph">{{phone PhPlan}}</div></div>
 </div>
 <div class="mn-fgrid">
 <div class="mn-fcard"><h3 class="mn-fcard-h">{{page.practice.f1t}}</h3><p class="mn-fcard-d">{{page.practice.f1d}}</p></div>
@@ -141,7 +138,6 @@
 
 <section class="sec">
 <div class="mn-founder">
-<div class="mn-photo" data-picture-slot>{{page.founder.photo}}</div>
 <div class="mn-founder-t">
 <span class="mn-founder-e">{{page.founder.eyebrow}}</span>
 <p class="mn-quote">{{page.founder.quote}}</p>
@@ -195,11 +191,6 @@
 <h2 class="tt h2-sec"><span class="tt-l">{{page.reviews.titleLight}}</span><span class="tt-b">{{page.reviews.titleBold}}</span></h2>
 </div>
 <a class="link-arw mn-link0" href="{{$.to.help}}">{{page.reviews.link}}{{> i-arrow}}</a>
-</div>
-<div class="mn-reviews">
-<figure class="mn-review"><blockquote>{{page.reviews.quote}}</blockquote><figcaption><span class="mn-ava" data-picture-slot></span><span><span class="mn-rv-n">{{page.reviews.name}}</span><span class="mn-rv-w">{{page.reviews.who}}</span></span></figcaption></figure>
-<figure class="mn-review"><blockquote>{{page.reviews.quote}}</blockquote><figcaption><span class="mn-ava" data-picture-slot></span><span><span class="mn-rv-n">{{page.reviews.name}}</span><span class="mn-rv-w">{{page.reviews.who}}</span></span></figcaption></figure>
-<figure class="mn-review"><blockquote>{{page.reviews.quote}}</blockquote><figcaption><span class="mn-ava" data-picture-slot></span><span><span class="mn-rv-n">{{page.reviews.name}}</span><span class="mn-rv-w">{{page.reviews.who}}</span></span></figcaption></figure>
 </div>
 <div class="mn-trust">
 <div class="mn-tile"><div class="mn-tile-t">{{page.reviews.t1t}}</div><div class="mn-tile-d">{{page.reviews.t1d}}</div></div>

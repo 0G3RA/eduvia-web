@@ -2,7 +2,7 @@
   "sample": true,
   "hero": {
     "eyebrow": "Confronto",
-    "titleLight": "Eduvia o ChatGPT",
+    "titleLight": "Eduvia o una chat con l'IA",
     "titleBold": "per il tedesco",
     "lead": "Una chat sa parlare tedesco. Eduvia è fatta perché da quelle conversazioni ti resti qualcosa."
   },
@@ -26,7 +26,7 @@
     },
     "r4": {
       "name": "Formati della Prüfung",
-      "eduvia": "Descrizione dell'immagine, Pianifichiamo insieme, Redemittel, giochi di ruolo.",
+      "eduvia": "Descrizione dell'immagine, Redemittel, giochi di ruolo. Presto: Pianifichiamo insieme.",
       "chat": "Puoi costruirli da solo, se conosci il formato e sai scrivere i prompt."
     },
     "r5": {

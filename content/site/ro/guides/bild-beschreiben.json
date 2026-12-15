@@ -39,8 +39,7 @@
   },
   "more": {
     "h": "Citește mai departe",
-    "r1": { "href": "#", "chip": "Planificare", "title": "Gemeinsam etwas planen: cum cazi de acord cu partenerul" },
-    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel ca să-ți spui opinia și să nu fii de acord" },
-    "r3": { "href": "../beim-arzt/", "chip": "Situații", "title": "La medic: ce să spui și ce să întrebi" }
+    "r1": { "href": "../beim-arzt/", "chip": "Situații", "title": "La medic: ce să spui și ce să întrebi" },
+    "r2": { "href": "../../compare/", "chip": "Comparație", "title": "Eduvia sau un chat cu AI pentru germana vorbită" }
   }
 }

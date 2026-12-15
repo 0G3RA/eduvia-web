@@ -36,14 +36,10 @@
 <h2 class="tt sc-con-h"><span class="tt-l">{{page.contact.titleLight}}</span><span class="tt-b">{{page.contact.titleBold}}</span></h2>
 <p class="para">{{page.contact.text}}</p>
 </div>
-<!-- TODO(SPEC G-9, G-10): no endpoint for the schools form yet, and no privacy note for it (the
-     board has none). The form is drawn as on the board and does not submit; the button stays
-     type="button" until the owner decides the endpoint and the note. -->
-<form class="v2-form" data-schools-form>
-<label class="v2-lbl">{{page.form.school}}<input class="v2-in" type="text" name="school" autocomplete="organization"></label>
-<label class="v2-lbl">{{page.form.email}}<input class="v2-in" type="email" name="email" autocomplete="email"></label>
-<label class="v2-lbl">{{page.form.message}}<textarea class="v2-in v2-ta" name="message" rows="4"></textarea></label>
-<button class="v2-send" type="button">{{page.form.send}}<span class="arw arw--42">{{> i-arrow}}</span></button>
-</form>
+<div class="sc-mail">
+<p class="para">{{page.mail.note}}</p>
+<a class="v2-send" href="mailto:{{$.mail}}">{{page.mail.button}}<span class="arw arw--42">{{> i-arrow}}</span></a>
+<a class="sc-mail-a" href="mailto:{{$.mail}}">{{$.mail}}</a>
+</div>
 </div>
 </section>

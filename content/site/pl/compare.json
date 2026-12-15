@@ -2,7 +2,7 @@
   "sample": true,
   "hero": {
     "eyebrow": "Porównanie",
-    "titleLight": "Eduvia czy ChatGPT",
+    "titleLight": "Eduvia czy zwykły czat z AI",
     "titleBold": "do niemieckiego",
     "lead": "Czat potrafi rozmawiać po niemiecku. Eduvia powstała po to, żeby z tych rozmów coś zostawało."
   },
@@ -26,7 +26,7 @@
     },
     "r4": {
       "name": "Formaty Prüfung",
-      "eduvia": "Opis obrazka, Zaplanujmy razem, Redemittel, odgrywanie ról.",
+      "eduvia": "Opis obrazka, Redemittel, odgrywanie ról. Wkrótce: Zaplanujmy razem.",
       "chat": "Możesz złożyć je sam, jeśli znasz format i umiesz pisać prompty."
     },
     "r5": {

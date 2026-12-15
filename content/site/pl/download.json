@@ -1,10 +1,9 @@
 {
   "metaTitle": "Pobieranie · Eduvia",
   "eyebrow": "Pobieranie",
-  "titleLight": "Zeskanuj kod",
-  "titleBold": "i pobierz Eduvię",
-  "lead": "Zeskanuj kod telefonem. Sam otworzy App Store lub Google Play.",
-  "qr": "Kod QR",
+  "titleLight": "Pobierz",
+  "titleBold": "Eduvię",
+  "lead": "Wybierz sklep: App Store na iPhone'a lub Google Play na Androida.",
   "qrTitle": "Pierwsza rozmowa bezpłatna",
   "qrText": "iPhone i Android. Logowanie przez Apple lub Google.",
   "storePre": "Pobierz z",

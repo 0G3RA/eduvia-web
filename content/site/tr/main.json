@@ -8,8 +8,6 @@
     "storeIn": "Hemen indir",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "qr": "QR kodu",
-    "qrTitle": "Ya da telefonunun kamerasını tut",
     "qrText": "İlk sohbet ücretsiz · açıklamalar 10 dilde"
   },
   "stats": {
@@ -17,7 +15,7 @@
     "t1": "durmadan tek sohbet",
     "n2": "200+",
     "t2": "A1'den C1'e hayattan durum",
-    "n3": "1000+",
+    "n3": "999",
     "t3": "sohbet ve Prüfung için Redemittel",
     "n4": "10",
     "t4": "Thorsten'in açıklama yaptığı dil"
@@ -55,7 +53,7 @@
     "eyebrow": "Pratik",
     "titleLight": "Gerçek hayattan",
     "titleBold": "sohbetleri çalış",
-    "text": "Tek sekmede altı format. Bugün neye ihtiyacın varsa onu seç: serbestçe konuşmak ya da doktor ziyaretini prova etmek.",
+    "text": "Tek sekmede altı format, yakında bir tane daha. Bugün neye ihtiyacın varsa onu seç: serbestçe konuşmak ya da doktor ziyaretini prova etmek.",
     "c1t": "Rol oyunu",
     "c1d": "Jobcenter, doktor, ev kiralama. Önce burada, sonra gerçekte.",
     "c2t": "Resmi anlat",
@@ -74,9 +72,9 @@
     "eyebrow": "Prüfung hazırlığı",
     "titleLight": "Sözlü bölüm",
     "titleBold": "sürprizsiz",
-    "text": "Resim anlatma, birlikte planlama ve 1000'den fazla Redemittel. Sınavda tam olarak söylemen gerekeni çalışırsın.",
+    "text": "Resim anlatma, rol oyunları ve 999 Redemittel; yakında birlikte planlama da geliyor. Sınavda tam olarak söylemen gerekeni çalışırsın.",
     "p1": "Resim anlatma",
-    "p2": "Birlikte planlayalım",
+    "p2": "Birlikte planlayalım · yakında",
     "p3": "Redemittel",
     "button": "Eduvia ile nasıl hazırlanılır"
   },
@@ -109,9 +107,8 @@
     "link": "İlerleme ne gösterir"
   },
   "founder": {
-    "photo": "Oleh'in fotoğrafı",
     "eyebrow": "Kim yapıyor",
-    "quote": "Kursta bana daha çok konuşmamı söylüyorlardı ama konuşacak kimse yoktu. Bu yüzden Eduvia'yı yaptım: önce kendim için, şimdi sınıf arkadaşlarım ve öğretmenler de kullanıyor.",
+    "quote": "Kursta bana daha çok konuşmamı söylüyorlardı ama konuşacak kimse yoktu. Bu yüzden Eduvia'yı yaptım, önce kendim için.",
     "name": "Oleh, Eduvia geliştiricisi",
     "about": "Almanya'da yaşıyor ve kendisi de Prüfung'a hazırlanıyor",
     "link": "Proje hakkında"
@@ -126,7 +123,7 @@
       "sub": "kart yok, süre sınırı yok",
       "f1": "İlk sohbet ve analizi",
       "f2": "Sözlük ve kartlar",
-      "f3": "Redemittel",
+      "f3": "Redemittel, günde 20 sesli cevaba kadar",
       "f4": "İlerleme ve sohbet geçmişi",
       "button": "İndir"
     },
@@ -137,7 +134,7 @@
       "per": "yıllık",
       "sub": "aylık yaklaşık {perMonth}, %{savePct} daha avantajlı",
       "f1": "Thorsten ile 50 dakikaya kadar tüm sohbetler",
-      "f2": "Rol oyunu, Resmi anlat, Birlikte planlayalım",
+      "f2": "Rol oyunu, Resmi anlat, Hataları ayıklama, Birlikte planlayalım (yakında)",
       "f3": "Sohbet sırasında düzeltmeler ve yeni kelimeler",
       "f4": "Thorsten zayıf yanlarını sohbete yerleştirir",
       "button": "Ücretsiz dene"
@@ -154,17 +151,14 @@
     "renewNote": "Abonelik, App Store veya Google Play'den iptal edilene kadar otomatik olarak yenilenir."
   },
   "reviews": {
-    "eyebrow": "Yorumlar",
-    "titleLight": "Artık konuşanlar",
-    "titleBold": "ne diyor",
+    "eyebrow": "Güven",
+    "titleLight": "İndirmeden önce",
+    "titleBold": "bilmen gerekenler",
     "link": "Sorular ve cevaplar",
-    "quote": "[Yorumdan alıntı. Kişinin kendi sözleriyle iki üç cümle.]",
-    "name": "[İsim]",
-    "who": "[seviye · kim]",
     "t1t": "Ses kaydedilmez",
-    "t1d": "Ses yalnızca sohbet sırasında gerekir.",
+    "t1d": "Kayıt saklamayız, yalnızca sohbetin metnini.",
     "t2t": "Reklam yok",
-    "t2d": "Verilerini kimse satmaz.",
+    "t2d": "Verilerini satmayız.",
     "t3t": "İstediğin zaman iptal",
     "t3d": "App Store veya Google Play ayarlarından."
   }

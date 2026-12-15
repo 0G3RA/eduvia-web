@@ -36,9 +36,8 @@
     "button": "Provoje në Eduvia"
   },
   "more": {
-    "h": "Situata të tjera",
-    "r1": { "href": "#", "chip": "Situata", "title": "Termin në Jobcenter: biseda hap pas hapi" },
-    "r2": { "href": "#", "chip": "Situata", "title": "Vizita e banesës: pyetje për qiradhënësin" },
-    "r3": { "href": "../bild-beschreiben/", "chip": "Përshkrimi i figurës", "title": "Bild beschreiben: si të përshkruash një foto" }
+    "h": "Lexo më tej",
+    "r1": { "href": "../bild-beschreiben/", "chip": "Përshkrimi i figurës", "title": "Bild beschreiben: si të përshkruash një foto" },
+    "r2": { "href": "../../compare/", "chip": "Krahasimi", "title": "Eduvia apo një chat me IA për gjermanishten e folur" }
   }
 }

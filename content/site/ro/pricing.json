@@ -10,7 +10,7 @@
     "sub": "fără card și fără termen",
     "f1": "Prima conversație și analiza ei",
     "f2": "Vocabular și cartonașe",
-    "f3": "Redemittel",
+    "f3": "Redemittel, până la 20 de răspunsuri vocale pe zi",
     "f4": "Progresul și istoricul conversațiilor",
     "button": "Descarcă"
   },
@@ -21,7 +21,7 @@
     "per": "pe an",
     "sub": "adică circa {perMonth} pe lună, cu {savePct}% mai avantajos",
     "f1": "Toate conversațiile cu Thorsten, până la 50 min",
-    "f2": "Joc de rol, Descrie o imagine, Să planificăm împreună",
+    "f2": "Joc de rol, Descrie o imagine, Eliminarea greșelilor, Să planificăm împreună (în curând)",
     "f3": "Corectări și cuvinte noi în timpul conversației",
     "f4": "Thorsten îți împletește punctele slabe",
     "button": "Încearcă gratuit"
@@ -56,11 +56,12 @@
     "r4": "Progresul și istoricul analizelor",
     "r5": "Conversație liberă de până la 50 min",
     "r6": "Joc de rol",
-    "r7": "Să planificăm împreună",
+    "r7": "Eliminarea greșelilor",
     "r8": "Descrie o imagine",
     "r9": "Întrebări rapide",
     "r10": "Corectări și cuvinte noi în timpul conversației",
-    "r11": "Thorsten îți împletește punctele slabe"
+    "r11": "Thorsten îți împletește punctele slabe",
+    "r12": "Să planificăm împreună"
   },
   "faq": {
     "title": "Despre plată",

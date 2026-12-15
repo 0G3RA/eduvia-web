@@ -6,15 +6,6 @@
     "titleBold": "i na Prüfung",
     "lead": "Krótkie omówienia zadań z części ustnej i sytuacji z życia. Do każdego jest ćwiczenie w Eduvii."
   },
-  "filters": {
-    "all": "Wszystkie",
-    "bild": "Opis obrazka",
-    "plan": "Planowanie",
-    "self": "O sobie",
-    "rede": "Redemittel",
-    "situations": "Sytuacje",
-    "mistakes": "Błędy"
-  },
   "cards": {
     "c1": {
       "href": "bild-beschreiben/",
@@ -23,27 +14,6 @@
       "title": "Bild beschreiben: jak opisać zdjęcie w części ustnej",
       "text": "Od czego zacząć, jakich zwrotów użyć i jak zakończyć własną opinią."
     },
-    "c2": {
-      "href": "#",
-      "topic": "Planowanie",
-      "level": "B1",
-      "title": "Gemeinsam etwas planen: jak dogadać się z partnerem",
-      "text": "Propozycja, reakcja, kontrpropozycja. Zwroty na każdy krok."
-    },
-    "c3": {
-      "href": "#",
-      "topic": "O sobie",
-      "level": "A2",
-      "title": "Jak opowiedzieć o sobie po niemiecku",
-      "text": "Imię, skąd jesteś, praca, rodzina, plany. Krótki plan odpowiedzi."
-    },
-    "c4": {
-      "href": "#",
-      "topic": "Redemittel",
-      "level": "B1",
-      "title": "Redemittel, by wyrazić opinię i się nie zgodzić",
-      "text": "Zwroty do własnego stanowiska, zgody i uprzejmej niezgody."
-    },
     "c5": {
       "href": "beim-arzt/",
       "topic": "Sytuacje",
@@ -51,31 +21,10 @@
       "title": "U lekarza: co powiedzieć i o co zapytać",
       "text": "Objawy, jak długo to trwa, leki i kolejny Termin."
     },
-    "c6": {
-      "href": "#",
-      "topic": "Sytuacje",
-      "level": "A2",
-      "title": "Wizyta w Jobcenter: rozmowa krok po kroku",
-      "text": "Jak wyjaśnić, po co przyszedłeś, i zrozumieć odpowiedź."
-    },
-    "c7": {
-      "href": "#",
-      "topic": "Błędy",
-      "level": "A2",
-      "title": "Dativ po mit: dlaczego tu myli się najczęściej",
-      "text": "Reguła w jednej linijce i przykłady z rozmów."
-    },
-    "c8": {
-      "href": "#",
-      "topic": "Sytuacje",
-      "level": "B1",
-      "title": "Oglądanie mieszkania: pytania do wynajmującego",
-      "text": "Miete, Nebenkosten, Kaution. O co zapytać przed podpisaniem."
-    },
     "c9": {
       "href": "../compare/",
       "topic": "Porównanie",
-      "title": "Eduvia czy ChatGPT do mówienia po niemiecku",
+      "title": "Eduvia czy zwykły czat z AI do mówienia po niemiecku",
       "text": "Co potrafi każde z nich i komu co się przyda."
     }
   }

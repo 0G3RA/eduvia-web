@@ -6,15 +6,6 @@
     "titleBold": "rehberleri",
     "lead": "Sözlü bölümün görevleri ve hayattan durumlar için kısa analizler. Her birinin Eduvia'da pratiği var."
   },
-  "filters": {
-    "all": "Tümü",
-    "bild": "Resim anlatma",
-    "plan": "Planlama",
-    "self": "Kendini tanıtma",
-    "rede": "Redemittel",
-    "situations": "Durumlar",
-    "mistakes": "Hatalar"
-  },
   "cards": {
     "c1": {
       "href": "bild-beschreiben/",
@@ -23,27 +14,6 @@
       "title": "Bild beschreiben: fotoğraf nasıl anlatılır",
       "text": "Nereden başlamalı, hangi ifadeleri kullanmalı ve kendi görüşünle nasıl bitirmeli."
     },
-    "c2": {
-      "href": "#",
-      "topic": "Planlama",
-      "level": "B1",
-      "title": "Gemeinsam etwas planen: partnerle nasıl anlaşılır",
-      "text": "Öneri, tepki, karşı fikir. Her adım için ifadeler."
-    },
-    "c3": {
-      "href": "#",
-      "topic": "Kendini tanıtma",
-      "level": "A2",
-      "title": "Almanca kendini nasıl tanıtırsın",
-      "text": "İsim, nerelisin, iş, aile, planlar. Kısa bir cevap planı."
-    },
-    "c4": {
-      "href": "#",
-      "topic": "Redemittel",
-      "level": "B1",
-      "title": "Görüş bildirmek ve itiraz etmek için Redemittel",
-      "text": "Kendi görüşün, onay ve kibar itiraz için ifadeler."
-    },
     "c5": {
       "href": "beim-arzt/",
       "topic": "Durumlar",
@@ -51,31 +21,10 @@
       "title": "Doktorda: ne söylemeli, ne sormalı",
       "text": "Belirtiler, ne zamandır sürdüğü, ilaçlar ve bir sonraki Termin."
     },
-    "c6": {
-      "href": "#",
-      "topic": "Durumlar",
-      "level": "A2",
-      "title": "Jobcenter randevusu: adım adım konuşma",
-      "text": "Neden geldiğini nasıl anlatırsın ve cevabı nasıl anlarsın."
-    },
-    "c7": {
-      "href": "#",
-      "topic": "Hatalar",
-      "level": "A2",
-      "title": "mit'ten sonra Dativ: neden en çok burada hata yapılır",
-      "text": "Tek satırda kural ve sohbetlerden örnekler."
-    },
-    "c8": {
-      "href": "#",
-      "topic": "Durumlar",
-      "level": "B1",
-      "title": "Ev görme: ev sahibine sorulacaklar",
-      "text": "Miete, Nebenkosten, Kaution. İmzadan önce ne sormalı."
-    },
     "c9": {
       "href": "../compare/",
       "topic": "Karşılaştırma",
-      "title": "Konuşma Almancası için Eduvia mı ChatGPT mi",
+      "title": "Konuşma Almancası için Eduvia mı, yapay zekâ sohbeti mi",
       "text": "Hangisi ne yapabilir ve kime ne uyar."
     }
   }

@@ -6,15 +6,6 @@
     "titleBold": "și Prüfung",
     "lead": "Analize scurte ale sarcinilor de la proba orală și ale situațiilor din viață. Pentru fiecare există practică în Eduvia."
   },
-  "filters": {
-    "all": "Toate",
-    "bild": "Descrierea imaginii",
-    "plan": "Planificare",
-    "self": "Despre tine",
-    "rede": "Redemittel",
-    "situations": "Situații",
-    "mistakes": "Greșeli"
-  },
   "cards": {
     "c1": {
       "href": "bild-beschreiben/",
@@ -23,27 +14,6 @@
       "title": "Bild beschreiben: cum descrii o fotografie la proba orală",
       "text": "Cum începi, ce fraze folosești și cum închei cu propria opinie."
     },
-    "c2": {
-      "href": "#",
-      "topic": "Planificare",
-      "level": "B1",
-      "title": "Gemeinsam etwas planen: cum cazi de acord cu partenerul",
-      "text": "Propunere, reacție, contrapropunere. Fraze pentru fiecare pas."
-    },
-    "c3": {
-      "href": "#",
-      "topic": "Despre tine",
-      "level": "A2",
-      "title": "Cum vorbești despre tine în germană",
-      "text": "Nume, de unde ești, muncă, familie, planuri. Un plan scurt de răspuns."
-    },
-    "c4": {
-      "href": "#",
-      "topic": "Redemittel",
-      "level": "B1",
-      "title": "Redemittel ca să-ți spui opinia și să nu fii de acord",
-      "text": "Fraze pentru poziția ta, acord și dezacord politicos."
-    },
     "c5": {
       "href": "beim-arzt/",
       "topic": "Situații",
@@ -51,31 +21,10 @@
       "title": "La medic: ce să spui și ce să întrebi",
       "text": "Simptome, de cât timp durează, medicamente și următorul Termin."
     },
-    "c6": {
-      "href": "#",
-      "topic": "Situații",
-      "level": "A2",
-      "title": "Programarea la Jobcenter: conversația pas cu pas",
-      "text": "Cum explici de ce ai venit și cum înțelegi răspunsul."
-    },
-    "c7": {
-      "href": "#",
-      "topic": "Greșeli",
-      "level": "A2",
-      "title": "Dativ după mit: de ce se greșește aici cel mai des",
-      "text": "Regula pe un rând și exemple din conversații."
-    },
-    "c8": {
-      "href": "#",
-      "topic": "Situații",
-      "level": "B1",
-      "title": "Vizionarea locuinței: întrebări pentru proprietar",
-      "text": "Miete, Nebenkosten, Kaution. Ce să întrebi înainte să semnezi."
-    },
     "c9": {
       "href": "../compare/",
       "topic": "Comparație",
-      "title": "Eduvia sau ChatGPT pentru germana vorbită",
+      "title": "Eduvia sau un chat cu AI pentru germana vorbită",
       "text": "Ce știe fiecare și pentru cine ce se potrivește."
     }
   }

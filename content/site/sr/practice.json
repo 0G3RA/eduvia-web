@@ -4,7 +4,7 @@
     "eyebrow": "Vežba",
     "titleLight": "Uvežbaj razgovore",
     "titleBold": "iz stvarnog života",
-    "lead": "Šest formata na jednoj kartici. Biraj šta ti danas treba: slobodno da pričaš, uvežbaš posetu lekaru ili naučiš gotove fraze.",
+    "lead": "Šest formata na jednoj kartici, uskoro još jedan. Biraj šta ti danas treba: slobodno da pričaš, uvežbaš posetu lekaru ili naučiš gotove fraze.",
     "button": "Preuzmi Eduviu",
     "note": "Prvi razgovor je besplatan"
   },
@@ -17,14 +17,16 @@
     "c1d": "Bez plana i tajmera, o bilo kojoj temi.",
     "c2t": "Igra uloga",
     "c2d": "Situacije iz života: Jobcenter, lekar, stan.",
-    "c3t": "Planirajmo zajedno",
-    "c3d": "Dogovaraš se sa Thorstenom replika po replika.",
+    "c3t": "Iskorenjivanje grešaka",
+    "c3d": "Razgovor sa Thorstenom na tvojim greškama.",
     "c4t": "Opiši sliku",
     "c4d": "Pričaš šta vidiš na fotografiji.",
     "c5t": "Brza pitanja",
     "c5d": "Kratko zagrevanje, da se razgovoriš.",
     "c6t": "Redemittel",
-    "c6d": "Gotove fraze za razgovor i Prüfung."
+    "c6d": "Gotove fraze za razgovor i Prüfung.",
+    "c7t": "Planirajmo zajedno",
+    "c7d": "Dogovaraš se sa Thorstenom replika po replika."
   },
   "free": {
     "eyebrow": "Slobodan razgovor",
@@ -59,7 +61,7 @@
     "eyebrow": "Opiši sliku",
     "titleLight": "Ne znaš reč?",
     "titleBold": "Dodirni sliku",
-    "text": "Prave fotografije iz života: kasa, stanica, kuhinja. Dodirneš predmet i vidiš reč sa članom. Zatim sve opišeš Thorstenu.",
+    "text": "Fotografije iz svakodnevnih situacija: kasa, stanica, kuhinja. Dodirneš predmet i vidiš reč sa članom. Zatim sve opišeš Thorstenu.",
     "r1n": "Tačke na fotografiji",
     "r1v": "reč, član, množina",
     "r2n": "Razgovor",
@@ -67,7 +69,7 @@
   },
   "rede": {
     "eyebrow": "Redemittel",
-    "titleLight": "Više od 1000",
+    "titleLight": "999",
     "titleBold": "Redemittel",
     "text": "Fraze stižu u porcijama. Slušaš, ponavljaš i odmah koristiš u kratkom razgovoru. Stare fraze se vraćaju na ponavljanje.",
     "r1n": "Teme",

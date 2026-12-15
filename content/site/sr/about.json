@@ -4,7 +4,6 @@
   "titleLight": "Eduviu je napravio učenik",
   "titleBold": "a ne korporacija",
   "lead": "Piše je jedan programer koji i sam uči nemački u Nemačkoj i sprema se za Prüfung.",
-  "photo": "Fotografija Oleha",
   "story": {
     "eyebrow": "Priča",
     "title": "Govorili su mi da više pričam. Nisam imao s kim.",
@@ -21,9 +20,11 @@
     "t2": "Septembar 2026.",
     "d2": "Izlazak na App Store.",
     "t3": "Oktobar 2026.",
-    "d3": "Izlazak na Google Play. Sopstveni model za pronalaženje grešaka.",
-    "t4": "Decembar 2026.",
-    "d4": "Verzija 2: novi dizajn i formati vežbe."
+    "d3": "Izlazak na Google Play.",
+    "t4": "Novembar 2026.",
+    "d4": "Sopstveni model za pronalaženje grešaka.",
+    "t5": "Decembar 2026.",
+    "d5": "Verzija 2: novi dizajn i formati vežbe."
   },
   "values": {
     "eyebrow": "Principi",
@@ -32,7 +33,7 @@
     "t1": "Glas se ne čuva",
     "d1": "Ne čuvamo snimke tvog glasa, samo tekst razgovora.",
     "t2": "Bez reklama",
-    "d2": "Eduvia živi od pretplata. Niko ne prodaje tvoje podatke.",
+    "d2": "Eduvia živi od pretplata. Ne prodajemo tvoje podatke.",
     "t3": "Poštena cena",
     "d3": "Pretplata košta tačno toliko da možeš da pričaš skoro bez ograničenja.",
     "t4": "Sopstveni model grešaka",
@@ -40,6 +41,6 @@
     "t5": "Na tvom jeziku",
     "d5": "10 jezika, među njima ukrajinski, engleski i turski.",
     "t6": "Utisci postaju funkcije",
-    "d6": "Verzija 2 je sklopljena iz zahteva više od 200 ljudi."
+    "d6": "Verzija 2 je sklopljena iz utisaka i zahteva korisnika."
   }
 }

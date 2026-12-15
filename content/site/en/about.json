@@ -4,7 +4,6 @@
   "titleLight": "Eduvia was made by a learner",
   "titleBold": "not a corporation",
   "lead": "It is built by one developer who is learning German in Germany and preparing for the Prüfung himself.",
-  "photo": "Photo of Oleh",
   "story": {
     "eyebrow": "The story",
     "title": "I was told to speak more. I had no one to speak with.",
@@ -21,9 +20,11 @@
     "t2": "September 2026",
     "d2": "Release on the App Store.",
     "t3": "October 2026",
-    "d3": "Release on Google Play. Our own mistake detection model.",
-    "t4": "December 2026",
-    "d4": "Version 2: a new design and practice formats."
+    "d3": "Release on Google Play.",
+    "t4": "November 2026",
+    "d4": "Our own mistake detection model.",
+    "t5": "December 2026",
+    "d5": "Version 2: a new design and practice formats."
   },
   "values": {
     "eyebrow": "Principles",
@@ -32,7 +33,7 @@
     "t1": "Your voice isn't stored",
     "d1": "We never store recordings of your voice, only the text of the conversation.",
     "t2": "No ads",
-    "d2": "Eduvia lives on subscriptions. Nobody sells your data.",
+    "d2": "Eduvia lives on subscriptions. We never sell your data.",
     "t3": "A fair price",
     "d3": "The subscription costs exactly enough to let you talk almost without limits.",
     "t4": "Our own mistake model",
@@ -40,6 +41,6 @@
     "t5": "In your own language",
     "d5": "10 languages, including Ukrainian, English and Turkish.",
     "t6": "Feedback becomes features",
-    "d6": "Version 2 was built from the requests of over 200 people."
+    "d6": "Version 2 was built from users' feedback and requests."
   }
 }

@@ -36,9 +36,8 @@
     "button": "Încearcă în Eduvia"
   },
   "more": {
-    "h": "Alte situații",
-    "r1": { "href": "#", "chip": "Situații", "title": "Programarea la Jobcenter: conversația pas cu pas" },
-    "r2": { "href": "#", "chip": "Situații", "title": "Vizionarea locuinței: întrebări pentru proprietar" },
-    "r3": { "href": "../bild-beschreiben/", "chip": "Descrierea imaginii", "title": "Bild beschreiben: cum descrii o fotografie la proba orală" }
+    "h": "Citește mai departe",
+    "r1": { "href": "../bild-beschreiben/", "chip": "Descrierea imaginii", "title": "Bild beschreiben: cum descrii o fotografie la proba orală" },
+    "r2": { "href": "../../compare/", "chip": "Comparație", "title": "Eduvia sau un chat cu AI pentru germana vorbită" }
   }
 }

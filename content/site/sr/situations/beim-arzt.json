@@ -36,9 +36,8 @@
     "button": "Prođi u Eduvii"
   },
   "more": {
-    "h": "Druge situacije",
-    "r1": { "href": "#", "chip": "Situacije", "title": "Termin u Jobcenteru: razgovor korak po korak" },
-    "r2": { "href": "#", "chip": "Situacije", "title": "Razgledanje stana: pitanja za stanodavca" },
-    "r3": { "href": "../bild-beschreiben/", "chip": "Opis slike", "title": "Bild beschreiben: kako opisati fotografiju na usmenom delu" }
+    "h": "Čitaj dalje",
+    "r1": { "href": "../bild-beschreiben/", "chip": "Opis slike", "title": "Bild beschreiben: kako opisati fotografiju na usmenom delu" },
+    "r2": { "href": "../../compare/", "chip": "Poređenje", "title": "Eduvia ili običan AI čet za govorni nemački" }
   }
 }

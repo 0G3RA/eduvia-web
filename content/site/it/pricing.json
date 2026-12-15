@@ -10,7 +10,7 @@
     "sub": "senza carta e senza scadenza",
     "f1": "La prima conversazione e la sua analisi",
     "f2": "Vocabolario e schede",
-    "f3": "Redemittel",
+    "f3": "Redemittel, fino a 20 risposte a voce al giorno",
     "f4": "Progressi e cronologia delle conversazioni",
     "button": "Scarica"
   },
@@ -21,7 +21,7 @@
     "per": "all'anno",
     "sub": "circa {perMonth} al mese, risparmi il {savePct}%",
     "f1": "Tutte le conversazioni con Thorsten fino a 50 min",
-    "f2": "Gioco di ruolo, Descrivi l'immagine, Pianifichiamo insieme",
+    "f2": "Gioco di ruolo, Descrivi l'immagine, Via gli errori, Pianifichiamo insieme (presto)",
     "f3": "Correzioni e parole nuove durante la conversazione",
     "f4": "Thorsten inserisce i tuoi punti deboli",
     "button": "Prova gratis"
@@ -56,11 +56,12 @@
     "r4": "Progressi e cronologia delle analisi",
     "r5": "Conversazione libera fino a 50 min",
     "r6": "Gioco di ruolo",
-    "r7": "Pianifichiamo insieme",
+    "r7": "Via gli errori",
     "r8": "Descrivi l'immagine",
     "r9": "Domande veloci",
     "r10": "Correzioni e parole nuove durante la conversazione",
-    "r11": "Thorsten inserisce i tuoi punti deboli"
+    "r11": "Thorsten inserisce i tuoi punti deboli",
+    "r12": "Pianifichiamo insieme"
   },
   "faq": {
     "title": "Sul pagamento",

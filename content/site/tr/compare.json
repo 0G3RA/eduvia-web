@@ -3,7 +3,7 @@
   "hero": {
     "eyebrow": "Karşılaştırma",
     "titleLight": "Almanca için",
-    "titleBold": "Eduvia mı ChatGPT mi",
+    "titleBold": "Eduvia mı, yapay zekâ sohbeti mi",
     "lead": "Sohbet botu Almanca konuşabilir. Eduvia ise bu sohbetlerden geriye bir şey kalsın diye yapıldı."
   },
   "table": {
@@ -26,7 +26,7 @@
     },
     "r4": {
       "name": "Prüfung formatları",
-      "eduvia": "Resim anlatma, Birlikte planlayalım, Redemittel, rol oyunları.",
+      "eduvia": "Resim anlatma, Redemittel, rol oyunları. Yakında: Birlikte planlayalım.",
       "chat": "Formatı biliyor ve komut yazmayı biliyorsan kendin kurabilirsin."
     },
     "r5": {

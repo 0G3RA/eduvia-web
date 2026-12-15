@@ -39,8 +39,7 @@
   },
   "more": {
     "h": "Čitaj dalje",
-    "r1": { "href": "#", "chip": "Planiranje", "title": "Gemeinsam etwas planen: kako se dogovoriti sa partnerom" },
-    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel za mišljenje i neslaganje" },
-    "r3": { "href": "../beim-arzt/", "chip": "Situacije", "title": "Kod lekara: šta reći i šta pitati" }
+    "r1": { "href": "../beim-arzt/", "chip": "Situacije", "title": "Kod lekara: šta reći i šta pitati" },
+    "r2": { "href": "../../compare/", "chip": "Poređenje", "title": "Eduvia ili običan AI čet za govorni nemački" }
   }
 }

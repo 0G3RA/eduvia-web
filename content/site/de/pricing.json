@@ -10,7 +10,7 @@
     "sub": "ohne Karte und ohne Frist",
     "f1": "Das erste Gespräch und seine Auswertung",
     "f2": "Wörterbuch und Karten",
-    "f3": "Redemittel",
+    "f3": "Redemittel, per Stimme bis zu 20 Antworten am Tag",
     "f4": "Fortschritt und Gesprächsverlauf",
     "button": "Download"
   },
@@ -21,7 +21,7 @@
     "per": "pro Jahr",
     "sub": "etwa {perMonth} pro Monat, {savePct} % günstiger",
     "f1": "Alle Gespräche mit Thorsten bis 50 Min.",
-    "f2": "Rollenspiel, Bild beschreiben, Gemeinsam planen",
+    "f2": "Rollenspiel, Bild beschreiben, Fehler ausmerzen, Gemeinsam planen (bald)",
     "f3": "Korrekturen und neue Wörter im Gespräch",
     "f4": "Thorsten baut deine Schwachstellen ein",
     "button": "Kostenlos testen"
@@ -56,11 +56,12 @@
     "r4": "Fortschritt und alle Auswertungen",
     "r5": "Freies Gespräch bis 50 Min.",
     "r6": "Rollenspiel",
-    "r7": "Gemeinsam planen",
+    "r7": "Fehler ausmerzen",
     "r8": "Bild beschreiben",
     "r9": "Schnelle Fragen",
     "r10": "Korrekturen und neue Wörter im Gespräch",
-    "r11": "Thorsten baut deine Schwachstellen ein"
+    "r11": "Thorsten baut deine Schwachstellen ein",
+    "r12": "Gemeinsam planen"
   },
   "faq": {
     "title": "Zur Bezahlung",

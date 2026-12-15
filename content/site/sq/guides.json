@@ -6,15 +6,6 @@
     "titleBold": "dhe Prüfung",
     "lead": "Analiza të shkurtra të detyrave të pjesës me gojë dhe të situatave nga jeta. Për secilën ka praktikë në Eduvia."
   },
-  "filters": {
-    "all": "Të gjitha",
-    "bild": "Përshkrimi i figurës",
-    "plan": "Planifikimi",
-    "self": "Për veten",
-    "rede": "Redemittel",
-    "situations": "Situata",
-    "mistakes": "Gabimet"
-  },
   "cards": {
     "c1": {
       "href": "bild-beschreiben/",
@@ -23,27 +14,6 @@
       "title": "Bild beschreiben: si të përshkruash një foto",
       "text": "Si të fillosh, cilat fraza të përdorësh dhe si ta mbyllësh me mendimin tënd."
     },
-    "c2": {
-      "href": "#",
-      "topic": "Planifikimi",
-      "level": "B1",
-      "title": "Gemeinsam etwas planen: si të merresh vesh me partnerin",
-      "text": "Propozim, reagim, ide kundërpropozimi. Fraza për çdo hap."
-    },
-    "c3": {
-      "href": "#",
-      "topic": "Për veten",
-      "level": "A2",
-      "title": "Si të flasësh për veten në gjermanisht",
-      "text": "Emri, nga je, puna, familja, planet. Një plan i shkurtër përgjigjeje."
-    },
-    "c4": {
-      "href": "#",
-      "topic": "Redemittel",
-      "level": "B1",
-      "title": "Redemittel për të thënë mendimin dhe për të kundërshtuar",
-      "text": "Fraza për qëndrimin tënd, pajtimin dhe mospajtimin me mirësjellje."
-    },
     "c5": {
       "href": "beim-arzt/",
       "topic": "Situata",
@@ -51,31 +21,10 @@
       "title": "Te mjeku: çfarë të thuash dhe çfarë të pyesësh",
       "text": "Simptomat, sa kohë zgjat, ilaçet dhe Termin-i i radhës."
     },
-    "c6": {
-      "href": "#",
-      "topic": "Situata",
-      "level": "A2",
-      "title": "Termin në Jobcenter: biseda hap pas hapi",
-      "text": "Si të shpjegosh pse ke ardhur dhe ta kuptosh përgjigjen."
-    },
-    "c7": {
-      "href": "#",
-      "topic": "Gabimet",
-      "level": "A2",
-      "title": "Dativ pas mit: pse gabohet këtu më shpesh",
-      "text": "Rregulli në një rresht dhe shembuj nga bisedat."
-    },
-    "c8": {
-      "href": "#",
-      "topic": "Situata",
-      "level": "B1",
-      "title": "Vizita e banesës: pyetje për qiradhënësin",
-      "text": "Miete, Nebenkosten, Kaution. Çfarë të pyesësh para nënshkrimit."
-    },
     "c9": {
       "href": "../compare/",
       "topic": "Krahasimi",
-      "title": "Eduvia apo ChatGPT për gjermanishten e folur",
+      "title": "Eduvia apo një chat me IA për gjermanishten e folur",
       "text": "Çfarë di secili dhe kujt i përshtatet çfarë."
     }
   }

@@ -1087,7 +1087,8 @@ async function buildV2(plan) {
     // language's landing (the old one until v2 is translated).
     const langLinks = BUILT_LANGS.map((l) => {
       const target = absolute ? null : sameRoute.find((x) => x.lang.code === l.code);
-      const href = u(target ? target.route : langPath(l.code));
+      const alt = !absolute && b.langAlt ? b.langAlt[l.code] : null;
+      const href = u(alt || (target ? target.route : langPath(l.code)));
       return `<a href="${href}" hreflang="${l.html}" lang="${l.html}"${l.code === lang.code ? ' aria-current="page"' : ''}><span>${esc(l.name)}</span><span>${l.chip}</span></a>`;
     }).join('');
     const vars = {
@@ -1112,6 +1113,7 @@ async function buildV2(plan) {
       googlePlay: LINKS.googlePlay,
       mail: LINKS.mail,
       threads: LINKS.threads,
+      tmCredit: esc(TM_CREDIT),
       priceMonthly: vars.monthly,
       priceAnnualTotal: vars.annualTotal,
       pricePerMonth: vars.perMonth,

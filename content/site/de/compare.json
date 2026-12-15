@@ -2,7 +2,7 @@
   "sample": true,
   "hero": {
     "eyebrow": "Vergleich",
-    "titleLight": "Eduvia oder ChatGPT",
+    "titleLight": "Eduvia oder normaler KI-Chat",
     "titleBold": "für Deutsch",
     "lead": "Ein Chat kann Deutsch sprechen. Eduvia ist dafür gemacht, dass von diesen Gesprächen etwas bleibt."
   },
@@ -26,7 +26,7 @@
     },
     "r4": {
       "name": "Prüfungsformate",
-      "eduvia": "Bild beschreiben, Gemeinsam planen, Redemittel, Rollenspiele.",
+      "eduvia": "Bild beschreiben, Redemittel, Rollenspiele. Bald: Gemeinsam planen.",
       "chat": "Kannst du selbst bauen, wenn du das Format kennst und gute Prompts schreibst."
     },
     "r5": {

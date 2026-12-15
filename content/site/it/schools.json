@@ -13,7 +13,7 @@
     "t2": "I temi del manuale",
     "d2": "Giochi di ruolo di vita reale: medico, Jobcenter, casa, lavoro.",
     "t3": "Preparazione alla prova orale",
-    "d3": "Descrizione dell'immagine, pianificazione insieme e Redemittel.",
+    "d3": "Descrizione dell'immagine, giochi di ruolo e Redemittel. Presto: Pianifichiamo insieme.",
     "t4": "Analisi dopo ogni dialogo",
     "d4": "Lo studente vede i suoi errori e può mostrare l'analisi all'insegnante.",
     "t5": "Spiegazioni nella lingua madre",
@@ -38,10 +38,8 @@
     "titleBold": "con un gruppo?",
     "text": "Scriveteci quanti studenti avete. Ci accordiamo su un codice promo per il gruppo e vi mandiamo una breve guida per gli studenti."
   },
-  "form": {
-    "school": "Scuola o corso",
-    "email": "Email",
-    "message": "Quanti studenti avete e di che livello",
-    "send": "Invia"
+  "mail": {
+    "note": "Scriveteci un'e-mail: nome della scuola o del corso, numero e livello degli studenti. Risponde lo sviluppatore in persona.",
+    "button": "Scriveteci"
   }
 }

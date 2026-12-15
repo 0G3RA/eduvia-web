@@ -13,7 +13,7 @@
     "t2": "Teme iz udžbenika",
     "d2": "Igre uloga iz života: lekar, Jobcenter, stan, posao.",
     "t3": "Priprema za usmeni deo",
-    "d3": "Opis slike, zajedničko planiranje i Redemittel.",
+    "d3": "Opis slike, igre uloga i Redemittel. Uskoro: Planirajmo zajedno.",
     "t4": "Analiza posle svakog razgovora",
     "d4": "Učenik vidi svoje greške i može da pokaže analizu nastavniku.",
     "t5": "Na maternjem jeziku",
@@ -38,10 +38,8 @@
     "titleBold": "sa grupom?",
     "text": "Napišite koliko imate učenika. Dogovorićemo promo kod za grupu i poslati kratko uputstvo za učenike."
   },
-  "form": {
-    "school": "Škola ili kurs",
-    "email": "Email",
-    "message": "Koliko imate učenika i kog nivoa",
-    "send": "Pošalji"
+  "mail": {
+    "note": "Pošaljite nam mejl: naziv škole ili kursa, broj učenika i njihov nivo. Odgovara lično programer.",
+    "button": "Pošaljite mejl"
   }
 }

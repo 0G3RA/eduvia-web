@@ -10,7 +10,7 @@
     "sub": "pa kartë dhe pa afat",
     "f1": "Biseda e parë dhe analiza e saj",
     "f2": "Fjalori dhe kartat",
-    "f3": "Redemittel",
+    "f3": "Redemittel, deri në 20 përgjigje me zë në ditë",
     "f4": "Progresi dhe historiku i bisedave",
     "button": "Shkarko"
   },
@@ -21,7 +21,7 @@
     "per": "në vit",
     "sub": "rreth {perMonth} në muaj, {savePct}% më lirë",
     "f1": "Të gjitha bisedat me Thorsten deri në 50 min",
-    "f2": "Lojë me role, Përshkruaj figurën, Planifikojmë bashkë",
+    "f2": "Lojë me role, Përshkruaj figurën, Shkulja e gabimeve, Planifikojmë bashkë (së shpejti)",
     "f3": "Ndreqje dhe fjalë të reja gjatë bisedës",
     "f4": "Thorsten fut pikat e tua të dobëta",
     "button": "Provo falas"
@@ -56,11 +56,12 @@
     "r4": "Progresi dhe historiku i analizave",
     "r5": "Bisedë e lirë deri në 50 min",
     "r6": "Lojë me role",
-    "r7": "Planifikojmë bashkë",
+    "r7": "Shkulja e gabimeve",
     "r8": "Përshkruaj figurën",
     "r9": "Pyetje të shpejta",
     "r10": "Ndreqje dhe fjalë të reja gjatë bisedës",
-    "r11": "Thorsten fut pikat e tua të dobëta"
+    "r11": "Thorsten fut pikat e tua të dobëta",
+    "r12": "Planifikojmë bashkë"
   },
   "faq": {
     "title": "Për pagesën",

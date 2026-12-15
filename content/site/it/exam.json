@@ -14,9 +14,9 @@
     "t1": "Presentarsi",
     "d1": "Nella conversazione libera e nelle domande veloci: chi sei, da dove vieni, cosa fai.",
     "t2": "Descrizione dell'immagine",
-    "d2": "Foto vere, parole al tocco e una conversazione con Thorsten su ciò che vedi.",
+    "d2": "Foto di situazioni quotidiane, parole al tocco e una conversazione con Thorsten su ciò che vedi.",
     "t3": "Pianificazione insieme",
-    "d3": "Pianifichiamo insieme: proponi, reagisci, ti metti d'accordo.",
+    "d3": "Pianifichiamo insieme (presto): proponi, reagisci, ti metti d'accordo.",
     "t4": "Redemittel",
     "d4": "Frasi pronte per descrivere, dare un'opinione, essere d'accordo e proporre.",
     "t5": "Dialoghi di vita reale",
@@ -42,7 +42,7 @@
     "eyebrow": "Redemittel",
     "titleLight": "Le frasi con cui",
     "titleBold": "inizia la risposta",
-    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Oltre 1000 frasi a piccole dosi, con allenamento in conversazione.",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> 999 frasi a piccole dosi, con allenamento in conversazione.",
     "link": "Di più sul formato"
   },
   "limits": {

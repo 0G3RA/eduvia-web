@@ -8,8 +8,6 @@
     "storeIn": "Scarica su",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "qr": "Codice QR",
-    "qrTitle": "Oppure inquadra con la fotocamera",
     "qrText": "La prima conversazione è gratis · spiegazioni in 10 lingue"
   },
   "stats": {
@@ -17,7 +15,7 @@
     "t1": "una conversazione senza interruzioni",
     "n2": "200+",
     "t2": "situazioni di vita reale dall'A1 al C1",
-    "n3": "1000+",
+    "n3": "999",
     "t3": "Redemittel per la conversazione e la Prüfung",
     "n4": "10",
     "t4": "lingue in cui Thorsten spiega"
@@ -55,7 +53,7 @@
     "eyebrow": "Pratica",
     "titleLight": "Allena le conversazioni",
     "titleBold": "della vita reale",
-    "text": "Sei formati in una sola scheda. Scegli ciò che ti serve oggi: parlare liberamente o provare una visita dal medico.",
+    "text": "Sei formati in una sola scheda, e presto un altro. Scegli ciò che ti serve oggi: parlare liberamente o provare una visita dal medico.",
     "c1t": "Gioco di ruolo",
     "c1d": "Jobcenter, medico, affitto. Prima qui, poi dal vivo.",
     "c2t": "Descrivi l'immagine",
@@ -74,9 +72,9 @@
     "eyebrow": "Preparazione alla Prüfung",
     "titleLight": "La prova orale",
     "titleBold": "senza sorprese",
-    "text": "Descrizione di un'immagine, pianificazione insieme e oltre 1000 Redemittel. Alleni proprio ciò che dovrai dire all'esame.",
+    "text": "Descrizione di un'immagine, giochi di ruolo e 999 Redemittel, e presto anche la pianificazione insieme. Alleni proprio ciò che dovrai dire all'esame.",
     "p1": "Descrizione dell'immagine",
-    "p2": "Pianifichiamo insieme",
+    "p2": "Pianifichiamo insieme · presto",
     "p3": "Redemittel",
     "button": "Preparati con Eduvia"
   },
@@ -109,9 +107,8 @@
     "link": "Cosa mostrano i progressi"
   },
   "founder": {
-    "photo": "Foto di Oleh",
     "eyebrow": "Chi lo fa",
-    "quote": "Al corso mi dicevano di parlare di più, ma non avevo nessuno con cui parlare. Per questo ho creato Eduvia: prima per me, ora la usano i miei compagni di corso e gli insegnanti.",
+    "quote": "Al corso mi dicevano di parlare di più, ma non avevo nessuno con cui parlare. Per questo ho creato Eduvia, all'inizio solo per me.",
     "name": "Oleh, sviluppatore di Eduvia",
     "about": "vive in Germania e si prepara anche lui alla Prüfung",
     "link": "Il progetto"
@@ -126,7 +123,7 @@
       "sub": "senza carta e senza scadenza",
       "f1": "La prima conversazione e la sua analisi",
       "f2": "Vocabolario e schede",
-      "f3": "Redemittel",
+      "f3": "Redemittel, fino a 20 risposte a voce al giorno",
       "f4": "Progressi e cronologia delle conversazioni",
       "button": "Scarica"
     },
@@ -137,7 +134,7 @@
       "per": "all'anno",
       "sub": "circa {perMonth} al mese, risparmi il {savePct}%",
       "f1": "Tutte le conversazioni con Thorsten fino a 50 min",
-      "f2": "Gioco di ruolo, Descrivi l'immagine, Pianifichiamo insieme",
+      "f2": "Gioco di ruolo, Descrivi l'immagine, Via gli errori, Pianifichiamo insieme (presto)",
       "f3": "Correzioni e parole nuove durante la conversazione",
       "f4": "Thorsten inserisce i tuoi punti deboli",
       "button": "Prova gratis"
@@ -154,17 +151,14 @@
     "renewNote": "L'abbonamento si rinnova automaticamente finché non lo annulli in App Store o Google Play."
   },
   "reviews": {
-    "eyebrow": "Recensioni",
-    "titleLight": "Cosa dice chi",
-    "titleBold": "parla già",
+    "eyebrow": "Fiducia",
+    "titleLight": "Da sapere",
+    "titleBold": "prima di scaricare",
     "link": "Domande e risposte",
-    "quote": "[Citazione dalla recensione. Due o tre frasi con le parole della persona.]",
-    "name": "[Nome]",
-    "who": "[livello · chi è]",
     "t1t": "La voce non viene salvata",
-    "t1d": "L'audio serve solo durante la conversazione.",
+    "t1d": "Non salviamo registrazioni, solo il testo della conversazione.",
     "t2t": "Senza pubblicità",
-    "t2d": "Nessuno vende i tuoi dati.",
+    "t2d": "Non vendiamo i tuoi dati.",
     "t3t": "Annulli quando vuoi",
     "t3d": "Nelle impostazioni di App Store o Google Play."
   }

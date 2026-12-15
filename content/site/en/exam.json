@@ -14,9 +14,9 @@
     "t1": "Talking about yourself",
     "d1": "In free talk and quick questions: who you are, where you're from, what you do.",
     "t2": "Describing a picture",
-    "d2": "Real photos, words at a tap and a conversation with Thorsten about what you see.",
+    "d2": "Photos of everyday situations, words at a tap and a conversation with Thorsten about what you see.",
     "t3": "Planning together",
-    "d3": "Let's plan together: you suggest, respond and agree.",
+    "d3": "Let's plan together (coming soon): you suggest, respond and agree.",
     "t4": "Redemittel",
     "d4": "Ready-made phrases for describing, giving an opinion, agreeing and suggesting.",
     "t5": "Everyday dialogues",
@@ -42,7 +42,7 @@
     "eyebrow": "Redemittel",
     "titleLight": "Phrases that",
     "titleBold": "start your answer",
-    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Over 1000 phrases in small batches, with practice in conversation.",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> 999 phrases in small batches, with practice in conversation.",
     "link": "More about the format"
   },
   "limits": {

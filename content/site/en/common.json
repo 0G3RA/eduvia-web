@@ -79,5 +79,6 @@
     "errTitle": "Something went wrong",
     "errText": "Check your connection and try again. We kept your message in the form.",
     "errButton": "Try again"
-  }
+  },
+  "soon": "Coming soon"
 }

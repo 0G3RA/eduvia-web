@@ -79,5 +79,6 @@
     "errTitle": "Ceva n-a mers",
     "errText": "Verifică internetul și încearcă din nou. Textul mesajului l-am păstrat în formular.",
     "errButton": "Încearcă din nou"
-  }
+  },
+  "soon": "În curând"
 }

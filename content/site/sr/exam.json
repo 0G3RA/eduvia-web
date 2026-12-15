@@ -14,9 +14,9 @@
     "t1": "Priča o sebi",
     "d1": "U slobodnom razgovoru i brzim pitanjima: ko si, odakle si, čime se baviš.",
     "t2": "Opis slike",
-    "d2": "Prave fotografije, reči na dodir i razgovor sa Thorstenom o onome što vidiš.",
+    "d2": "Fotografije iz svakodnevnih situacija, reči na dodir i razgovor sa Thorstenom o onome što vidiš.",
     "t3": "Zajedničko planiranje",
-    "d3": "Planirajmo zajedno: predlažeš, reaguješ, dogovaraš se.",
+    "d3": "Planirajmo zajedno (uskoro): predlažeš, reaguješ, dogovaraš se.",
     "t4": "Redemittel",
     "d4": "Gotove fraze za opis, mišljenje, slaganje i predlog.",
     "t5": "Dijalozi iz života",
@@ -42,7 +42,7 @@
     "eyebrow": "Redemittel",
     "titleLight": "Fraze kojima",
     "titleBold": "počinje odgovor",
-    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Više od 1000 fraza u porcijama, sa vežbom u razgovoru.",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> 999 fraza u porcijama, sa vežbom u razgovoru.",
     "link": "Više o formatu"
   },
   "limits": {

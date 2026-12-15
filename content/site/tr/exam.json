@@ -14,9 +14,9 @@
     "t1": "Kendini tanıtma",
     "d1": "Serbest sohbette ve hızlı sorularda: kimsin, nerelisin, ne iş yapıyorsun.",
     "t2": "Resim anlatma",
-    "d2": "Gerçek fotoğraflar, dokununca çıkan kelimeler ve Thorsten ile gördüklerin üzerine sohbet.",
+    "d2": "Gündelik durumlardan fotoğraflar, dokununca çıkan kelimeler ve Thorsten ile gördüklerin üzerine sohbet.",
     "t3": "Birlikte planlama",
-    "d3": "Birlikte planlayalım: önerirsin, tepki verirsin, anlaşırsın.",
+    "d3": "Birlikte planlayalım (yakında): önerirsin, tepki verirsin, anlaşırsın.",
     "t4": "Redemittel",
     "d4": "Anlatma, görüş, onay ve öneri için hazır ifadeler.",
     "t5": "Hayattan diyaloglar",
@@ -42,7 +42,7 @@
     "eyebrow": "Redemittel",
     "titleLight": "Cevabın başladığı",
     "titleBold": "ifadeler",
-    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Porsiyonlar halinde 1000'den fazla ifade, sohbette alıştırmayla.",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> Porsiyonlar halinde 999 ifade, sohbette alıştırmayla.",
     "link": "Format hakkında daha fazlası"
   },
   "limits": {

@@ -10,7 +10,7 @@
     "sub": "no card, no time limit",
     "f1": "First conversation and its breakdown",
     "f2": "Vocabulary and cards",
-    "f3": "Redemittel",
+    "f3": "Redemittel, up to 20 spoken answers a day",
     "f4": "Progress and conversation history",
     "button": "Download"
   },
@@ -21,7 +21,7 @@
     "per": "per year",
     "sub": "about {perMonth} a month, {savePct}% cheaper",
     "f1": "All conversations with Thorsten, up to 50 min",
-    "f2": "Role play, Describe a picture, Let's plan together",
+    "f2": "Role play, Describe a picture, Rooting out mistakes, Let's plan together (coming soon)",
     "f3": "Corrections and new words during the conversation",
     "f4": "Thorsten weaves in your weak spots",
     "button": "Try for free"
@@ -56,11 +56,12 @@
     "r4": "Progress and breakdown history",
     "r5": "Free talk up to 50 min",
     "r6": "Role play",
-    "r7": "Let's plan together",
+    "r7": "Rooting out mistakes",
     "r8": "Describe a picture",
     "r9": "Quick questions",
     "r10": "Corrections and new words during the conversation",
-    "r11": "Thorsten weaves in your weak spots"
+    "r11": "Thorsten weaves in your weak spots",
+    "r12": "Let's plan together"
   },
   "faq": {
     "title": "About payment",

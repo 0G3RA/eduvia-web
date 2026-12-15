@@ -36,9 +36,8 @@
     "button": "In Eduvia üben"
   },
   "more": {
-    "h": "Weitere Situationen",
-    "r1": { "href": "#", "chip": "Situationen", "title": "Termin im Jobcenter: das Gespräch Schritt für Schritt" },
-    "r2": { "href": "#", "chip": "Situationen", "title": "Wohnungsbesichtigung: Fragen an den Vermieter" },
-    "r3": { "href": "../bild-beschreiben/", "chip": "Bild beschreiben", "title": "Bild beschreiben: So gelingt die Fotobeschreibung" }
+    "h": "Weiterlesen",
+    "r1": { "href": "../bild-beschreiben/", "chip": "Bild beschreiben", "title": "Bild beschreiben: So gelingt die Fotobeschreibung" },
+    "r2": { "href": "../../compare/", "chip": "Vergleich", "title": "Eduvia oder normaler KI-Chat für gesprochenes Deutsch" }
   }
 }

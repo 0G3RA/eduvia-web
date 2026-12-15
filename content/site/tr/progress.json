@@ -31,8 +31,8 @@
     "text": "Haller, artikeller, kelime sırası. Her kural için hatanın yeni mi, tekrar mı ediyor yoksa kayboluyor mu olduğu görünür.",
     "k1": "Kategoriler",
     "v1": "haller, fiiller, artikeller ve diğerleri",
-    "k2": "Kural sayfası",
-    "v2": "açıklama ve senin örneklerin",
+    "k2": "Durum",
+    "v2": "yeni, zayıflıyor ya da aşıldı",
     "k3": "Eğilim",
     "v3": "haftada kaç kez"
   },

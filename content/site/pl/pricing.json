@@ -10,7 +10,7 @@
     "sub": "bez karty i bez limitu czasu",
     "f1": "Pierwsza rozmowa i jej omówienie",
     "f2": "Słownik i fiszki",
-    "f3": "Redemittel",
+    "f3": "Redemittel, do 20 odpowiedzi głosem dziennie",
     "f4": "Postępy i historia rozmów",
     "button": "Pobierz"
   },
@@ -21,7 +21,7 @@
     "per": "rocznie",
     "sub": "to około {perMonth} miesięcznie, {savePct}% taniej",
     "f1": "Wszystkie rozmowy z Thorstenem do 50 min",
-    "f2": "Odgrywanie ról, Opisz obrazek, Zaplanujmy razem",
+    "f2": "Odgrywanie ról, Opisz obrazek, Wykorzenianie błędów, Zaplanujmy razem (wkrótce)",
     "f3": "Poprawki i nowe słowa w trakcie rozmowy",
     "f4": "Thorsten wplata twoje słabe punkty",
     "button": "Wypróbuj za darmo"
@@ -56,11 +56,12 @@
     "r4": "Postępy i historia omówień",
     "r5": "Swobodna rozmowa do 50 min",
     "r6": "Odgrywanie ról",
-    "r7": "Zaplanujmy razem",
+    "r7": "Wykorzenianie błędów",
     "r8": "Opisz obrazek",
     "r9": "Szybkie pytania",
     "r10": "Poprawki i nowe słowa w trakcie rozmowy",
-    "r11": "Thorsten wplata twoje słabe punkty"
+    "r11": "Thorsten wplata twoje słabe punkty",
+    "r12": "Zaplanujmy razem"
   },
   "faq": {
     "title": "O płatnościach",

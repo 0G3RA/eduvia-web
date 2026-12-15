@@ -4,7 +4,6 @@
   "titleLight": "Gebaut von einem Lerner,",
   "titleBold": "nicht vom Konzern",
   "lead": "Ein einzelner Entwickler schreibt die App. Er lernt selbst Deutsch in Deutschland und bereitet sich selbst auf die Prüfung vor.",
-  "photo": "Foto von Oleh",
   "story": {
     "eyebrow": "Geschichte",
     "title": "Ich sollte mehr sprechen. Aber mit wem?",
@@ -21,9 +20,11 @@
     "t2": "September 2026",
     "d2": "Veröffentlichung im App Store.",
     "t3": "Oktober 2026",
-    "d3": "Veröffentlichung bei Google Play. Ein eigenes Modell, das Fehler findet.",
-    "t4": "Dezember 2026",
-    "d4": "Version 2: neues Design und neue Formate zum Üben."
+    "d3": "Veröffentlichung bei Google Play.",
+    "t4": "November 2026",
+    "d4": "Ein eigenes Modell, das Fehler findet.",
+    "t5": "Dezember 2026",
+    "d5": "Version 2: neues Design und neue Formate zum Üben."
   },
   "values": {
     "eyebrow": "Grundsätze",
@@ -32,7 +33,7 @@
     "t1": "Keine Sprachaufnahmen",
     "d1": "Wir speichern keine Aufnahmen deiner Stimme, nur den Text des Gesprächs.",
     "t2": "Keine Werbung",
-    "d2": "Eduvia lebt von Abos. Niemand verkauft deine Daten.",
+    "d2": "Eduvia lebt von Abos. Wir verkaufen deine Daten nicht.",
     "t3": "Ein fairer Preis",
     "d3": "Das Abo kostet genau so viel, dass du fast ohne Grenzen sprechen kannst.",
     "t4": "Ein eigenes Fehlermodell",
@@ -40,6 +41,6 @@
     "t5": "In deiner Sprache erklärt",
     "d5": "10 Sprachen, darunter Ukrainisch, Englisch und Türkisch.",
     "t6": "Wünsche werden Funktionen",
-    "d6": "Version 2 entstand aus den Wünschen von über 200 Menschen."
+    "d6": "Version 2 entstand aus Rückmeldungen und Wünschen von Nutzern."
   }
 }

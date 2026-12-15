@@ -50,6 +50,8 @@ svg{flex:none}
 
 /* ---------- type roles (SPEC 1.3) ---------- */
 /* S11 / S32 + S0: eyebrow with dot */
+/* «Coming soon» mark: the pricing badge pill (main .mn-badge), usable on every page */
+.soon{display:inline-flex;align-items:center;vertical-align:middle;height:28px;padding:0 12px;border-radius:var(--r-pill);background:var(--brand);color:var(--ink);font-size:12.5px;font-weight:800;letter-spacing:0;text-transform:none;white-space:nowrap}
 .eyebrow{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
 .eyebrow--hero{color:var(--text-3)}
 .eyebrow--dark{color:var(--on-dark-3)}
@@ -169,6 +171,7 @@ html.menu-open{overflow:hidden}
 .ftr-h{font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
 .ftr-btn{padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .ftr-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line-3);font-size:14px;color:var(--muted)}
+.ftr-tm{margin:14px 0 0;font-size:12px;line-height:1.5;color:var(--muted)}
 /* cookies.js sets --ck-h while the banner is open, so the footer links stay reachable under it */
 .ck-open .ftr{padding-bottom:calc(40px + var(--ck-h,0px) + 28px)}
 

@@ -2,7 +2,7 @@
   "sample": true,
   "hero": {
     "eyebrow": "Poređenje",
-    "titleLight": "Eduvia ili ChatGPT",
+    "titleLight": "Eduvia ili običan AI čet",
     "titleBold": "za nemački",
     "lead": "Čet ume da priča na nemačkom. Eduvia je napravljena da od tih razgovora nešto ostane."
   },
@@ -26,7 +26,7 @@
     },
     "r4": {
       "name": "Formati za Prüfung",
-      "eduvia": "Opis slike, Planirajmo zajedno, Redemittel, igre uloga.",
+      "eduvia": "Opis slike, Redemittel, igre uloga. Uskoro: Planirajmo zajedno.",
       "chat": "Možeš sam da ih složiš, ako znaš format i umeš da pišeš upite."
     },
     "r5": {

@@ -13,7 +13,7 @@
     "t2": "Topics from the textbook",
     "d2": "Real-life role plays: the doctor, Jobcenter, housing, work.",
     "t3": "Prep for the speaking part",
-    "d3": "Describing a picture, planning together and Redemittel.",
+    "d3": "Describing a picture, role plays and Redemittel. Coming soon: Let's plan together.",
     "t4": "Feedback after every talk",
     "d4": "Students see their mistakes and can show the breakdown to their teacher.",
     "t5": "In their own language",
@@ -38,10 +38,8 @@
     "titleBold": "with your group?",
     "text": "Tell us how many students you have. We will agree on a promo code for the group and send a short guide for your students."
   },
-  "form": {
-    "school": "School or course",
-    "email": "Email",
-    "message": "How many students you have and their level",
-    "send": "Send"
+  "mail": {
+    "note": "Send us an email: the name of your school or course, how many students you have and their level. The developer replies personally.",
+    "button": "Email us"
   }
 }

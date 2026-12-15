@@ -8,8 +8,6 @@
     "storeIn": "Laden im",
     "appStore": "App Store",
     "googlePlay": "Google Play",
-    "qr": "QR-Code",
-    "qrTitle": "Oder richte die Handykamera darauf",
     "qrText": "Erstes Gespräch kostenlos · Erklärungen in 10 Sprachen"
   },
   "stats": {
@@ -17,7 +15,7 @@
     "t1": "ein Gespräch ohne Unterbrechung",
     "n2": "200+",
     "t2": "Situationen aus dem Alltag, von A1 bis C1",
-    "n3": "1000+",
+    "n3": "999",
     "t3": "Redemittel für Gespräch und Prüfung",
     "n4": "10",
     "t4": "Sprachen, in denen Thorsten erklärt"
@@ -55,7 +53,7 @@
     "eyebrow": "Üben",
     "titleLight": "Übe Gespräche",
     "titleBold": "aus dem Alltag",
-    "text": "Sechs Formate in einem Tab. Wähl, was du heute brauchst: frei sprechen oder den Arztbesuch proben.",
+    "text": "Sechs Formate in einem Tab, ein weiteres kommt bald. Wähl, was du heute brauchst: frei sprechen oder den Arztbesuch proben.",
     "c1t": "Rollenspiel",
     "c1d": "Jobcenter, Arzt, Wohnungssuche. Erst hier, dann in echt.",
     "c2t": "Bild beschreiben",
@@ -74,9 +72,9 @@
     "eyebrow": "Prüfungsvorbereitung",
     "titleLight": "Mündliche Prüfung",
     "titleBold": "ganz entspannt",
-    "text": "Bild beschreiben, gemeinsam planen und über 1000 Redemittel. Du übst genau das, was du in der Prüfung sagen musst.",
+    "text": "Bild beschreiben, Rollenspiele und 999 Redemittel, bald auch gemeinsam planen. Du übst genau das, was du in der Prüfung sagen musst.",
     "p1": "Bild beschreiben",
-    "p2": "Gemeinsam planen",
+    "p2": "Gemeinsam planen · bald",
     "p3": "Redemittel",
     "button": "Vorbereitung mit Eduvia"
   },
@@ -109,9 +107,8 @@
     "link": "Was der Fortschritt zeigt"
   },
   "founder": {
-    "photo": "Foto von Oleh",
     "eyebrow": "Wer dahintersteckt",
-    "quote": "Im Kurs sollte ich mehr sprechen, aber ich hatte niemanden zum Reden. Deshalb habe ich Eduvia gebaut: zuerst für mich, jetzt nutzen sie meine Mitschüler und Lehrkräfte.",
+    "quote": "Im Kurs sollte ich mehr sprechen, aber ich hatte niemanden zum Reden. Deshalb habe ich Eduvia gebaut, zuerst für mich selbst.",
     "name": "Oleh, Entwickler von Eduvia",
     "about": "lebt in Deutschland und bereitet sich selbst auf die Prüfung vor",
     "link": "Über das Projekt"
@@ -126,7 +123,7 @@
       "sub": "ohne Karte und ohne Frist",
       "f1": "Das erste Gespräch und seine Auswertung",
       "f2": "Wörterbuch und Karten",
-      "f3": "Redemittel",
+      "f3": "Redemittel, per Stimme bis zu 20 Antworten am Tag",
       "f4": "Fortschritt und Gesprächsverlauf",
       "button": "Download"
     },
@@ -137,7 +134,7 @@
       "per": "pro Jahr",
       "sub": "etwa {perMonth} pro Monat, {savePct} % günstiger",
       "f1": "Alle Gespräche mit Thorsten bis 50 Min.",
-      "f2": "Rollenspiel, Bild beschreiben, Gemeinsam planen",
+      "f2": "Rollenspiel, Bild beschreiben, Fehler ausmerzen, Gemeinsam planen (bald)",
       "f3": "Korrekturen und neue Wörter im Gespräch",
       "f4": "Thorsten baut deine Schwachstellen ein",
       "button": "Kostenlos testen"
@@ -154,17 +151,14 @@
     "renewNote": "Das Abo verlängert sich automatisch, bis du es im App Store oder bei Google Play kündigst."
   },
   "reviews": {
-    "eyebrow": "Bewertungen",
-    "titleLight": "Was die sagen,",
-    "titleBold": "die schon sprechen",
+    "eyebrow": "Vertrauen",
+    "titleLight": "Gut zu wissen",
+    "titleBold": "vor dem Download",
     "link": "Fragen und Antworten",
-    "quote": "[Zitat aus einer Bewertung. Zwei, drei Sätze in den Worten der Person.]",
-    "name": "[Name]",
-    "who": "[Niveau · wer das ist]",
     "t1t": "Keine Sprachaufnahmen",
-    "t1d": "Audio wird nur während des Gesprächs gebraucht.",
+    "t1d": "Wir speichern keine Aufnahmen, nur den Text des Gesprächs.",
     "t2t": "Keine Werbung",
-    "t2d": "Niemand verkauft deine Daten.",
+    "t2d": "Wir verkaufen deine Daten nicht.",
     "t3t": "Jederzeit kündbar",
     "t3d": "In den Einstellungen von App Store oder Google Play."
   }

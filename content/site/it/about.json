@@ -4,7 +4,6 @@
   "titleLight": "Eduvia l'ha creata uno studente",
   "titleBold": "non una multinazionale",
   "lead": "La sviluppa un solo programmatore, che studia tedesco in Germania e si prepara anche lui alla Prüfung.",
-  "photo": "Foto di Oleh",
   "story": {
     "eyebrow": "La storia",
     "title": "Mi dicevano di parlare di più. Non avevo nessuno con cui parlare.",
@@ -21,9 +20,11 @@
     "t2": "Settembre 2026",
     "d2": "Uscita su App Store.",
     "t3": "Ottobre 2026",
-    "d3": "Uscita su Google Play. Un modello proprio per trovare gli errori.",
-    "t4": "Dicembre 2026",
-    "d4": "Versione 2: nuovo design e formati di pratica."
+    "d3": "Uscita su Google Play.",
+    "t4": "Novembre 2026",
+    "d4": "Un modello proprio per trovare gli errori.",
+    "t5": "Dicembre 2026",
+    "d5": "Versione 2: nuovo design e formati di pratica."
   },
   "values": {
     "eyebrow": "Principi",
@@ -32,7 +33,7 @@
     "t1": "La voce non viene salvata",
     "d1": "Non salviamo registrazioni della tua voce, solo il testo della conversazione.",
     "t2": "Senza pubblicità",
-    "d2": "Eduvia vive di abbonamenti. Nessuno vende i tuoi dati.",
+    "d2": "Eduvia vive di abbonamenti. Non vendiamo i tuoi dati.",
     "t3": "Un prezzo onesto",
     "d3": "L'abbonamento costa quanto basta per poter parlare quasi senza limiti.",
     "t4": "Modello proprio di errori",
@@ -40,6 +41,6 @@
     "t5": "Nella tua lingua",
     "d5": "10 lingue, tra cui ucraino, inglese e turco.",
     "t6": "I feedback diventano funzioni",
-    "d6": "La versione 2 nasce dalle richieste di oltre 200 persone."
+    "d6": "La versione 2 nasce dai feedback e dalle richieste degli utenti."
   }
 }

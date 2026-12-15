@@ -79,5 +79,6 @@
     "errTitle": "Etwas ist schiefgelaufen",
     "errText": "Prüf deine Internetverbindung und versuch es noch einmal. Deinen Text haben wir im Formular gespeichert.",
     "errButton": "Noch einmal versuchen"
-  }
+  },
+  "soon": "Bald"
 }

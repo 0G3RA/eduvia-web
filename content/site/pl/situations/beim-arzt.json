@@ -36,9 +36,8 @@
     "button": "Przejdź w Eduvii"
   },
   "more": {
-    "h": "Inne sytuacje",
-    "r1": { "href": "#", "chip": "Sytuacje", "title": "Wizyta w Jobcenter: rozmowa krok po kroku" },
-    "r2": { "href": "#", "chip": "Sytuacje", "title": "Oglądanie mieszkania: pytania do wynajmującego" },
-    "r3": { "href": "../bild-beschreiben/", "chip": "Opis obrazka", "title": "Bild beschreiben: jak opisać zdjęcie w części ustnej" }
+    "h": "Czytaj dalej",
+    "r1": { "href": "../bild-beschreiben/", "chip": "Opis obrazka", "title": "Bild beschreiben: jak opisać zdjęcie w części ustnej" },
+    "r2": { "href": "../../compare/", "chip": "Porównanie", "title": "Eduvia czy zwykły czat z AI do mówienia po niemiecku" }
   }
 }

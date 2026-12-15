@@ -6,15 +6,6 @@
     "titleBold": "e alla Prüfung",
     "lead": "Brevi analisi dei compiti della prova orale e delle situazioni di vita reale. Per ognuna c'è la pratica in Eduvia."
   },
-  "filters": {
-    "all": "Tutte",
-    "bild": "Descrizione dell'immagine",
-    "plan": "Pianificazione",
-    "self": "Presentarsi",
-    "rede": "Redemittel",
-    "situations": "Situazioni",
-    "mistakes": "Errori"
-  },
   "cards": {
     "c1": {
       "href": "bild-beschreiben/",
@@ -23,27 +14,6 @@
       "title": "Bild beschreiben: come descrivere una foto",
       "text": "Da dove partire, quali frasi usare e come chiudere con la tua opinione."
     },
-    "c2": {
-      "href": "#",
-      "topic": "Pianificazione",
-      "level": "B1",
-      "title": "Gemeinsam etwas planen: come mettersi d'accordo con il partner",
-      "text": "Proposta, reazione, controproposta. Le frasi per ogni passo."
-    },
-    "c3": {
-      "href": "#",
-      "topic": "Presentarsi",
-      "level": "A2",
-      "title": "Come presentarsi in tedesco",
-      "text": "Nome, da dove vieni, lavoro, famiglia, progetti. Uno schema breve per la risposta."
-    },
-    "c4": {
-      "href": "#",
-      "topic": "Redemittel",
-      "level": "B1",
-      "title": "Redemittel per dire la tua opinione ed essere in disaccordo",
-      "text": "Frasi per la tua posizione, per l'accordo e per un disaccordo cortese."
-    },
     "c5": {
       "href": "beim-arzt/",
       "topic": "Situazioni",
@@ -51,31 +21,10 @@
       "title": "Dal medico: cosa dire e cosa chiedere",
       "text": "Sintomi, da quanto dura, farmaci e il prossimo Termin."
     },
-    "c6": {
-      "href": "#",
-      "topic": "Situazioni",
-      "level": "A2",
-      "title": "Appuntamento al Jobcenter: la conversazione passo per passo",
-      "text": "Come spiegare perché sei venuto e capire la risposta."
-    },
-    "c7": {
-      "href": "#",
-      "topic": "Errori",
-      "level": "A2",
-      "title": "Dativ dopo mit: perché qui si sbaglia più spesso",
-      "text": "La regola in una riga ed esempi dalle conversazioni."
-    },
-    "c8": {
-      "href": "#",
-      "topic": "Situazioni",
-      "level": "B1",
-      "title": "Visita di un appartamento: domande al padrone di casa",
-      "text": "Miete, Nebenkosten, Kaution. Cosa chiedere prima di firmare."
-    },
     "c9": {
       "href": "../compare/",
       "topic": "Confronto",
-      "title": "Eduvia o ChatGPT per il tedesco parlato",
+      "title": "Eduvia o una chat con l'IA per il tedesco parlato",
       "text": "Cosa sa fare ciascuno e a chi conviene cosa."
     }
   }

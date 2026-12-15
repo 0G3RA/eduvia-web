@@ -79,5 +79,6 @@
     "errTitle": "Coś poszło nie tak",
     "errText": "Sprawdź internet i spróbuj jeszcze raz. Treść wiadomości została w formularzu.",
     "errButton": "Spróbuj ponownie"
-  }
+  },
+  "soon": "Wkrótce"
 }

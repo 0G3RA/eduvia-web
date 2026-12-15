@@ -4,7 +4,6 @@
   "titleLight": "Eduvia e bëri një nxënës",
   "titleBold": "jo një korporatë",
   "lead": "E shkruan një zhvillues i vetëm, që mëson vetë gjermanisht në Gjermani dhe përgatitet vetë për Prüfung.",
-  "photo": "Foto e Olegut",
   "story": {
     "eyebrow": "Historia",
     "title": "Më thoshin të flisja më shumë. Nuk kisha me kë të flisja.",
@@ -21,9 +20,11 @@
     "t2": "Shtator 2026",
     "d2": "Publikimi në App Store.",
     "t3": "Tetor 2026",
-    "d3": "Publikimi në Google Play. Modeli ynë për gjetjen e gabimeve.",
-    "t4": "Dhjetor 2026",
-    "d4": "Versioni 2: dizajn i ri dhe formate praktike."
+    "d3": "Publikimi në Google Play.",
+    "t4": "Nëntor 2026",
+    "d4": "Modeli ynë për gjetjen e gabimeve.",
+    "t5": "Dhjetor 2026",
+    "d5": "Versioni 2: dizajn i ri dhe formate praktike."
   },
   "values": {
     "eyebrow": "Parimet",
@@ -32,7 +33,7 @@
     "t1": "Zëri nuk ruhet",
     "d1": "Nuk ruajmë regjistrime të zërit tënd, vetëm tekstin e bisedës.",
     "t2": "Pa reklama",
-    "d2": "Eduvia jeton nga abonimet. Askush nuk i shet të dhënat e tua.",
+    "d2": "Eduvia jeton nga abonimet. Nuk i shesim të dhënat e tua.",
     "t3": "Çmim i ndershëm",
     "d3": "Abonimi kushton aq sa duhet që të flasësh pothuajse pa kufizime.",
     "t4": "Modeli ynë i gabimeve",
@@ -40,6 +41,6 @@
     "t5": "Në gjuhën tënde",
     "d5": "10 gjuhë, mes tyre ukrainisht, anglisht dhe turqisht.",
     "t6": "Komentet bëhen funksione",
-    "d6": "Versioni 2 u ndërtua nga kërkesat e mbi 200 njerëzve."
+    "d6": "Versioni 2 u ndërtua nga komentet dhe kërkesat e përdoruesve."
   }
 }

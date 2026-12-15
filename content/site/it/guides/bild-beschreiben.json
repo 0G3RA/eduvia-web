@@ -39,8 +39,7 @@
   },
   "more": {
     "h": "Continua a leggere",
-    "r1": { "href": "#", "chip": "Pianificazione", "title": "Gemeinsam etwas planen: come mettersi d'accordo con il partner" },
-    "r2": { "href": "#", "chip": "Redemittel", "title": "Redemittel per dire la tua opinione ed essere in disaccordo" },
-    "r3": { "href": "../beim-arzt/", "chip": "Situazioni", "title": "Dal medico: cosa dire e cosa chiedere" }
+    "r1": { "href": "../beim-arzt/", "chip": "Situazioni", "title": "Dal medico: cosa dire e cosa chiedere" },
+    "r2": { "href": "../../compare/", "chip": "Confronto", "title": "Eduvia o una chat con l'IA per il tedesco parlato" }
   }
 }

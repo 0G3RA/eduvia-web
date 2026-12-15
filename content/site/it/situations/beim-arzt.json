@@ -36,9 +36,8 @@
     "button": "Provala in Eduvia"
   },
   "more": {
-    "h": "Altre situazioni",
-    "r1": { "href": "#", "chip": "Situazioni", "title": "Appuntamento al Jobcenter: la conversazione passo per passo" },
-    "r2": { "href": "#", "chip": "Situazioni", "title": "Visita di un appartamento: domande al padrone di casa" },
-    "r3": { "href": "../bild-beschreiben/", "chip": "Descrizione dell'immagine", "title": "Bild beschreiben: come descrivere una foto" }
+    "h": "Continua a leggere",
+    "r1": { "href": "../bild-beschreiben/", "chip": "Descrizione dell'immagine", "title": "Bild beschreiben: come descrivere una foto" },
+    "r2": { "href": "../../compare/", "chip": "Confronto", "title": "Eduvia o una chat con l'IA per il tedesco parlato" }
   }
 }
