@@ -91,6 +91,14 @@
     else if (!e.shiftKey && (document.activeElement === last || !menu.contains(document.activeElement))) { e.preventDefault(); first.focus(); }
   });
 
+  // ---- body colour behind the page (base.css): hero colour at the top, page colour below it ----
+  var hero = document.querySelector(".hero");
+  if (hero && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) {
+      document.body.classList.toggle("past-hero", !es[es.length - 1].isIntersecting);
+    }).observe(hero);
+  }
+
   // ---- store campaign label (ported 1:1 from assets/site.js; Privacy Policy Section 3.9) ----
   // Store campaign attribution. The App Store counts installs per `ct` (App Store Connect →
   // App Analytics → Campaigns, provider token pt), Google Play per the `referrer` utm_campaign.

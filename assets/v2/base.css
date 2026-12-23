@@ -25,7 +25,8 @@ svg{flex:none}
 .skip:focus{top:12px}
 
 /* S24: page wrapper */
-.page{width:100%;position:relative;overflow:hidden;background:var(--bg)}
+/* clip, not hidden: hidden makes a scroll container that focus or an anchor can scroll inside */
+.page{width:100%;min-height:100vh;position:relative;overflow:hidden;overflow:clip;background:var(--bg)}
 
 /* Wordmark: the board's CSS mask over #0E0D12 */
 .eduWord{display:block;background:var(--ink);-webkit-mask:url(img/wordmark-mask.png) left center/contain no-repeat;mask:url(img/wordmark-mask.png) left center/contain no-repeat}
@@ -34,7 +35,18 @@ svg{flex:none}
 /* S20: section container */
 .sec{max-width:var(--container);margin:0 auto;padding:80px 40px 0;box-sizing:border-box}
 /* hero section with one of the six 165deg gradients (S91, S111 ...) */
-.hero{position:relative;overflow:hidden}
+.hero{position:relative;overflow:hidden;overflow:clip}
+/* Phones and tablets: iOS paints the status bar strip and the pull-down area with the body colour.
+   At the top of the page it takes the hero's top colour, below the hero (site.js adds .past-hero)
+   it is the page background again. */
+@media (max-width:1099px){
+  body:not(.past-hero):has(.hero.g-lilac){background:#F4DCF9}
+  body:not(.past-hero):has(.hero.g-peach){background:#F9E2D8}
+  body:not(.past-hero):has(.hero.g-sand){background:#FDECD7}
+  body:not(.past-hero):has(.hero.g-sky){background:#D6ECFA}
+  body:not(.past-hero):has(.hero.g-mint){background:#D1F2E6}
+  body:not(.past-hero):has(.hero.g-green){background:#DAF4E1}
+}
 .g-lilac{background:var(--g-lilac)}
 .g-peach{background:var(--g-peach)}
 .g-sand{background:var(--g-sand)}
@@ -171,6 +183,11 @@ html.menu-open{overflow:hidden}
 .ftr-h{font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
 .ftr-btn{padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .ftr-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line-3);font-size:14px;color:var(--muted)}
+/* Below the desktop row the columns sit on a fixed grid: free wrapping put them at random spots. */
+@media (max-width:1099px){
+  .ftr-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+  .ftr-brand{grid-column:1/-1;max-width:420px}
+}
 .ftr-tm{margin:14px 0 0;font-size:12px;line-height:1.5;color:var(--muted)}
 /* cookies.js sets --ck-h while the banner is open, so the footer links stay reachable under it */
 .ck-open .ftr{padding-bottom:calc(40px + var(--ck-h,0px) + 28px)}
@@ -235,7 +252,9 @@ html.menu-open{overflow:hidden}
   .cta-btns{align-self:stretch}
   .cta-btns a{flex:1 1 0;min-width:0;max-width:200px;padding:0 16px;font-size:16.5px;white-space:nowrap}
   .ftr{padding:48px 20px 32px}
-  .ftr-top{gap:28px}
+  .ftr-top{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
+  .ftr-col:last-child{grid-column:1/-1}
+  .ftr-col a{overflow-wrap:anywhere;hyphens:auto}
   .ck-open .ftr{padding-bottom:calc(32px + var(--ck-h,0px) + 12px)}
   .ck{left:12px;right:12px;bottom:12px;width:auto;max-width:none;padding:22px;border-radius:var(--r-30)}
   .ck-t h2{font-size:19px}

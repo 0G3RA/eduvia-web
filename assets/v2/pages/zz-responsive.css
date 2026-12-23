@@ -1,0 +1,42 @@
+/* Fixes between the 390 and 1440 boards, for several pages at once. Loaded last (file order). */
+
+/* rows "label | value": the label keeps its line, the value takes the rest */
+.pg-main .mn-li-n,.pg-talk .tk-li-n,.pg-practice .pc-li-n,.v2 .pp-li>.pp-k{flex:0 0 auto;max-width:62%}
+.pg-main .mn-li-v,.pg-talk .tk-li-v,.pg-practice .pc-li-v,.v2 .pp-li>.pp-v{flex:1 1 0;min-width:0;text-align:right}
+.pg-main .mn-li,.pg-talk .tk-li,.pg-practice .pc-li,.v2 .pp-li{padding:10px 0;box-sizing:border-box}
+.pg-main .mn-num{white-space:nowrap}
+.pg-main .mn-price-v,.pg-pricing .pr-price,.pg-main .mn-price-per,.pg-pricing .pr-per{white-space:nowrap}
+
+/* tablets */
+@media (min-width:768px) and (max-width:1099px){
+  /* the phones stand under the hero text: centre them, the tilted one was cut at the left edge */
+  .v2 .phpair{flex:0 0 560px;margin-left:auto;margin-right:auto}
+  .pg-main .mn-stat{padding:0 18px}
+  .pg-main .mn-num{font-size:36px;letter-spacing:-1.5px}
+  .pg-main .mn-steps{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .pg-main .mn-step{grid-column:span 2}
+  .pg-main .mn-step:nth-child(n+4){grid-column:span 3}
+  /* prices: the annual plan on its own row, the other two below it */
+  .pg-main .mn-prices,.pg-pricing .pr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pg-main .mn-price--pro,.pg-pricing .pr-card--pro{grid-column:1/-1;order:-1}
+  .pg-main .mn-price-l,.pg-pricing .pr-list{margin-bottom:28px}
+  .pg-main .mn-exam-ph{flex:0 0 500px;margin-left:auto;margin-right:auto}
+  /* media card and its text stack like on the phone */
+  .pg-main .mn-media,.pg-talk .tk-media,.pg-practice .pc-media,.pg-main .mn-text,.pg-talk .tk-text,.pg-practice .pc-text{flex:1 1 100%}
+  .pg-main .mn-text--r,.pg-talk .tk-text--r,.pg-practice .pc-text--r{padding:28px 0 0}
+  .pg-main .mn-text--l,.pg-talk .tk-text--l,.pg-practice .pc-text--l{padding:0 0 28px}
+  .v2 .mn-list,.v2 .tk-list,.v2 .pc-list,.v2 .pp-list{max-width:none}
+}
+@media (min-width:768px) and (max-width:1019px){
+  /* two practice cards in a row leave the third alone: give it the whole row */
+  .pg-main .mn-pgrid>:last-child:nth-child(odd){grid-column:1/-1}
+}
+
+/* small phones (320-360) */
+@media (max-width:359px){
+  .ck-btns .btn-p52{padding-left:10px;padding-right:10px;font-size:13.5px}
+  .pg-main .mn-stat,.pg-main .mn-stat:first-child{padding:0 14px}
+  .pg-main .mn-stat-t,.pg-main .mn-li-v,.pg-talk .tk-li-v{overflow-wrap:anywhere;hyphens:auto}
+}
+@media (max-width:389px){.ftr-top{column-gap:12px}.ftr-col{font-size:14px}}
+.pg-legal h2{overflow-wrap:anywhere;hyphens:auto}
