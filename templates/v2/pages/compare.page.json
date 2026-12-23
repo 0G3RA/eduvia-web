@@ -3,5 +3,6 @@
   "title": "{{page.hero.titleLight}} {{page.hero.titleBold}} · Eduvia",
   "description": "{{page.hero.lead}}",
   "cta": true,
-  "noindex": true
+  "noindex": true,
+  "dev": true
 }

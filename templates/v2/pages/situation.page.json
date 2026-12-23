@@ -4,5 +4,6 @@
   "title": "{{page.title}} · Eduvia",
   "description": "{{page.lead}}",
   "cta": true,
-  "noindex": true
+  "noindex": true,
+  "dev": true
 }
