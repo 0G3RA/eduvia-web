@@ -1,0 +1,45 @@
+{
+  "sample": true,
+  "back": "Ratgeber",
+  "chips": { "c1": "Bild beschreiben", "c2": "B1" },
+  "title": "Bild beschreiben: So gelingt die Fotobeschreibung",
+  "lead": "Ein Foto zu beschreiben ist leichter, als es scheint, wenn du weißt, womit du anfängst und womit du aufhörst.",
+  "parts": {
+    "h": "Woraus die Antwort besteht",
+    "text": "Eine gute Beschreibung hat drei Teile. Zuerst sagst du, was allgemein auf dem Foto ist. Dann beschreibst du Details: wer wo steht und was macht. Am Ende sagst du deine Meinung oder erzählst von deiner Erfahrung.",
+    "s1": { "title": "Das Gesamtbild", "text": "Wo ist das und was passiert?" },
+    "s2": { "title": "Details", "text": "Menschen, Gegenstände, Handlungen." },
+    "s3": { "title": "Deine Meinung", "text": "Eine Vermutung oder deine Erfahrung." }
+  },
+  "phrases": {
+    "h": "Wendungen für den Anfang",
+    "p1": { "de": "Auf dem Foto sehe ich …", "uk": "für den Einstieg: das Foto allgemein" },
+    "p2": { "de": "Im Vordergrund steht …", "uk": "was ganz vorne ist" },
+    "p3": { "de": "Im Hintergrund sieht man …", "uk": "was weiter hinten ist" },
+    "p4": { "de": "Links / rechts ist …", "uk": "wo etwas auf dem Foto ist" },
+    "p5": { "de": "Ich vermute, dass …", "uk": "eine Vermutung äußern" },
+    "p6": { "de": "Das Foto erinnert mich an …", "uk": "die eigene Erfahrung erzählen" }
+  },
+  "example": {
+    "h": "Beispiel für eine Beschreibung",
+    "de": "Auf dem Foto sehe ich einen Supermarkt. Im Vordergrund steht eine Kundin an der Kasse. Der Kassierer sitzt links und scannt die Waren. Auf dem Förderband liegen Brot, Milch und Äpfel. Ich vermute, dass die Frau für ihre Familie einkauft. Ich gehe auch meistens am Samstag einkaufen.",
+    "uk": "So ist es aufgebaut: zuerst das Gesamtbild (ein Supermarkt), dann Details (die Kundin, der Kassierer, die Waren), am Ende eine Vermutung und die eigene Erfahrung."
+  },
+  "mistakes": {
+    "h": "Wo die meisten Fehler passieren",
+    "m1": "Man zählt Gegenstände als einzelne Wörter auf, statt ganze Sätze zu sagen.",
+    "m2": "Man vergisst den dritten Teil: die eigene Meinung oder Erfahrung.",
+    "m3": "Man verwechselt den Fall: Richtig ist <span lang=\"de\"><b>auf dem</b> Foto</span> und <span lang=\"de\"><b>im</b> Vordergrund</span>, denn hier steht Dativ."
+  },
+  "practice": {
+    "eyebrow": "Üben in Eduvia",
+    "title": "Beschreib dieses Foto laut",
+    "text": "Im Format „Bild beschreiben“ tippst du auf Gegenstände, siehst die Wörter und beschreibst Thorsten das Foto. Fehler korrigiert er sofort.",
+    "button": "In Eduvia üben"
+  },
+  "more": {
+    "h": "Weiterlesen",
+    "r1": { "href": "../beim-arzt/", "chip": "Situationen", "title": "Beim Arzt: Was du sagst und was du fragst" },
+    "r2": { "href": "../../compare/", "chip": "Vergleich", "title": "Eduvia oder normaler KI-Chat für gesprochenes Deutsch" }
+  }
+}

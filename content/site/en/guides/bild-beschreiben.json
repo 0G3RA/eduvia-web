@@ -1,0 +1,45 @@
+{
+  "sample": true,
+  "back": "Guides",
+  "chips": { "c1": "Describing a picture", "c2": "B1" },
+  "title": "Bild beschreiben: describing a photo in the exam",
+  "lead": "Describing a photo is easier than it seems if you know how to start and how to finish.",
+  "parts": {
+    "h": "What an answer is made of",
+    "text": "A good description has three parts. First you say what the photo shows overall. Then you describe the details: who is standing where and what they are doing. At the end you add your own opinion or experience.",
+    "s1": { "title": "The big picture", "text": "Where it is and what is happening." },
+    "s2": { "title": "Details", "text": "People, objects, actions." },
+    "s3": { "title": "Your opinion", "text": "A guess or your own experience." }
+  },
+  "phrases": {
+    "h": "Handy phrases to start with",
+    "p1": { "de": "Auf dem Foto sehe ich …", "uk": "In the photo I see …" },
+    "p2": { "de": "Im Vordergrund steht …", "uk": "In the foreground there is …" },
+    "p3": { "de": "Im Hintergrund sieht man …", "uk": "In the background you can see …" },
+    "p4": { "de": "Links / rechts ist …", "uk": "On the left / right there is …" },
+    "p5": { "de": "Ich vermute, dass …", "uk": "I guess that …" },
+    "p6": { "de": "Das Foto erinnert mich an …", "uk": "The photo reminds me of …" }
+  },
+  "example": {
+    "h": "Sample description",
+    "de": "Auf dem Foto sehe ich einen Supermarkt. Im Vordergrund steht eine Kundin an der Kasse. Der Kassierer sitzt links und scannt die Waren. Auf dem Förderband liegen Brot, Milch und Äpfel. Ich vermute, dass die Frau für ihre Familie einkauft. Ich gehe auch meistens am Samstag einkaufen.",
+    "uk": "In the photo I see a supermarket. In the foreground a customer is standing at the checkout. The cashier sits on the left and scans the goods. Bread, milk and apples are on the conveyor belt. I guess the woman is shopping for her family. I usually go shopping on Saturday too."
+  },
+  "mistakes": {
+    "h": "Where people slip most often",
+    "m1": "They list objects as single words instead of sentences.",
+    "m2": "They forget the third part: their own opinion or experience.",
+    "m3": "They mix up the case: it's <span lang=\"de\"><b>auf dem</b> Foto</span> and <span lang=\"de\"><b>im</b> Vordergrund</span>, because this is Dativ."
+  },
+  "practice": {
+    "eyebrow": "Practice in Eduvia",
+    "title": "Describe this photo out loud",
+    "text": "In “Describe a picture” you tap objects, see the words and describe the photo to Thorsten. He corrects your mistakes right away.",
+    "button": "Practice in Eduvia"
+  },
+  "more": {
+    "h": "Read next",
+    "r1": { "href": "../beim-arzt/", "chip": "Situations", "title": "At the doctor: what to say and what to ask" },
+    "r2": { "href": "../../compare/", "chip": "Comparison", "title": "Eduvia or a regular AI chat for spoken German" }
+  }
+}

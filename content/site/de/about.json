@@ -1,0 +1,46 @@
+{
+  "metaTitle": "Über das Projekt · Eduvia",
+  "eyebrow": "Über das Projekt",
+  "titleLight": "Gebaut von einem Lerner,",
+  "titleBold": "nicht vom Konzern",
+  "lead": "Ein einzelner Entwickler schreibt die App. Er lernt selbst Deutsch in Deutschland und bereitet sich selbst auf die Prüfung vor.",
+  "story": {
+    "eyebrow": "Geschichte",
+    "title": "Ich sollte mehr sprechen. Aber mit wem?",
+    "p1": "Ich bin Oleh, ein Entwickler aus der Ukraine, und lebe in Deutschland. Im Integrationskurs sagte die Lehrerin immer wieder: Übt das Sprechen. Aber ich hatte niemanden zum Üben.",
+    "p2": "Also habe ich mir einen Gesprächspartner gebaut. Ich habe ihn meinen Mitschülern und Lehrkräften gezeigt, und sie fragten, wann man das herunterladen kann. So entstand Eduvia.",
+    "link": "Entwicklungstagebuch auf Threads"
+  },
+  "path": {
+    "eyebrow": "Der Weg",
+    "titleLight": "Von der Idee",
+    "titleBold": "zur Version 2",
+    "t1": "Juli 2026",
+    "d1": "Start der Entwicklung. Die ersten Gespräche mit Thorsten.",
+    "t2": "September 2026",
+    "d2": "Veröffentlichung im App Store.",
+    "t3": "Oktober 2026",
+    "d3": "Veröffentlichung bei Google Play.",
+    "t4": "November 2026",
+    "d4": "Ein eigenes Modell, das Fehler findet.",
+    "t5": "Dezember 2026",
+    "d5": "Version 2: neues Design und neue Formate zum Üben."
+  },
+  "values": {
+    "eyebrow": "Grundsätze",
+    "titleLight": "Wie wir mit dir",
+    "titleBold": "und deinen Daten umgehen",
+    "t1": "Keine Sprachaufnahmen",
+    "d1": "Wir speichern keine Aufnahmen deiner Stimme, nur den Text des Gesprächs.",
+    "t2": "Keine Werbung",
+    "d2": "Eduvia lebt von Abos. Wir verkaufen deine Daten nicht.",
+    "t3": "Ein fairer Preis",
+    "d3": "Das Abo kostet genau so viel, dass du fast ohne Grenzen sprechen kannst.",
+    "t4": "Ein eigenes Fehlermodell",
+    "d4": "Es ist speziell auf Deutsch trainiert und bemerkt deshalb, was allgemeine Chats übersehen.",
+    "t5": "In deiner Sprache erklärt",
+    "d5": "10 Sprachen, darunter Ukrainisch, Englisch und Türkisch.",
+    "t6": "Wünsche werden Funktionen",
+    "d6": "Version 2 entstand aus Rückmeldungen und Wünschen von Nutzern."
+  }
+}

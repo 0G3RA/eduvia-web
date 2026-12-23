@@ -1,0 +1,88 @@
+{
+  "metaTitle": "Pratik · Eduvia",
+  "hero": {
+    "eyebrow": "Pratik",
+    "titleLight": "Gerçek hayattan",
+    "titleBold": "sohbetleri çalış",
+    "lead": "Tek sekmede altı format, yakında bir tane daha. Bugün neye ihtiyacın varsa onu seç: serbestçe konuşmak, doktor ziyaretini prova etmek ya da hazır ifadeler öğrenmek.",
+    "button": "Eduvia'yı indir",
+    "note": "İlk sohbet ücretsiz"
+  },
+  "formats": {
+    "eyebrow": "Formatlar",
+    "titleLight": "Konuşma",
+    "titleBold": "ve öğrenme",
+    "text": "Önce Thorsten ile konuştuğun formatlar gelir. Sonra sohbet için ifade hazırladığın formatlar.",
+    "c1t": "Serbest sohbet",
+    "c1d": "Plansız ve süresiz, istediğin konuda.",
+    "c2t": "Rol oyunu",
+    "c2d": "Hayattan durumlar: Jobcenter, doktor, kira.",
+    "c3t": "Hataları ayıklama",
+    "c3d": "Thorsten ile hataların üzerine kurulu bir sohbet.",
+    "c4t": "Resmi anlat",
+    "c4d": "Fotoğrafta ne gördüğünü anlatırsın.",
+    "c5t": "Hızlı sorular",
+    "c5d": "Açılmak için kısa bir ısınma.",
+    "c6t": "Redemittel",
+    "c6d": "Sohbet ve Prüfung için hazır ifadeler.",
+    "c7t": "Birlikte planlayalım",
+    "c7d": "Thorsten ile cümle cümle anlaşırsın."
+  },
+  "free": {
+    "eyebrow": "Serbest sohbet",
+    "titleLight": "Hafta sonu, iş",
+    "titleBold": "ya da haberler",
+    "text": "Sen konuşmaya başlarsın, Thorsten konuyu yakalar. İnsanlar en çok zamanı burada geçirir.",
+    "link": "Sohbet hakkında her şey"
+  },
+  "role": {
+    "eyebrow": "Rol oyunu",
+    "titleLight": "Önce burada,",
+    "titleBold": "sonra gerçekte",
+    "text": "Jobcenter'dan randevu, ev görme, komşuyla sohbet. Her durumun adımları ve hedefi var, denemeden sonra da puanını görürsün.",
+    "r1n": "Konular",
+    "r1v": "konut, iş, sağlık, resmi daireler",
+    "r2n": "Adımlar",
+    "r2v": "daha ne söylemen gerektiği görünür",
+    "r3n": "Denemeler",
+    "r3v": "yeniden yapıp karşılaştırabilirsin"
+  },
+  "plan": {
+    "eyebrow": "Birlikte planlayalım",
+    "titleLight": "Önerirsin, sorarsın,",
+    "titleBold": "anlaşırsın",
+    "text": "Thorsten ile bir kutlama ya da gezi planlarsınız. Soru, öneri, karşılığında bir fikir: tıpkı Prüfung'da olduğu gibi.",
+    "r1n": "Seviyeler",
+    "r1v": "A2, B1 ve B2",
+    "r2n": "Sohbetten önce",
+    "r2v": "durum, hedef ve faydalı ifadeler"
+  },
+  "bild": {
+    "eyebrow": "Resmi anlat",
+    "titleLight": "Kelimeyi bilmiyor musun?",
+    "titleBold": "Fotoğrafa dokun",
+    "text": "Gündelik durumlardan fotoğraflar: kasa, tren istasyonu, mutfak. Bir nesneye dokunursun ve kelimeyi artikeliyle görürsün. Sonra her şeyi Thorsten'e anlatırsın.",
+    "r1n": "Fotoğraftaki noktalar",
+    "r1v": "kelime, artikel, çoğul",
+    "r2n": "Sohbet",
+    "r2v": "Thorsten sorar, sen anlatırsın"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "999",
+    "titleBold": "Redemittel",
+    "text": "İfadeler porsiyon porsiyon gelir. Dinlersin, tekrarlarsın ve hemen kısa bir sohbette kullanırsın. Eski ifadeler tekrara geri döner.",
+    "r1n": "Konular",
+    "r1v": "fotoğraf anlatma, görüş, öneri, onay",
+    "r2n": "Çalışma",
+    "r2v": "konuşmaya odaklı",
+    "r3n": "İfadelerim",
+    "r3v": "sana lazım olanları kaydet"
+  },
+  "warm": {
+    "eyebrow": "Hızlı sorular",
+    "titleLight": "Birkaç dakikalık",
+    "titleBold": "ısınma",
+    "text": "Thorsten art arda kısa sorular sorar, sen yüksek sesle cevap verirsin. Uzun bir sohbetten önce açılmak için ideal."
+  }
+}

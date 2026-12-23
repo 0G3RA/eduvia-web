@@ -1,0 +1,165 @@
+{
+  "metaTitle": "Eduvia: sesli Almanca eğitmeni",
+  "hero": {
+    "eyebrow": "Konuşma Almancası · A1–C1",
+    "titleLight": "Almanca konuşmaya",
+    "titleBold": "bugün başla",
+    "lead": "İstediğin her konuda Thorsten ile yüksek sesle konuşursun. Hatalarını sohbetin içinde hemen düzeltir, yeni kelimeler de kendiliğinden sözlüğüne eklenir.",
+    "storeIn": "Hemen indir",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "qrText": "İlk sohbet ücretsiz · açıklamalar 10 dilde"
+  },
+  "stats": {
+    "n1": "50 dk",
+    "t1": "durmadan tek sohbet",
+    "n2": "200+",
+    "t2": "A1'den C1'e hayattan durum",
+    "n3": "999",
+    "t3": "sohbet ve Prüfung için Redemittel",
+    "n4": "10",
+    "t4": "Thorsten'in açıklama yaptığı dil"
+  },
+  "cycle": {
+    "eyebrow": "Nasıl çalışır",
+    "title": "Her sohbet bir sonrakini daha iyi yapar",
+    "s1t": "Konuşursun",
+    "s1d": "Yüksek sesle, telefondaymış gibi. Her konuda ya da bir senaryoyla.",
+    "s2t": "Hatayı hemen görürsün",
+    "s2d": "Thorsten doğrusunu gösterir ve kuralı kısaca açıklar.",
+    "s3t": "Analizini alırsın",
+    "s3d": "Sohbetten sonra: puanlar, tüm hatalar ve daha iyi ifadeler.",
+    "s4t": "Kelimeler sözlüğe girer",
+    "s4d": "Sohbetteki yeni kelimeler formları ve örneğiyle kartlarda.",
+    "s5t": "Zayıf yanın geri gelir",
+    "s5d": "Thorsten bir sonraki sohbete hata yaptığın konuları yerleştirir."
+  },
+  "talk": {
+    "eyebrow": "Thorsten ile sohbet",
+    "titleLight": "Hata mı?",
+    "titleBold": "Hemen düzeltiriz",
+    "text": "Thorsten sohbetin bitmesini beklemez. Neyi yanlış söylediğini, doğrusunu ve kuralı tek satırda görürsün. Sonra konuşmaya devam edersin.",
+    "r1n": "Hızlı düzeltme",
+    "r1v": "hata, doğrusu, kural",
+    "r2n": "Daha doğal duyulur",
+    "r2v": "Almanların söyleyeceği gibi",
+    "r3n": "Yeni kelime",
+    "r3v": "dokun, sözlüğüne girsin",
+    "r4n": "Çeviri ve ipucu",
+    "r4v": "ne diyeceğini bilmediğinde",
+    "link": "Sohbet hakkında her şey"
+  },
+  "practice": {
+    "eyebrow": "Pratik",
+    "titleLight": "Gerçek hayattan",
+    "titleBold": "sohbetleri çalış",
+    "text": "Tek sekmede altı format, yakında bir tane daha. Bugün neye ihtiyacın varsa onu seç: serbestçe konuşmak ya da doktor ziyaretini prova etmek.",
+    "c1t": "Rol oyunu",
+    "c1d": "Jobcenter, doktor, ev kiralama. Önce burada, sonra gerçekte.",
+    "c2t": "Resmi anlat",
+    "c2d": "Kelimeyi bilmiyor musun? Fotoğrafa dokun, söylesin.",
+    "c3t": "Birlikte planlayalım",
+    "c3d": "Önerirsin, sorarsın, anlaşırsın. Cümle cümle.",
+    "f1t": "Serbest sohbet",
+    "f1d": "Hafta sonu, iş ya da haberler hakkında. Plansız ve süresiz.",
+    "f2t": "Hızlı sorular",
+    "f2d": "Açılmak için birkaç dakikalık kısa bir ısınma.",
+    "f3t": "Redemittel",
+    "f3d": "Porsiyon porsiyon hazır ifadeler: dinlersin, tekrarlarsın, sohbette kullanırsın.",
+    "link": "Tüm pratik formatları"
+  },
+  "exam": {
+    "eyebrow": "Prüfung hazırlığı",
+    "titleLight": "Sözlü bölüm",
+    "titleBold": "sürprizsiz",
+    "text": "Resim anlatma, rol oyunları ve 999 Redemittel; yakında birlikte planlama da geliyor. Sınavda tam olarak söylemen gerekeni çalışırsın.",
+    "p1": "Resim anlatma",
+    "p2": "Birlikte planlayalım · yakında",
+    "p3": "Redemittel",
+    "button": "Eduvia ile nasıl hazırlanılır"
+  },
+  "recap": {
+    "eyebrow": "Analiz",
+    "titleLight": "Sohbetten sonra",
+    "titleBold": "tam analiz",
+    "text": "Dört puanla nasıl duyulduğun, açıklamasıyla her hata ve yeni kelimeler."
+  },
+  "words": {
+    "eyebrow": "Kelimeler",
+    "titleLight": "Sohbetten kelimeleri",
+    "titleBold": "dokunarak ekle",
+    "text": "Her kelime artikeli, formları ve geçtiği cümleyle. Sonra planlı tekrar.",
+    "link": "Sözlük nasıl çalışır"
+  },
+  "progress": {
+    "eyebrow": "İlerleme ve günlük plan",
+    "titleLight": "İlerlemeni",
+    "titleBold": "her hafta gör",
+    "text": "Seviye testlerden değil, sohbetlerden yükselir. Ana sayfada her gün kısa bir plan seni bekler: kelimeler, ısınma, ifadeler ve sohbet.",
+    "m1t": "A1'den C1'e seviye",
+    "m1d": "ve bir sonrakine ne kadar kaldığı",
+    "m2t": "Nasıl duyuluyorsun",
+    "m2d": "dilbilgisi, kelime, akıcılık, anlama",
+    "m3t": "Kurallara göre hatalar",
+    "m3d": "neyin kaybolduğu, neyin tekrarlandığı görünür",
+    "m4t": "Gün serisi",
+    "m4d": "ve şimdiye kadar kaç saat konuştuğun",
+    "link": "İlerleme ne gösterir"
+  },
+  "founder": {
+    "eyebrow": "Kim yapıyor",
+    "quote": "Kursta bana daha çok konuşmamı söylüyorlardı ama konuşacak kimse yoktu. Bu yüzden Eduvia'yı yaptım, önce kendim için.",
+    "name": "Oleh, Eduvia geliştiricisi",
+    "about": "Almanya'da yaşıyor ve kendisi de Prüfung'a hazırlanıyor",
+    "link": "Proje hakkında"
+  },
+  "pricing": {
+    "eyebrow": "Fiyatlar",
+    "title": "Ücretsiz başla",
+    "text": "Thorsten ile ilk sohbet ve sonrasındaki analiz ücretsiz. Sonra Eduvia Pro'ya ihtiyacın olup olmadığına sen karar verirsin.",
+    "free": {
+      "name": "Ücretsiz",
+      "price": "0 €",
+      "sub": "kart yok, süre sınırı yok",
+      "f1": "İlk sohbet ve analizi",
+      "f2": "Sözlük ve kartlar",
+      "f3": "Redemittel, günde 20 sesli cevaba kadar",
+      "f4": "İlerleme ve sohbet geçmişi",
+      "button": "İndir"
+    },
+    "annual": {
+      "name": "Yıllık Pro",
+      "badge": "{trialDays} gün ücretsiz",
+      "price": "{annualTotal}",
+      "per": "yıllık",
+      "sub": "aylık yaklaşık {perMonth}, %{savePct} daha avantajlı",
+      "f1": "Thorsten ile 50 dakikaya kadar tüm sohbetler",
+      "f2": "Rol oyunu, Resmi anlat, Hataları ayıklama, Birlikte planlayalım (yakında)",
+      "f3": "Sohbet sırasında düzeltmeler ve yeni kelimeler",
+      "f4": "Thorsten zayıf yanlarını sohbete yerleştirir",
+      "button": "Ücretsiz dene"
+    },
+    "monthly": {
+      "name": "Aylık Pro",
+      "price": "{monthly}",
+      "per": "aylık",
+      "sub": "istediğin zaman iptal edebilirsin",
+      "f1": "Yıllık Pro'daki her şey",
+      "f2": "Deneme süresi yok",
+      "button": "Planları karşılaştır"
+    },
+    "renewNote": "Abonelik, App Store veya Google Play'den iptal edilene kadar otomatik olarak yenilenir."
+  },
+  "reviews": {
+    "eyebrow": "Güven",
+    "titleLight": "İndirmeden önce",
+    "titleBold": "bilmen gerekenler",
+    "link": "Sorular ve cevaplar",
+    "t1t": "Ses kaydedilmez",
+    "t1d": "Kayıt saklamayız, yalnızca sohbetin metnini.",
+    "t2t": "Reklam yok",
+    "t2d": "Verilerini satmayız.",
+    "t3t": "İstediğin zaman iptal",
+    "t3d": "App Store veya Google Play ayarlarından."
+  }
+}

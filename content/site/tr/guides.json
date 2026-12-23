@@ -1,0 +1,31 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Rehberler",
+    "titleLight": "Sohbet ve Prüfung",
+    "titleBold": "rehberleri",
+    "lead": "Sözlü bölümün görevleri ve hayattan durumlar için kısa analizler. Her birinin Eduvia'da pratiği var."
+  },
+  "cards": {
+    "c1": {
+      "href": "bild-beschreiben/",
+      "topic": "Resim anlatma",
+      "level": "B1",
+      "title": "Bild beschreiben: fotoğraf nasıl anlatılır",
+      "text": "Nereden başlamalı, hangi ifadeleri kullanmalı ve kendi görüşünle nasıl bitirmeli."
+    },
+    "c5": {
+      "href": "beim-arzt/",
+      "topic": "Durumlar",
+      "level": "A2",
+      "title": "Doktorda: ne söylemeli, ne sormalı",
+      "text": "Belirtiler, ne zamandır sürdüğü, ilaçlar ve bir sonraki Termin."
+    },
+    "c9": {
+      "href": "../compare/",
+      "topic": "Karşılaştırma",
+      "title": "Konuşma Almancası için Eduvia mı, yapay zekâ sohbeti mi",
+      "text": "Hangisi ne yapabilir ve kime ne uyar."
+    }
+  }
+}

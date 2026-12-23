@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Pytania i pomoc · Eduvia",
+  "eyebrow": "Pytania i pomoc",
+  "titleLight": "Pytania",
+  "titleBold": "i odpowiedzi",
+  "lead": "Najczęstsze pytania o Eduvię. Jeśli nie ma tu odpowiedzi, napisz do nas poniżej.",
+  "faq": {
+    "title": "O aplikacji",
+    "q1": "Czym to jest lepsze od zwykłego czatu z AI?",
+    "a1": "Eduvia pokazuje błąd od razu w rozmowie, dodaje nowe słowa do słownika i przywraca słabe punkty w kolejnych rozmowach. Czat sam tego nie zrobi.",
+    "q2": "Co jest bezpłatne?",
+    "a2": "Pierwsza rozmowa z omówieniem, słownik z fiszkami i Redemittel. Kolejne rozmowy odblokowuje Eduvia Pro. W Redemittel do 20 odpowiedzi głosem dziennie jest bezpłatnych.",
+    "q3": "Czy potrzebny jest mikrofon?",
+    "a3": "Tak. Eduvia powstała do rozmowy na głos, więc aplikacja poprosi o dostęp do mikrofonu.",
+    "q4": "Od jakiego poziomu można zacząć?",
+    "a4": "Od dowolnego. W pierwszej rozmowie Thorsten ustala twój poziom i potem mówi tak, żebyś rozumiał.",
+    "q5": "Czy Eduvia przygotowuje do Prüfung?",
+    "a5": "Do części ustnej tak: są Opis obrazka, odgrywanie ról i Redemittel. Osobnego trybu egzaminacyjnego na razie nie ma. Wkrótce: Zaplanujmy razem.",
+    "q6": "W jakich językach są wyjaśnienia?",
+    "a6": "W dziesięciu: ukraińskim, angielskim, niemieckim, rosyjskim, tureckim, włoskim, albańskim, polskim, rumuńskim i serbskim.",
+    "q7": "Ile trwa rozmowa?",
+    "a7": "Ile chcesz, do 50 minut za jednym razem.",
+    "q8": "Czy mój głos jest zapisywany?",
+    "a8": "Nie. Nie zapisujemy nagrań głosu: dźwięk jest tylko zamieniany na tekst. Tekst rozmów przechowujemy, dopóki nie usuniesz konta.",
+    "q9": "Jak anulować subskrypcję?",
+    "a9": "W ustawieniach App Store lub Google Play. Usunięcie konta nie anuluje subskrypcji.",
+    "q10": "Jak usunąć konto?",
+    "a10": "W aplikacji: Profil, potem „Usuń konto”. Albo wyślij prośbę ze strony „Usuń konto”."
+  },
+  "support": {
+    "eyebrow": "Pomoc",
+    "titleLight": "Nie ma odpowiedzi?",
+    "titleBold": "Napisz do nas",
+    "text": "Odpowiada sam twórca, zwykle w ciągu dnia lub dwóch. Pisz w dowolnym z dziesięciu języków strony.",
+    "deleteLink": "Usuń konto"
+  },
+  "form": {
+    "name": "Imię (opcjonalnie)",
+    "email": "E-mail, żebyśmy mogli odpowiedzieć",
+    "message": "Wiadomość",
+    "send": "Wyślij",
+    "note": "Imię, e-mail i treść przechowujemy 60 dni, żeby móc odpowiedzieć.",
+    "noteMore": "Nie zapisujemy adresu IP. Szczegóły w punkcie 3.10 ",
+    "notePolicy": "Polityki prywatności",
+    "controller": "Administrator: Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland. E-mail: "
+  }
+}

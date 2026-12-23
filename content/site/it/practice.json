@@ -1,0 +1,88 @@
+{
+  "metaTitle": "Pratica · Eduvia",
+  "hero": {
+    "eyebrow": "Pratica",
+    "titleLight": "Allena le conversazioni",
+    "titleBold": "della vita reale",
+    "lead": "Sei formati in una sola scheda, e presto un altro. Scegli ciò che ti serve oggi: parlare liberamente, provare una visita dal medico o imparare frasi pronte.",
+    "button": "Scarica Eduvia",
+    "note": "La prima conversazione è gratis"
+  },
+  "formats": {
+    "eyebrow": "Formati",
+    "titleLight": "Conversazione",
+    "titleBold": "e studio",
+    "text": "Prima i formati in cui parli con Thorsten. Poi quelli in cui prepari le frasi per la conversazione.",
+    "c1t": "Conversazione libera",
+    "c1d": "Senza piano e senza timer, su qualsiasi tema.",
+    "c2t": "Gioco di ruolo",
+    "c2d": "Scene di vita reale: Jobcenter, medico, affitto.",
+    "c3t": "Via gli errori",
+    "c3d": "Una conversazione con Thorsten sui tuoi errori.",
+    "c4t": "Descrivi l'immagine",
+    "c4d": "Racconti cosa vedi nella foto.",
+    "c5t": "Domande veloci",
+    "c5d": "Un breve riscaldamento per sciogliersi.",
+    "c6t": "Redemittel",
+    "c6d": "Frasi pronte per la conversazione e la Prüfung.",
+    "c7t": "Pianifichiamo insieme",
+    "c7d": "Ti metti d'accordo con Thorsten battuta dopo battuta."
+  },
+  "free": {
+    "eyebrow": "Conversazione libera",
+    "titleLight": "Sul weekend, sul lavoro",
+    "titleBold": "o sulle notizie",
+    "text": "Inizi a parlare e Thorsten segue il tema. È qui che le persone passano più tempo.",
+    "link": "Tutto sulla conversazione"
+  },
+  "role": {
+    "eyebrow": "Gioco di ruolo",
+    "titleLight": "Prima qui,",
+    "titleBold": "poi dal vivo",
+    "text": "Un appuntamento al Jobcenter, la visita di un appartamento, due parole con il vicino. Ogni situazione ha passi e un obiettivo, e dopo il tentativo vedi la valutazione.",
+    "r1n": "Temi",
+    "r1v": "casa, lavoro, salute, uffici",
+    "r2n": "Passi",
+    "r2v": "vedi cosa resta da dire",
+    "r3n": "Tentativi",
+    "r3v": "puoi rifarla e confrontare"
+  },
+  "plan": {
+    "eyebrow": "Pianifichiamo insieme",
+    "titleLight": "Proponi, chiedi,",
+    "titleBold": "ti metti d'accordo",
+    "text": "Tu e Thorsten organizzate una festa o un viaggio. Domanda, proposta, controproposta: proprio come alla Prüfung.",
+    "r1n": "Livelli",
+    "r1v": "A2, B1 e B2",
+    "r2n": "Prima della conversazione",
+    "r2v": "situazione, obiettivo e frasi utili"
+  },
+  "bild": {
+    "eyebrow": "Descrivi l'immagine",
+    "titleLight": "Non sai una parola?",
+    "titleBold": "Tocca la foto",
+    "text": "Foto di situazioni quotidiane: cassa, stazione, cucina. Tocchi un oggetto e vedi la parola con l'articolo. Poi descrivi tutto a Thorsten.",
+    "r1n": "Punti sulla foto",
+    "r1v": "parola, articolo, plurale",
+    "r2n": "Conversazione",
+    "r2v": "Thorsten chiede, tu descrivi"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "999",
+    "titleBold": "Redemittel",
+    "text": "Le frasi arrivano a piccole dosi. Ascolti, ripeti e le usi subito in una breve conversazione. Le frasi già viste tornano nel ripasso.",
+    "r1n": "Temi",
+    "r1v": "descrivere una foto, opinione, proposta, accordo",
+    "r2n": "Allenamento",
+    "r2v": "con l'accento sulla conversazione",
+    "r3n": "Le mie frasi",
+    "r3v": "salva quelle che ti servono"
+  },
+  "warm": {
+    "eyebrow": "Domande veloci",
+    "titleLight": "Riscaldamento",
+    "titleBold": "di pochi minuti",
+    "text": "Thorsten fa domande brevi una dopo l'altra e tu rispondi ad alta voce. Ideale per sciogliersi prima di una conversazione lunga."
+  }
+}

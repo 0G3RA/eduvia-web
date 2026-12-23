@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Words · Eduvia",
+  "eyebrow": "Words",
+  "titleLight": "Vocabulary",
+  "titleBold": "from your talks",
+  "lead": "These are words that actually came up in your conversations. With the article, forms and the phrase where you heard them.",
+  "heroButton": "Download Eduvia",
+  "heroNote": "First conversation is free",
+  "how": {
+    "eyebrow": "How it works",
+    "titleLight": "From conversation",
+    "titleBold": "to memory",
+    "t1": "A word comes up in conversation",
+    "d1": "Thorsten used a new word or suggested it to you.",
+    "t2": "You add it with a tap",
+    "d2": "Or it is added by itself after the breakdown.",
+    "t3": "You review on a schedule",
+    "d3": "Cards show up just when a word starts to fade.",
+    "t4": "You use it again",
+    "d4": "Thorsten brings the word back in your next conversations."
+  },
+  "page": {
+    "eyebrow": "Word page",
+    "titleLight": "Every word",
+    "titleBold": "with all its forms",
+    "text": "A noun has its article, plural and cases. A verb has its three principal forms and conjugation. You can listen to all of it.",
+    "k1": "Nouns",
+    "v1": "article, plural, cases",
+    "k2": "Verbs",
+    "v2": "Präsens, Präteritum, Perfekt",
+    "k3": "Example",
+    "v3": "a phrase from your conversation"
+  },
+  "more": {
+    "eyebrow": "What else is in the tab",
+    "titleLight": "Decks, articles",
+    "titleBold": "and your own words",
+    "t1": "Decks",
+    "d1": "Ready-made word sets by topic and level. Add the ones you need.",
+    "t2": "Articles",
+    "d2": "Separate der, die, das practice for words from your vocabulary.",
+    "t3": "Your own words",
+    "d3": "Add a word by hand, and Eduvia fills in the forms and translation. For words outside its dictionary, that's a Pro feature.",
+    "t4": "Review",
+    "d4": "A card, multiple choice or typing the word.",
+    "t5": "For today",
+    "d5": "See how many words are waiting for review.",
+    "t6": "Search",
+    "d6": "Find any word in your vocabulary."
+  }
+}

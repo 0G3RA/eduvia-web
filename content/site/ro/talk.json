@@ -1,0 +1,74 @@
+{
+  "metaTitle": "Conversația cu Thorsten · Eduvia",
+  "hero": {
+    "eyebrow": "Conversația cu Thorsten",
+    "titleLight": "Vorbești cu voce tare.",
+    "titleBold": "Despre orice",
+    "lead": "Ca un apel la un prieten care vorbește germana. Thorsten ascultă, răspunde și se adaptează nivelului tău, de la A1 la C1.",
+    "button": "Descarcă Eduvia",
+    "note": "Prima conversație e gratuită"
+  },
+  "how": {
+    "eyebrow": "Cum decurge conversația",
+    "titleLight": "Totul ca să nu taci",
+    "titleBold": "când nu ai cuvinte",
+    "text": "Conversația durează până la 50 de minute. Dacă te blochezi, ai la îndemână traducerea, indiciul și un ritm mai lent.",
+    "c1t": "Vocal sau cu o atingere",
+    "c1d": "Vorbește liber, ca la telefon, sau apasă microfonul când vrei să răspunzi.",
+    "c2t": "Nu te întrerupe",
+    "c2d": "Thorsten așteaptă până termini de vorbit, chiar dacă îți cauți cuvintele.",
+    "c3t": "Traducere la o atingere",
+    "c3d": "N-ai înțeles ce a spus? Traducerea apare sub replică.",
+    "c4t": "Indiciu",
+    "c4d": "Nu știi ce să răspunzi? Thorsten îți sugerează cum să începi.",
+    "c5t": "Viteza vorbirii",
+    "c5d": "Alege ritmul în care îți e comod să asculți.",
+    "c6t": "Subtitrări",
+    "c6d": "Fiecare replică a lui Thorsten apare ca text. Poți atinge orice cuvânt."
+  },
+  "fix": {
+    "eyebrow": "În momentul greșelii",
+    "titleLight": "O greșeală?",
+    "titleBold": "O corectăm pe loc",
+    "text": "Vezi ce n-ai spus bine, varianta corectă și regula, pe un singur rând. Greșeala ajunge imediat la recapitulare.",
+    "r1n": "Corectare rapidă",
+    "r1v": "greșeala, varianta corectă, regula",
+    "r2n": "Sună mai natural",
+    "r2v": "cum ar spune un german",
+    "r3n": "Mai multe observații",
+    "r3v": "le parcurgi pe toate, nu doar prima"
+  },
+  "words": {
+    "eyebrow": "Cuvinte noi",
+    "titleLight": "Adaugă cuvinte",
+    "titleBold": "cu o atingere",
+    "text": "Atinge un cuvânt din replica lui Thorsten. Vezi traducerea, articolul și formele, iar cu încă o atingere cuvântul e în vocabularul tău.",
+    "link": "Cum funcționează vocabularul"
+  },
+  "recap": {
+    "eyebrow": "După conversație",
+    "titleLight": "După conversație",
+    "titleBold": "analiza completă",
+    "text": "Patru note pentru cum suni, fiecare greșeală cu explicație, formulări mai bune și cuvinte noi. Analiza vine în câteva secunde.",
+    "r1n": "Cum suni",
+    "r1v": "gramatică, vocabular, fluență, înțelegere",
+    "r2n": "Greșeli",
+    "r2v": "cu regulă și exemplu",
+    "r3n": "Cuvinte noi",
+    "r3v": "deja în vocabular"
+  },
+  "next": {
+    "eyebrow": "Ce urmează",
+    "titleLight": "Punctele slabe revin",
+    "titleBold": "data viitoare",
+    "text": "Thorsten ține minte unde greșești și împletește aceste teme în conversații noi, până dispare greșeala.",
+    "s1t": "Greșeala în conversație",
+    "s1d": "De exemplu, Dativ după mit.",
+    "s2t": "Analiza și regula",
+    "s2d": "Vezi cum e corect și de ce.",
+    "s3t": "O conversație nouă",
+    "s3d": "Thorsten pune întrebări la care îți va trebui regula.",
+    "s4t": "Greșeala dispare",
+    "s4d": "În progres se vede că nu se mai repetă."
+  }
+}

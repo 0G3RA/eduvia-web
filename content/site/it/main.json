@@ -1,0 +1,165 @@
+{
+  "metaTitle": "Eduvia: tutor vocale di tedesco",
+  "hero": {
+    "eyebrow": "Tedesco parlato · A1–C1",
+    "titleLight": "Parla tedesco",
+    "titleBold": "già da oggi",
+    "lead": "Parli ad alta voce con Thorsten di qualsiasi cosa. Corregge gli errori subito, durante la conversazione, e le parole nuove finiscono da sole nel tuo vocabolario.",
+    "storeIn": "Scarica su",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "qrText": "La prima conversazione è gratis · spiegazioni in 10 lingue"
+  },
+  "stats": {
+    "n1": "50 min",
+    "t1": "una conversazione senza interruzioni",
+    "n2": "200+",
+    "t2": "situazioni di vita reale dall'A1 al C1",
+    "n3": "999",
+    "t3": "Redemittel per la conversazione e la Prüfung",
+    "n4": "10",
+    "t4": "lingue in cui Thorsten spiega"
+  },
+  "cycle": {
+    "eyebrow": "Come funziona",
+    "title": "Ogni dialogo migliora il prossimo",
+    "s1t": "Parli",
+    "s1d": "Ad alta voce, come al telefono. Su qualsiasi tema o con uno scenario.",
+    "s2t": "Vedi subito l'errore",
+    "s2d": "Thorsten ti mostra la forma giusta e spiega la regola in breve.",
+    "s3t": "Ricevi l'analisi",
+    "s3d": "Dopo la conversazione: valutazioni, tutti gli errori e formulazioni migliori.",
+    "s4t": "Le parole vanno nel vocabolario",
+    "s4d": "Le parole nuove della conversazione sono già nelle schede, con forme ed esempio.",
+    "s5t": "I punti deboli tornano",
+    "s5d": "Nella conversazione successiva Thorsten inserisce ciò in cui sbagli."
+  },
+  "talk": {
+    "eyebrow": "Conversazione con Thorsten",
+    "titleLight": "Un errore?",
+    "titleBold": "Lo correggiamo subito",
+    "text": "Thorsten non aspetta la fine della conversazione. Vedi cosa non va, la forma giusta e la regola in una sola riga. Poi continui a parlare.",
+    "r1n": "Correzione rapida",
+    "r1v": "errore, forma giusta, regola",
+    "r2n": "Suona più naturale",
+    "r2v": "come lo direbbe un tedesco",
+    "r3n": "Parola nuova",
+    "r3v": "un tocco ed è nel vocabolario",
+    "r4n": "Traduzione e suggerimento",
+    "r4v": "quando non sai cosa dire",
+    "link": "Tutto sulla conversazione"
+  },
+  "practice": {
+    "eyebrow": "Pratica",
+    "titleLight": "Allena le conversazioni",
+    "titleBold": "della vita reale",
+    "text": "Sei formati in una sola scheda, e presto un altro. Scegli ciò che ti serve oggi: parlare liberamente o provare una visita dal medico.",
+    "c1t": "Gioco di ruolo",
+    "c1d": "Jobcenter, medico, affitto. Prima qui, poi dal vivo.",
+    "c2t": "Descrivi l'immagine",
+    "c2d": "Non sai una parola? Tocca la foto e te la suggerisce.",
+    "c3t": "Pianifichiamo insieme",
+    "c3d": "Proponi, chiedi, ti metti d'accordo. Battuta dopo battuta.",
+    "f1t": "Conversazione libera",
+    "f1d": "Sul weekend, sul lavoro o sulle notizie. Senza piano e senza timer.",
+    "f2t": "Domande veloci",
+    "f2d": "Un breve riscaldamento di pochi minuti per sciogliersi.",
+    "f3t": "Redemittel",
+    "f3d": "Frasi pronte a piccole dosi: ascolti, ripeti, le usi in conversazione.",
+    "link": "Tutti i formati di pratica"
+  },
+  "exam": {
+    "eyebrow": "Preparazione alla Prüfung",
+    "titleLight": "La prova orale",
+    "titleBold": "senza sorprese",
+    "text": "Descrizione di un'immagine, giochi di ruolo e 999 Redemittel, e presto anche la pianificazione insieme. Alleni proprio ciò che dovrai dire all'esame.",
+    "p1": "Descrizione dell'immagine",
+    "p2": "Pianifichiamo insieme · presto",
+    "p3": "Redemittel",
+    "button": "Preparati con Eduvia"
+  },
+  "recap": {
+    "eyebrow": "Analisi",
+    "titleLight": "Dopo la conversazione",
+    "titleBold": "l'analisi completa",
+    "text": "Come parli secondo quattro valutazioni, ogni errore con spiegazione e le parole nuove."
+  },
+  "words": {
+    "eyebrow": "Parole",
+    "titleLight": "Parole dalla conversazione",
+    "titleBold": "con un tocco",
+    "text": "Ogni parola con articolo, forme e la frase in cui è comparsa. Poi il ripasso programmato.",
+    "link": "Come funziona il vocabolario"
+  },
+  "progress": {
+    "eyebrow": "Progressi e piano del giorno",
+    "titleLight": "Vedi i tuoi progressi",
+    "titleBold": "ogni settimana",
+    "text": "Il livello cresce con le conversazioni, non con i test. Ogni giorno nella home ti aspetta un breve piano: parole, riscaldamento, frasi e conversazione.",
+    "m1t": "Livello dall'A1 al C1",
+    "m1d": "e quanto manca al successivo",
+    "m2t": "Come parli",
+    "m2d": "grammatica, lessico, fluidità, comprensione",
+    "m3t": "Errori per regola",
+    "m3d": "vedi cosa sparisce e cosa si ripete",
+    "m4t": "Serie di giorni",
+    "m4d": "e quante ore hai già parlato",
+    "link": "Cosa mostrano i progressi"
+  },
+  "founder": {
+    "eyebrow": "Chi lo fa",
+    "quote": "Al corso mi dicevano di parlare di più, ma non avevo nessuno con cui parlare. Per questo ho creato Eduvia, all'inizio solo per me.",
+    "name": "Oleh, sviluppatore di Eduvia",
+    "about": "vive in Germania e si prepara anche lui alla Prüfung",
+    "link": "Il progetto"
+  },
+  "pricing": {
+    "eyebrow": "Prezzi",
+    "title": "Inizia gratis",
+    "text": "La prima conversazione con Thorsten e l'analisi successiva sono gratis. Poi decidi tu se ti serve Eduvia Pro.",
+    "free": {
+      "name": "Gratis",
+      "price": "0 €",
+      "sub": "senza carta e senza scadenza",
+      "f1": "La prima conversazione e la sua analisi",
+      "f2": "Vocabolario e schede",
+      "f3": "Redemittel, fino a 20 risposte a voce al giorno",
+      "f4": "Progressi e cronologia delle conversazioni",
+      "button": "Scarica"
+    },
+    "annual": {
+      "name": "Pro annuale",
+      "badge": "{trialDays} giorni gratis",
+      "price": "{annualTotal}",
+      "per": "all'anno",
+      "sub": "circa {perMonth} al mese, risparmi il {savePct}%",
+      "f1": "Tutte le conversazioni con Thorsten fino a 50 min",
+      "f2": "Gioco di ruolo, Descrivi l'immagine, Via gli errori, Pianifichiamo insieme (presto)",
+      "f3": "Correzioni e parole nuove durante la conversazione",
+      "f4": "Thorsten inserisce i tuoi punti deboli",
+      "button": "Prova gratis"
+    },
+    "monthly": {
+      "name": "Pro mensile",
+      "price": "{monthly}",
+      "per": "al mese",
+      "sub": "annulli quando vuoi",
+      "f1": "Tutto ciò che c'è nel Pro annuale",
+      "f2": "Senza periodo di prova",
+      "button": "Confronta i piani"
+    },
+    "renewNote": "L'abbonamento si rinnova automaticamente finché non lo annulli in App Store o Google Play."
+  },
+  "reviews": {
+    "eyebrow": "Fiducia",
+    "titleLight": "Da sapere",
+    "titleBold": "prima di scaricare",
+    "link": "Domande e risposte",
+    "t1t": "La voce non viene salvata",
+    "t1d": "Non salviamo registrazioni, solo il testo della conversazione.",
+    "t2t": "Senza pubblicità",
+    "t2d": "Non vendiamo i tuoi dati.",
+    "t3t": "Annulli quando vuoi",
+    "t3d": "Nelle impostazioni di App Store o Google Play."
+  }
+}

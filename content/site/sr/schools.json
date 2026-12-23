@@ -1,0 +1,45 @@
+{
+  "metaTitle": "Za škole i nastavnike · Eduvia",
+  "eyebrow": "Za škole i nastavnike",
+  "titleLight": "Vežba govora",
+  "titleBold": "između časova",
+  "lead": "Na času nema dovoljno vremena da svako progovori. Sa Eduviom učenici pričaju kod kuće, a na čas dolaze već razgovoreni.",
+  "gets": {
+    "eyebrow": "Šta dobijaju učenici",
+    "titleLight": "Pričaju svaki dan",
+    "titleBold": "a ne jednom nedeljno",
+    "t1": "Razgovor bez straha",
+    "d1": "Pogrešiti pred Thorstenom nije sramota. On ispravlja mirno i odmah.",
+    "t2": "Teme iz udžbenika",
+    "d2": "Igre uloga iz života: lekar, Jobcenter, stan, posao.",
+    "t3": "Priprema za usmeni deo",
+    "d3": "Opis slike, igre uloga i Redemittel. Uskoro: Planirajmo zajedno.",
+    "t4": "Analiza posle svakog razgovora",
+    "d4": "Učenik vidi svoje greške i može da pokaže analizu nastavniku.",
+    "t5": "Na maternjem jeziku",
+    "d5": "10 jezika, među njima ukrajinski, turski i ruski.",
+    "t6": "Bilo koji nivo",
+    "d6": "Od A1 do C1. Thorsten se sam prilagođava."
+  },
+  "how": {
+    "eyebrow": "Kako to radi na kursu",
+    "titleLight": "Tri koraka",
+    "titleBold": "bez podešavanja",
+    "t1": "Učenici instaliraju aplikaciju",
+    "d1": "iOS ili Android. Prvi razgovor je besplatan.",
+    "t2": "Vi zadajete temu",
+    "d2": "Na primer: „Kod kuće uradite igru uloga Kod lekara“.",
+    "t3": "Na času razgovarate",
+    "d3": "Učenici donose analizu i pitanja o svojim greškama."
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "titleLight": "Želite da probate",
+    "titleBold": "sa grupom?",
+    "text": "Napišite koliko imate učenika. Dogovorićemo promo kod za grupu i poslati kratko uputstvo za učenike."
+  },
+  "mail": {
+    "note": "Pošaljite nam mejl: naziv škole ili kursa, broj učenika i njihov nivo. Odgovara lično programer.",
+    "button": "Pošaljite mejl"
+  }
+}

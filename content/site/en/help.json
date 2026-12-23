@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Help and support · Eduvia",
+  "eyebrow": "Help and support",
+  "titleLight": "Questions",
+  "titleBold": "and answers",
+  "lead": "The most common questions about Eduvia. If the answer isn't here, write to us below.",
+  "faq": {
+    "title": "About the app",
+    "q1": "How is this better than a regular AI chat?",
+    "a1": "Eduvia shows your mistake right in the conversation, adds new words to your vocabulary and brings weak spots back in your next conversations. A chat won't do that on its own.",
+    "q2": "What is free?",
+    "a2": "Your first conversation with its breakdown, the vocabulary with cards, and Redemittel. Further conversations come with Eduvia Pro. Redemittel are free for up to 20 spoken answers a day.",
+    "q3": "Do I need a microphone?",
+    "a3": "Yes. Eduvia is made for speaking out loud, so the app will ask for microphone access.",
+    "q4": "What level can I start from?",
+    "a4": "Any level. In the first conversation Thorsten finds out your level and then speaks so that you can follow.",
+    "q5": "Does Eduvia prepare you for the Prüfung?",
+    "a5": "For the speaking part, yes: there is Describe a picture, role plays and Redemittel. There is no separate exam mode yet. Coming soon: Let's plan together.",
+    "q6": "What languages are the explanations in?",
+    "a6": "Ten: Ukrainian, English, German, Russian, Turkish, Italian, Albanian, Polish, Romanian and Serbian.",
+    "q7": "How long does a conversation last?",
+    "a7": "As long as you like, up to 50 minutes at a time.",
+    "q8": "Is my voice stored?",
+    "a8": "No. We keep no voice recordings: the audio is only turned into text. The text of your conversations is kept until you delete your account.",
+    "q9": "How do I cancel my subscription?",
+    "a9": "In your App Store or Google Play settings. Deleting your account does not cancel the subscription.",
+    "q10": "How do I delete my account?",
+    "a10": "In the app: Profile, then “Delete account”. Or send a request from the “Delete account” page."
+  },
+  "support": {
+    "eyebrow": "Support",
+    "titleLight": "Didn't find an answer?",
+    "titleBold": "Write to us",
+    "text": "The developer answers personally, usually within a day or two. Write in any of the site's ten languages.",
+    "deleteLink": "Delete account"
+  },
+  "form": {
+    "name": "Name (optional)",
+    "email": "Email, so we can reply",
+    "message": "Message",
+    "send": "Send",
+    "note": "Your name, email and message are kept for 60 days so we can reply.",
+    "noteMore": "We don't store your IP address. Details in section 3.10 of the ",
+    "notePolicy": "Privacy Policy",
+    "controller": "Controller: Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland. Email: "
+  }
+}

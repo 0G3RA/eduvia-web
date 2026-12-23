@@ -1,0 +1,14 @@
+<div class="ck" id="ck" role="region" aria-labelledby="ck-title" hidden>
+<div class="ck-t"><span class="ck-ico" aria-hidden="true">{{> i-cookie}}</span><h2 id="ck-title">{{common.cookies.title}}</h2></div>
+<p>{{common.cookies.text}} <a href="{{$.to.privacy}}">{{common.cookies.policy}}</a></p>
+<div class="ck-btns"><button class="btn-p52" type="button" data-ck="all">{{common.cookies.acceptAll}}</button><button class="btn-p52" type="button" data-ck="necessary">{{common.cookies.necessaryOnly}}</button></div>
+<button class="ck-more" type="button" data-ck="settings">{{common.cookies.configure}}{{> i-arrow16}}</button>
+</div>
+<div class="ck-set" id="ck-set" role="dialog" aria-modal="true" aria-labelledby="ck-set-title" hidden>
+<div class="ck-panel">
+<div class="ck-head"><h2 id="ck-set-title">{{common.cookies.settingsTitle}}</h2><button class="ck-x" type="button" data-ck="close" aria-label="{{common.cookies.close}}">{{> i-close}}</button></div>
+<div class="ck-row"><div><div class="ck-name" id="ck-n">{{common.cookies.necessary}}</div><p class="ck-desc">{{common.cookies.necessaryDesc}}</p></div><input class="sw" type="checkbox" role="switch" checked disabled aria-labelledby="ck-n"></div>
+<div class="ck-row"><div><div class="ck-name" id="ck-a">{{common.cookies.analytics}}</div><p class="ck-desc">{{common.cookies.analyticsDesc}}</p></div><input class="sw" type="checkbox" role="switch" id="ck-analytics" aria-labelledby="ck-a"></div>
+<div class="ck-btns"><button class="btn-p52" type="button" data-ck="save">{{common.cookies.save}}</button><button class="btn-p52 btn-p52--soft" type="button" data-ck="all">{{common.cookies.acceptAll}}</button></div>
+</div>
+</div>

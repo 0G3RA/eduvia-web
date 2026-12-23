@@ -1,0 +1,45 @@
+{
+  "sample": true,
+  "back": "Rehberler",
+  "chips": { "c1": "Resim anlatma", "c2": "B1" },
+  "title": "Bild beschreiben: fotoğraf nasıl anlatılır",
+  "lead": "Nereden başlayıp nasıl bitireceğini bilirsen fotoğraf anlatmak sandığından kolay.",
+  "parts": {
+    "h": "Cevap nelerden oluşur",
+    "text": "İyi bir anlatımın üç bölümü vardır. Önce fotoğrafta genel olarak ne olduğunu söylersin. Sonra ayrıntıları anlatırsın: kim nerede duruyor ve ne yapıyor. Sonunda kendi görüşünü ya da deneyimini eklersin.",
+    "s1": { "title": "Genel tablo", "text": "Neresi ve ne oluyor." },
+    "s2": { "title": "Ayrıntılar", "text": "İnsanlar, nesneler, eylemler." },
+    "s3": { "title": "Senin görüşün", "text": "Bir tahmin ya da kendi deneyimin." }
+  },
+  "phrases": {
+    "h": "Başlamak için kullanışlı ifadeler",
+    "p1": { "de": "Auf dem Foto sehe ich …", "uk": "Fotoğrafta … görüyorum" },
+    "p2": { "de": "Im Vordergrund steht …", "uk": "Ön planda … duruyor" },
+    "p3": { "de": "Im Hintergrund sieht man …", "uk": "Arka planda … görülüyor" },
+    "p4": { "de": "Links / rechts ist …", "uk": "Solda / sağda … var" },
+    "p5": { "de": "Ich vermute, dass …", "uk": "Tahminimce …" },
+    "p6": { "de": "Das Foto erinnert mich an …", "uk": "Fotoğraf bana … hatırlatıyor" }
+  },
+  "example": {
+    "h": "Örnek anlatım",
+    "de": "Auf dem Foto sehe ich einen Supermarkt. Im Vordergrund steht eine Kundin an der Kasse. Der Kassierer sitzt links und scannt die Waren. Auf dem Förderband liegen Brot, Milch und Äpfel. Ich vermute, dass die Frau für ihre Familie einkauft. Ich gehe auch meistens am Samstag einkaufen.",
+    "uk": "Fotoğrafta bir süpermarket görüyorum. Ön planda kasada bir müşteri duruyor. Kasiyer solda oturuyor ve ürünleri okutuyor. Bantta ekmek, süt ve elma var. Tahminimce kadın ailesi için alışveriş yapıyor. Ben de çoğunlukla cumartesi alışverişe giderim."
+  },
+  "mistakes": {
+    "h": "En sık nerede hata yapılır",
+    "m1": "Cümle kurmak yerine nesneleri tek tek kelimelerle sıralamak.",
+    "m2": "Üçüncü bölümü unutmak: kendi görüşün ya da deneyimin.",
+    "m3": "Hâli karıştırmak: doğrusu <span lang=\"de\"><b>auf dem</b> Foto</span> ve <span lang=\"de\"><b>im</b> Vordergrund</span>, çünkü burada Dativ var."
+  },
+  "practice": {
+    "eyebrow": "Eduvia'da pratik",
+    "title": "Bu fotoğrafı yüksek sesle anlat",
+    "text": "“Resmi anlat” formatında nesnelere dokunur, kelimeleri görür ve fotoğrafı Thorsten'e anlatırsın. Hataları hemen düzeltir.",
+    "button": "Eduvia'da çalış"
+  },
+  "more": {
+    "h": "Okumaya devam et",
+    "r1": { "href": "../beim-arzt/", "chip": "Durumlar", "title": "Doktorda: ne söylemeli, ne sormalı" },
+    "r2": { "href": "../../compare/", "chip": "Karşılaştırma", "title": "Konuşma Almancası için Eduvia mı, yapay zekâ sohbeti mi" }
+  }
+}

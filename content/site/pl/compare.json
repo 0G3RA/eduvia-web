@@ -1,0 +1,60 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Porównanie",
+    "titleLight": "Eduvia czy zwykły czat z AI",
+    "titleBold": "do niemieckiego",
+    "lead": "Czat potrafi rozmawiać po niemiecku. Eduvia powstała po to, żeby z tych rozmów coś zostawało."
+  },
+  "table": {
+    "eduvia": "Eduvia",
+    "chat": "Zwykły czat z AI",
+    "r1": {
+      "name": "Błędy",
+      "eduvia": "Pokazuje od razu w rozmowie: co jest źle, jak poprawnie i regułę.",
+      "chat": "Poprawia, jeśli poprosisz. Często odpowiada na treść, a błąd pomija."
+    },
+    "r2": {
+      "name": "Nowe słowa",
+      "eduvia": "Trafiają do słownika z formami i zdaniem z rozmowy. Potem powtórki według planu.",
+      "chat": "Zostają w czacie. Fiszki trzeba prowadzić osobno."
+    },
+    "r3": {
+      "name": "Słabe punkty",
+      "eduvia": "Pamięta twoje błędy i wplata te tematy w kolejne rozmowy.",
+      "chat": "W każdej rozmowie trzeba od nowa tłumaczyć, co ćwiczyć."
+    },
+    "r4": {
+      "name": "Formaty Prüfung",
+      "eduvia": "Opis obrazka, Redemittel, odgrywanie ról. Wkrótce: Zaplanujmy razem.",
+      "chat": "Możesz złożyć je sam, jeśli znasz format i umiesz pisać prompty."
+    },
+    "r5": {
+      "name": "Postępy",
+      "eduvia": "Poziom, oceny z tygodnia i trend błędów według reguł.",
+      "chat": "Brak."
+    },
+    "r6": {
+      "name": "Elastyczność",
+      "eduvia": "Tylko niemiecki i tylko praktyka mówienia.",
+      "chat": "Dowolny język i dowolne zadanie: teksty, tłumaczenia, wyjaśnienia."
+    }
+  },
+  "fit": {
+    "eyebrow": "Komu co się przyda",
+    "titleLight": "Uczciwa odpowiedź",
+    "titleBold": "bez reklamy",
+    "c1": {
+      "title": "Wybierz Eduvię, jeśli",
+      "text": "Chcesz codziennie mówić na głos, widzieć swoje błędy i przygotować się do części ustnej."
+    },
+    "c2": {
+      "title": "Wybierz czat, jeśli",
+      "text": "Musisz przetłumaczyć list, zrozumieć regułę albo sprawdzić tekst."
+    },
+    "c3": {
+      "title": "Można razem",
+      "text": "Czat do tekstów i wyjaśnień, Eduvia do rozmowy i pamięci o błędach."
+    }
+  }
+}

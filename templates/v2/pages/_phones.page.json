@@ -1,0 +1,7 @@
+{
+  "route": "/_phones/",
+  "title": "Phones · Eduvia",
+  "description": "Dev-only page with the 12 v2 phone screens (SPEC P17) for audits. Built only with V2_DEV=1.",
+  "cta": false,
+  "dev": true
+}

@@ -1,0 +1,45 @@
+{
+  "metaTitle": "Pentru școli și profesori · Eduvia",
+  "eyebrow": "Pentru școli și profesori",
+  "titleLight": "Practică de conversație",
+  "titleBold": "între lecții",
+  "lead": "La curs nu e timp ca fiecare să vorbească. Cu Eduvia cursanții vorbesc acasă și vin la lecție deja dezghețați.",
+  "gets": {
+    "eyebrow": "Ce primesc cursanții",
+    "titleLight": "Vorbesc zilnic",
+    "titleBold": "nu doar săptămânal",
+    "t1": "Conversație fără teamă",
+    "d1": "Nu e rușine să greșești în fața lui Thorsten. Corectează calm și pe loc.",
+    "t2": "Teme din manual",
+    "d2": "Jocuri de rol din viață: medic, Jobcenter, locuință, muncă.",
+    "t3": "Pregătire pentru proba orală",
+    "d3": "Descrierea imaginii, jocuri de rol și Redemittel. În curând: Să planificăm împreună.",
+    "t4": "Analiza fiecărei conversații",
+    "d4": "Cursantul își vede greșelile și poate arăta analiza profesorului.",
+    "t5": "Explicații în limba maternă",
+    "d5": "10 limbi, printre ele ucraineana, turca și rusa.",
+    "t6": "Orice nivel",
+    "d6": "De la A1 la C1. Thorsten se adaptează singur."
+  },
+  "how": {
+    "eyebrow": "Cum funcționează la curs",
+    "titleLight": "Trei pași",
+    "titleBold": "fără configurări",
+    "t1": "Cursanții instalează aplicația",
+    "d1": "iOS sau Android. Prima conversație e gratuită.",
+    "t2": "Dați o temă",
+    "d2": "De exemplu: „Acasă faceți jocul de rol La medic”.",
+    "t3": "La lecție discutați",
+    "d3": "Cursanții aduc analiza și întrebări despre greșelile lor."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "titleLight": "Vreți să încercați",
+    "titleBold": "cu o grupă?",
+    "text": "Scrieți-ne câți cursanți aveți. Stabilim un cod promo pentru grupă și vă trimitem o scurtă instrucțiune pentru cursanți."
+  },
+  "mail": {
+    "note": "Scrieți-ne un e-mail: numele școlii sau al cursului, câți cursanți aveți și ce nivel au. Răspunde chiar dezvoltatorul.",
+    "button": "Scrieți-ne"
+  }
+}

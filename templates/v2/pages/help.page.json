@@ -1,0 +1,7 @@
+{
+  "route": "/help/",
+  "title": "{{page.metaTitle}}",
+  "description": "{{page.lead}}",
+  "cta": true,
+  "noPixel": true
+}

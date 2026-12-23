@@ -1,0 +1,165 @@
+{
+  "metaTitle": "Eduvia: glasovni tutor nemačkog",
+  "hero": {
+    "eyebrow": "Govorni nemački · A1–C1",
+    "titleLight": "Progovori nemački",
+    "titleBold": "već danas",
+    "lead": "Pričaš naglas sa Thorstenom o čemu god hoćeš. On ispravlja greške odmah u razgovoru, a nove reči same idu u tvoj rečnik.",
+    "storeIn": "Preuzmi sa",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "qrText": "Prvi razgovor je besplatan · objašnjenja na 10 jezika"
+  },
+  "stats": {
+    "n1": "50 min",
+    "t1": "jedan razgovor bez prekida",
+    "n2": "200+",
+    "t2": "situacija iz života od A1 do C1",
+    "n3": "999",
+    "t3": "Redemittel za razgovor i Prüfung",
+    "n4": "10",
+    "t4": "jezika na kojima Thorsten objašnjava"
+  },
+  "cycle": {
+    "eyebrow": "Kako radi",
+    "title": "Svaki razgovor čini sledeći boljim",
+    "s1t": "Govoriš",
+    "s1d": "Naglas, kao telefonom. O bilo kojoj temi ili po scenariju.",
+    "s2t": "Grešku vidiš odmah",
+    "s2d": "Thorsten pokaže kako je ispravno i ukratko objasni pravilo.",
+    "s3t": "Dobijaš analizu",
+    "s3d": "Posle razgovora: ocene, sve greške i bolje formulacije.",
+    "s4t": "Reči idu u rečnik",
+    "s4d": "Nove reči iz razgovora već su u karticama, sa oblicima i primerom.",
+    "s5t": "Slabo se vraća",
+    "s5d": "U sledećem razgovoru Thorsten upliće ono u čemu grešiš."
+  },
+  "talk": {
+    "eyebrow": "Razgovor sa Thorstenom",
+    "titleLight": "Greška?",
+    "titleBold": "Ispravljamo odmah",
+    "text": "Thorsten ne čeka kraj razgovora. Vidiš šta nije dobro rečeno, ispravnu varijantu i pravilo u jednom redu. Onda pričaš dalje.",
+    "r1n": "Brza ispravka",
+    "r1v": "greška, ispravno, pravilo",
+    "r2n": "Zvuči prirodnije",
+    "r2v": "kako bi rekli Nemci",
+    "r3n": "Nova reč",
+    "r3v": "dodir i već je u rečniku",
+    "r4n": "Prevod i savet",
+    "r4v": "kad ne znaš šta da kažeš",
+    "link": "Sve o razgovoru"
+  },
+  "practice": {
+    "eyebrow": "Vežba",
+    "titleLight": "Uvežbaj razgovore",
+    "titleBold": "iz stvarnog života",
+    "text": "Šest formata na jednoj kartici, uskoro još jedan. Biraj šta ti danas treba: slobodno da pričaš ili da uvežbaš posetu lekaru.",
+    "c1t": "Igra uloga",
+    "c1d": "Jobcenter, lekar, iznajmljivanje stana. Prvo ovde, pa onda uživo.",
+    "c2t": "Opiši sliku",
+    "c2d": "Ne znaš reč? Dodirni fotografiju i ona će ti reći.",
+    "c3t": "Planirajmo zajedno",
+    "c3d": "Predlažeš, pitaš, dogovaraš se. Replika po replika.",
+    "f1t": "Slobodan razgovor",
+    "f1d": "O vikendu, poslu ili vestima. Bez plana i bez tajmera.",
+    "f2t": "Brza pitanja",
+    "f2d": "Kratko zagrevanje od par minuta, da se razgovoriš.",
+    "f3t": "Redemittel",
+    "f3d": "Gotove fraze u porcijama: slušaš, ponavljaš, koristiš u razgovoru.",
+    "link": "Svi formati vežbe"
+  },
+  "exam": {
+    "eyebrow": "Priprema za Prüfung",
+    "titleLight": "Usmeni deo",
+    "titleBold": "bez iznenađenja",
+    "text": "Opis slike, igre uloga i 999 Redemittel, a uskoro i zajedničko planiranje. Vežbaš baš ono što ćeš morati da kažeš na ispitu.",
+    "p1": "Opis slike",
+    "p2": "Planirajmo zajedno · uskoro",
+    "p3": "Redemittel",
+    "button": "Pripremi se uz Eduviu"
+  },
+  "recap": {
+    "eyebrow": "Analiza",
+    "titleLight": "Posle razgovora",
+    "titleBold": "potpuna analiza",
+    "text": "Kako zvučiš po četiri ocene, svaka greška sa objašnjenjem i nove reči."
+  },
+  "words": {
+    "eyebrow": "Reči",
+    "titleLight": "Dodaj reči",
+    "titleBold": "jednim dodirom",
+    "text": "Svaka reč sa članom, oblicima i rečenicom u kojoj se pojavila. Zatim ponavljanje po rasporedu.",
+    "link": "Kako radi rečnik"
+  },
+  "progress": {
+    "eyebrow": "Napredak i plan za dan",
+    "titleLight": "Vidiš svoj napredak",
+    "titleBold": "svake nedelje",
+    "text": "Nivo raste iz razgovora, a ne iz testova. Svaki dan te na početnoj čeka kratak plan: reči, zagrevanje, fraze i razgovor.",
+    "m1t": "Nivo od A1 do C1",
+    "m1d": "i koliko je ostalo do sledećeg",
+    "m2t": "Kako zvučiš",
+    "m2d": "gramatika, rečnik, tečnost, razumevanje",
+    "m3t": "Greške po pravilima",
+    "m3d": "vidi se šta nestaje, a šta se ponavlja",
+    "m4t": "Niz dana",
+    "m4d": "i koliko sati si već ispričao",
+    "link": "Šta pokazuje napredak"
+  },
+  "founder": {
+    "eyebrow": "Ko ovo pravi",
+    "quote": "Na kursu su mi govorili da više pričam, a nisam imao s kim. Zato sam napravio Eduviu, isprva samo za sebe.",
+    "name": "Oleh, programer Eduvie",
+    "about": "živi u Nemačkoj i sam se sprema za Prüfung",
+    "link": "O projektu"
+  },
+  "pricing": {
+    "eyebrow": "Cene",
+    "title": "Počni besplatno",
+    "text": "Prvi razgovor sa Thorstenom i analiza posle njega su besplatni. Posle odlučuješ da li ti treba Eduvia Pro.",
+    "free": {
+      "name": "Besplatno",
+      "price": "0 €",
+      "sub": "bez kartice i bez roka",
+      "f1": "Prvi razgovor i njegova analiza",
+      "f2": "Rečnik i kartice",
+      "f3": "Redemittel, do 20 odgovora glasom dnevno",
+      "f4": "Napredak i istorija razgovora",
+      "button": "Preuzmi"
+    },
+    "annual": {
+      "name": "Pro godišnje",
+      "badge": "{trialDays} dana besplatno",
+      "price": "{annualTotal}",
+      "per": "godišnje",
+      "sub": "to je oko {perMonth} mesečno, {savePct}% povoljnije",
+      "f1": "Svi razgovori sa Thorstenom do 50 min",
+      "f2": "Igra uloga, Opiši sliku, Iskorenjivanje grešaka, Planirajmo zajedno (uskoro)",
+      "f3": "Ispravke i nove reči tokom razgovora",
+      "f4": "Thorsten upliće tvoje slabe tačke",
+      "button": "Probaj besplatno"
+    },
+    "monthly": {
+      "name": "Pro mesečno",
+      "price": "{monthly}",
+      "per": "mesečno",
+      "sub": "otkaži bilo kada",
+      "f1": "Sve što ima godišnji Pro",
+      "f2": "Bez probnog perioda",
+      "button": "Uporedi planove"
+    },
+    "renewNote": "Pretplata se automatski obnavlja dok je ne otkažeš u App Store-u ili Google Play-u."
+  },
+  "reviews": {
+    "eyebrow": "Poverenje",
+    "titleLight": "Dobro je znati",
+    "titleBold": "pre preuzimanja",
+    "link": "Pitanja i odgovori",
+    "t1t": "Glas se ne čuva",
+    "t1d": "Ne čuvamo snimke, samo tekst razgovora.",
+    "t2t": "Bez reklama",
+    "t2d": "Ne prodajemo tvoje podatke.",
+    "t3t": "Otkaži bilo kada",
+    "t3d": "U podešavanjima App Store-a ili Google Play-a."
+  }
+}

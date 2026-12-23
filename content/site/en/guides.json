@@ -1,0 +1,31 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Guides",
+    "titleLight": "Guides to speaking",
+    "titleBold": "and the Prüfung",
+    "lead": "Short breakdowns of speaking exam tasks and real-life situations. Each one comes with practice in Eduvia."
+  },
+  "cards": {
+    "c1": {
+      "href": "bild-beschreiben/",
+      "topic": "Describing a picture",
+      "level": "B1",
+      "title": "Bild beschreiben: describing a photo in the exam",
+      "text": "How to start, which phrases to use and how to finish with your own opinion."
+    },
+    "c5": {
+      "href": "beim-arzt/",
+      "topic": "Situations",
+      "level": "A2",
+      "title": "At the doctor: what to say and what to ask",
+      "text": "Symptoms, how long it has lasted, medication and the next Termin."
+    },
+    "c9": {
+      "href": "../compare/",
+      "topic": "Comparison",
+      "title": "Eduvia or a regular AI chat for spoken German",
+      "text": "What each one can do and which suits whom."
+    }
+  }
+}

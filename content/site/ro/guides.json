@@ -1,0 +1,31 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Ghiduri",
+    "titleLight": "Ghiduri pentru conversație",
+    "titleBold": "și Prüfung",
+    "lead": "Analize scurte ale sarcinilor de la proba orală și ale situațiilor din viață. Pentru fiecare există practică în Eduvia."
+  },
+  "cards": {
+    "c1": {
+      "href": "bild-beschreiben/",
+      "topic": "Descrierea imaginii",
+      "level": "B1",
+      "title": "Bild beschreiben: cum descrii o fotografie la proba orală",
+      "text": "Cum începi, ce fraze folosești și cum închei cu propria opinie."
+    },
+    "c5": {
+      "href": "beim-arzt/",
+      "topic": "Situații",
+      "level": "A2",
+      "title": "La medic: ce să spui și ce să întrebi",
+      "text": "Simptome, de cât timp durează, medicamente și următorul Termin."
+    },
+    "c9": {
+      "href": "../compare/",
+      "topic": "Comparație",
+      "title": "Eduvia sau un chat cu AI pentru germana vorbită",
+      "text": "Ce știe fiecare și pentru cine ce se potrivește."
+    }
+  }
+}

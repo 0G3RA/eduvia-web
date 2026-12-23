@@ -1,0 +1,51 @@
+{
+  "metaTitle": "İlerleme · Eduvia",
+  "eyebrow": "İlerleme",
+  "titleLight": "İlerlemeni",
+  "titleBold": "her hafta gör",
+  "lead": "Seviye testlerden değil, sohbetlerden yükselir. Eduvia nasıl duyulduğunu, hangi hataların kaybolduğunu ve şimdiye kadar ne kadar konuştuğunu gösterir.",
+  "heroButton": "Eduvia'yı indir",
+  "heroNote": "İlk sohbet ücretsiz",
+  "tab": {
+    "eyebrow": "Sekmede neler görünür",
+    "titleLight": "Tüm ekranlarda",
+    "titleBold": "tek ölçü",
+    "text": "Tüm rakamlar senin sohbetlerinden hesaplanır. Hafta, ay ya da tüm zamanlar arasında geçiş yap.",
+    "t1": "Seviye",
+    "d1": "A1'den C1'e ve bir sonrakine yüzde kaç kaldığı.",
+    "t2": "Nasıl duyuluyorsun",
+    "d2": "Haftalık dilbilgisi, kelime, akıcılık ve anlama.",
+    "t3": "Bu hafta",
+    "d3": "Gün serisi, sohbet süresi ve sohbet sayısı.",
+    "t4": "Hatalar",
+    "d4": "Kurallara göre dizili, haftalık eğilimiyle.",
+    "t5": "Kelimeler ve ifadeler",
+    "d5": "Sözlükte kaç tane olduğu ve kaçının öğrenildiği.",
+    "t6": "Sohbet geçmişi",
+    "d6": "Her analizi yeniden açabilirsin."
+  },
+  "errors": {
+    "eyebrow": "Hatalar",
+    "titleLight": "Tüm hataların",
+    "titleBold": "kurallara göre",
+    "text": "Haller, artikeller, kelime sırası. Her kural için hatanın yeni mi, tekrar mı ediyor yoksa kayboluyor mu olduğu görünür.",
+    "k1": "Kategoriler",
+    "v1": "haller, fiiller, artikeller ve diğerleri",
+    "k2": "Durum",
+    "v2": "yeni, zayıflıyor ya da aşıldı",
+    "k3": "Eğilim",
+    "v3": "haftada kaç kez"
+  },
+  "plan": {
+    "eyebrow": "Günlük plan",
+    "titleLight": "Uygulamayı açarsın",
+    "titleBold": "ve ne yapacağın belli",
+    "text": "Ana sayfada kısa bir plan seni bekler: kelimeler, ısınma, ifadeler, pratik ve sohbet. Adımlar basitten sohbete doğru ilerler.",
+    "k1": "Kelimeler",
+    "v1": "bugünün önemlileri",
+    "k2": "Hızlı sorular ve Redemittel",
+    "v2": "sohbet öncesi ısınma",
+    "k3": "Pratik ve sohbet",
+    "v3": "günün ana kısmı"
+  }
+}

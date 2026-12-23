@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Progressi · Eduvia",
+  "eyebrow": "Progressi",
+  "titleLight": "Vedi i tuoi progressi",
+  "titleBold": "ogni settimana",
+  "lead": "Il livello cresce con le conversazioni, non con i test. Eduvia mostra come parli, quali errori spariscono e quanto hai già parlato.",
+  "heroButton": "Scarica Eduvia",
+  "heroNote": "La prima conversazione è gratis",
+  "tab": {
+    "eyebrow": "Cosa vedi nella scheda",
+    "titleLight": "Un solo metro",
+    "titleBold": "su tutte le schermate",
+    "text": "Tutti i numeri vengono dalle tue conversazioni. Scegli settimana, mese o tutto il periodo.",
+    "t1": "Livello",
+    "d1": "Dall'A1 al C1 e la percentuale verso il successivo.",
+    "t2": "Come parli",
+    "d2": "Grammatica, lessico, fluidità e comprensione della settimana.",
+    "t3": "Questa settimana",
+    "d3": "Serie di giorni, tempo di conversazione e numero di conversazioni.",
+    "t4": "Errori",
+    "d4": "Ordinati per regola, con l'andamento settimana per settimana.",
+    "t5": "Parole e frasi",
+    "d5": "Quante sono nel vocabolario e quante le hai imparate.",
+    "t6": "Storico conversazioni",
+    "d6": "Puoi riaprire ogni analisi."
+  },
+  "errors": {
+    "eyebrow": "Errori",
+    "titleLight": "Tutti i tuoi errori",
+    "titleBold": "per regola",
+    "text": "Casi, articoli, ordine delle parole. Per ogni regola vedi se l'errore è nuovo, si ripete o sta già sparendo.",
+    "k1": "Categorie",
+    "v1": "casi, verbi, articoli e altro",
+    "k2": "Stato",
+    "v2": "recente, in calo o superata",
+    "k3": "Andamento",
+    "v3": "quante volte a settimana"
+  },
+  "plan": {
+    "eyebrow": "Piano del giorno",
+    "titleLight": "Apri l'app",
+    "titleBold": "e sai cosa fare",
+    "text": "Nella home ti aspetta un breve piano: parole, riscaldamento, frasi, pratica e conversazione. I passi vanno dal più semplice alla conversazione.",
+    "k1": "Parole",
+    "v1": "quelle chiave per oggi",
+    "k2": "Domande veloci e Redemittel",
+    "v2": "riscaldamento prima della conversazione",
+    "k3": "Pratica e conversazione",
+    "v3": "la parte principale della giornata"
+  }
+}

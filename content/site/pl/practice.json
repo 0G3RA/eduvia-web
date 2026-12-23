@@ -1,0 +1,88 @@
+{
+  "metaTitle": "Ćwiczenia · Eduvia",
+  "hero": {
+    "eyebrow": "Ćwiczenia",
+    "titleLight": "Przećwicz rozmowy",
+    "titleBold": "z codzienności",
+    "lead": "Sześć formatów w jednej karcie, wkrótce kolejny. Wybierz, czego dziś potrzebujesz: swobodnie pogadać, przećwiczyć wizytę u lekarza czy nauczyć się gotowych zwrotów.",
+    "button": "Pobierz Eduvię",
+    "note": "Pierwsza rozmowa bezpłatna"
+  },
+  "formats": {
+    "eyebrow": "Formaty",
+    "titleLight": "Rozmowa",
+    "titleBold": "i nauka",
+    "text": "Najpierw formaty, w których rozmawiasz z Thorstenem. Potem te, w których przygotowujesz zwroty do rozmowy.",
+    "c1t": "Swobodna rozmowa",
+    "c1d": "Bez planu i minutnika, na dowolny temat.",
+    "c2t": "Odgrywanie ról",
+    "c2d": "Sytuacje z życia: Jobcenter, lekarz, wynajem.",
+    "c3t": "Wykorzenianie błędów",
+    "c3d": "Rozmowa z Thorstenem na twoich błędach.",
+    "c4t": "Opisz obrazek",
+    "c4d": "Opowiadasz, co widzisz na zdjęciu.",
+    "c5t": "Szybkie pytania",
+    "c5d": "Krótka rozgrzewka, żeby się rozgadać.",
+    "c6t": "Redemittel",
+    "c6d": "Gotowe zwroty do rozmowy i na Prüfung.",
+    "c7t": "Zaplanujmy razem",
+    "c7d": "Ustalasz coś z Thorstenem kwestia po kwestii."
+  },
+  "free": {
+    "eyebrow": "Swobodna rozmowa",
+    "titleLight": "O weekendzie, pracy",
+    "titleBold": "czy newsach",
+    "text": "Zaczynasz mówić, a Thorsten podchwytuje temat. Właśnie tu ludzie spędzają najwięcej czasu.",
+    "link": "Wszystko o rozmowie"
+  },
+  "role": {
+    "eyebrow": "Odgrywanie ról",
+    "titleLight": "Najpierw tutaj,",
+    "titleBold": "potem naprawdę",
+    "text": "Wizyta w Jobcenter, oglądanie mieszkania, rozmowa z sąsiadem. Każda sytuacja ma kroki i cel, a po próbie widzisz ocenę.",
+    "r1n": "Tematy",
+    "r1v": "mieszkanie, praca, zdrowie, urzędy",
+    "r2n": "Kroki",
+    "r2v": "widać, co jeszcze trzeba powiedzieć",
+    "r3n": "Próby",
+    "r3v": "możesz przejść jeszcze raz i porównać"
+  },
+  "plan": {
+    "eyebrow": "Zaplanujmy razem",
+    "titleLight": "Proponujesz, pytasz,",
+    "titleBold": "ustalasz",
+    "text": "Ty i Thorsten planujecie imprezę albo wyjazd. Pytanie, propozycja, pomysł w odpowiedzi: tak jak na Prüfung.",
+    "r1n": "Poziomy",
+    "r1v": "A2, B1 i B2",
+    "r2n": "Przed rozmową",
+    "r2v": "sytuacja, cel i przydatne zwroty"
+  },
+  "bild": {
+    "eyebrow": "Opisz obrazek",
+    "titleLight": "Nie znasz słowa?",
+    "titleBold": "Dotknij zdjęcia",
+    "text": "Zdjęcia z codziennych sytuacji: kasa, dworzec, kuchnia. Dotykasz przedmiotu i widzisz słowo z rodzajnikiem. Potem opisujesz wszystko Thorstenowi.",
+    "r1n": "Punkty na zdjęciu",
+    "r1v": "słowo, rodzajnik, liczba mnoga",
+    "r2n": "Rozmowa",
+    "r2v": "Thorsten pyta, ty opisujesz"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "999",
+    "titleBold": "Redemittel",
+    "text": "Zwroty przychodzą w porcjach. Słuchasz, powtarzasz i od razu używasz ich w krótkiej rozmowie. Starsze zwroty wracają do powtórki.",
+    "r1n": "Tematy",
+    "r1v": "opis zdjęcia, opinia, propozycja, zgoda",
+    "r2n": "Trening",
+    "r2v": "z naciskiem na rozmowę",
+    "r3n": "Moje zwroty",
+    "r3v": "zapisuj te, których potrzebujesz"
+  },
+  "warm": {
+    "eyebrow": "Szybkie pytania",
+    "titleLight": "Rozgrzewka",
+    "titleBold": "na kilka minut",
+    "text": "Thorsten zadaje krótkie pytania jedno po drugim, a ty odpowiadasz na głos. Dobre, żeby się rozgadać przed dłuższą rozmową."
+  }
+}

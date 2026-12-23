@@ -1,0 +1,60 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Comparație",
+    "titleLight": "Eduvia sau un chat cu AI",
+    "titleBold": "pentru germană",
+    "lead": "Un chat știe să vorbească germana. Eduvia e făcută ca din aceste conversații să rămână ceva."
+  },
+  "table": {
+    "eduvia": "Eduvia",
+    "chat": "Un chat obișnuit cu AI",
+    "r1": {
+      "name": "Greșeli",
+      "eduvia": "Le arată chiar în conversație: ce nu e bine, cum e corect și regula.",
+      "chat": "Corectează dacă îi ceri. Des răspunde la conținut și sare peste greșeală."
+    },
+    "r2": {
+      "name": "Cuvinte noi",
+      "eduvia": "Ajung în vocabular cu forme și fraza din conversație. Apoi recapitulare după program.",
+      "chat": "Rămân în chat. Cartonașele trebuie ținute separat."
+    },
+    "r3": {
+      "name": "Puncte slabe",
+      "eduvia": "Ține minte greșelile tale și împletește aceste teme în conversațiile următoare.",
+      "chat": "La fiecare conversație trebuie să explici din nou ce să exersezi."
+    },
+    "r4": {
+      "name": "Formatele de Prüfung",
+      "eduvia": "Descrierea imaginii, Redemittel, jocuri de rol. În curând: Să planificăm împreună.",
+      "chat": "Le poți construi singur, dacă știi formatul și te pricepi la prompturi."
+    },
+    "r5": {
+      "name": "Progres",
+      "eduvia": "Nivelul, notele săptămânii și tendința greșelilor pe reguli.",
+      "chat": "Nu există."
+    },
+    "r6": {
+      "name": "Flexibilitate",
+      "eduvia": "Doar germană și doar practică vorbită.",
+      "chat": "Orice limbă și orice sarcină: texte, traduceri, explicații."
+    }
+  },
+  "fit": {
+    "eyebrow": "Pentru cine ce se potrivește",
+    "titleLight": "Un răspuns cinstit",
+    "titleBold": "fără reclamă",
+    "c1": {
+      "title": "Alege Eduvia dacă",
+      "text": "Vrei să vorbești cu voce tare zilnic, să-ți vezi greșelile și să te pregătești pentru proba orală."
+    },
+    "c2": {
+      "title": "Alege un chat dacă",
+      "text": "Trebuie să traduci o scrisoare, să înțelegi o regulă sau să verifici un text."
+    },
+    "c3": {
+      "title": "Merg și împreună",
+      "text": "Chatul pentru texte și explicații, Eduvia pentru conversație și memoria greșelilor."
+    }
+  }
+}

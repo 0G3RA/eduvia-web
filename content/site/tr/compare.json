@@ -1,0 +1,60 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Karşılaştırma",
+    "titleLight": "Almanca için",
+    "titleBold": "Eduvia mı, yapay zekâ sohbeti mi",
+    "lead": "Sohbet botu Almanca konuşabilir. Eduvia ise bu sohbetlerden geriye bir şey kalsın diye yapıldı."
+  },
+  "table": {
+    "eduvia": "Eduvia",
+    "chat": "Sıradan yapay zekâ sohbeti",
+    "r1": {
+      "name": "Hatalar",
+      "eduvia": "Sohbetin içinde hemen gösterir: neyin yanlış olduğunu, doğrusunu ve kuralı.",
+      "chat": "İstersen düzeltir. Çoğu zaman içeriğe cevap verir, hatayı atlar."
+    },
+    "r2": {
+      "name": "Yeni kelimeler",
+      "eduvia": "Formları ve sohbetteki cümleyle sözlüğe eklenir. Sonra planlı tekrar.",
+      "chat": "Sohbette kalır. Kartları ayrıca tutman gerekir."
+    },
+    "r3": {
+      "name": "Zayıf yanlar",
+      "eduvia": "Hatalarını hatırlar ve bu konuları sonraki sohbetlere yerleştirir.",
+      "chat": "Her sohbette neyi çalışacağını yeniden anlatman gerekir."
+    },
+    "r4": {
+      "name": "Prüfung formatları",
+      "eduvia": "Resim anlatma, Redemittel, rol oyunları. Yakında: Birlikte planlayalım.",
+      "chat": "Formatı biliyor ve komut yazmayı biliyorsan kendin kurabilirsin."
+    },
+    "r5": {
+      "name": "İlerleme",
+      "eduvia": "Seviye, haftalık puanlar ve kurallara göre hata eğilimi.",
+      "chat": "Yok."
+    },
+    "r6": {
+      "name": "Esneklik",
+      "eduvia": "Yalnızca Almanca ve yalnızca konuşma pratiği.",
+      "chat": "Her dil ve her görev: metinler, çeviri, açıklamalar."
+    }
+  },
+  "fit": {
+    "eyebrow": "Kime ne uyar",
+    "titleLight": "Reklamsız",
+    "titleBold": "dürüst bir cevap",
+    "c1": {
+      "title": "Eduvia'yı seç, eğer",
+      "text": "Her gün yüksek sesle konuşmak, hatalarını görmek ve sözlü bölüme hazırlanmak istiyorsan."
+    },
+    "c2": {
+      "title": "Sohbet botunu seç, eğer",
+      "text": "Bir mektubu çevirmen, bir kuralı açıklatman ya da bir metni kontrol ettirmen gerekiyorsa."
+    },
+    "c3": {
+      "title": "İkisi birlikte de olur",
+      "text": "Metinler ve açıklamalar için sohbet botu, konuşma ve hatalarını hatırlamak için Eduvia."
+    }
+  }
+}

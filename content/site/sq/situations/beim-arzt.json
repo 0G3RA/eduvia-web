@@ -1,0 +1,43 @@
+{
+  "sample": true,
+  "back": "Udhëzues · Situata",
+  "chips": { "c1": "Situata", "c2": "A2", "c3": "Shëndeti" },
+  "title": "Te mjeku: çfarë të thuash dhe çfarë të pyesësh",
+  "lead": "Beim Arzt. Katër gjëra që duhet t'i dish të thuash te mjeku, fraza për secilën dhe një dialog i shkurtër.",
+  "needs": {
+    "h": "Çfarë duhet të dish të thuash",
+    "n1": "Të përshkruash simptomat",
+    "n2": "Të thuash sa kohë zgjat",
+    "n3": "Të pyesësh për ilaçet",
+    "n4": "Të caktosh Termin-in e radhës"
+  },
+  "phrases": {
+    "h": "Fraza për vizitën",
+    "p1": { "de": "Ich habe seit drei Tagen …", "uk": "Prej tri ditësh kam …" },
+    "p2": { "de": "Mir ist schwindelig.", "uk": "Më merren mendtë." },
+    "p3": { "de": "Es tut hier weh.", "uk": "Më dhemb këtu." },
+    "p4": { "de": "Wie oft soll ich das nehmen?", "uk": "Sa shpesh duhet ta marr?" },
+    "p5": { "de": "Brauche ich eine Krankschreibung?", "uk": "A më duhet raport mjekësor?" },
+    "p6": { "de": "Wann soll ich wiederkommen?", "uk": "Kur duhet të vij përsëri?" }
+  },
+  "dialog": {
+    "h": "Dialog i shkurtër",
+    "d1": { "role": "Mjeku", "de": "Was fehlt Ihnen?", "uk": "Çfarë ju shqetëson?" },
+    "d2": { "role": "Ti", "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.", "uk": "Prej tri ditësh më dhemb fyti dhe kam temperaturë." },
+    "d3": { "role": "Mjeku", "de": "Haben Sie auch Husten?", "uk": "Keni edhe kollë?" },
+    "d4": { "role": "Ti", "de": "Ja, vor allem nachts.", "uk": "Po, sidomos natën." },
+    "d5": { "role": "Mjeku", "de": "Ich verschreibe Ihnen etwas gegen die Schmerzen.", "uk": "Do t'ju shkruaj diçka kundër dhimbjes." },
+    "d6": { "role": "Ti", "de": "Wie oft soll ich das Medikament nehmen?", "uk": "Sa shpesh duhet ta marr ilaçin?" }
+  },
+  "practice": {
+    "eyebrow": "Praktikë në Eduvia",
+    "title": "Provoje vizitën te mjeku",
+    "text": "Në lojën me role Thorsten luan mjekun. Ti e kalon bisedën hap pas hapi dhe sheh çfarë ke thënë dhe çfarë jo ende.",
+    "button": "Provoje në Eduvia"
+  },
+  "more": {
+    "h": "Lexo më tej",
+    "r1": { "href": "../bild-beschreiben/", "chip": "Përshkrimi i figurës", "title": "Bild beschreiben: si të përshkruash një foto" },
+    "r2": { "href": "../../compare/", "chip": "Krahasimi", "title": "Eduvia apo një chat me IA për gjermanishten e folur" }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Udhëzues",
+    "titleLight": "Udhëzues për bisedën",
+    "titleBold": "dhe Prüfung",
+    "lead": "Analiza të shkurtra të detyrave të pjesës me gojë dhe të situatave nga jeta. Për secilën ka praktikë në Eduvia."
+  },
+  "cards": {
+    "c1": {
+      "href": "bild-beschreiben/",
+      "topic": "Përshkrimi i figurës",
+      "level": "B1",
+      "title": "Bild beschreiben: si të përshkruash një foto",
+      "text": "Si të fillosh, cilat fraza të përdorësh dhe si ta mbyllësh me mendimin tënd."
+    },
+    "c5": {
+      "href": "beim-arzt/",
+      "topic": "Situata",
+      "level": "A2",
+      "title": "Te mjeku: çfarë të thuash dhe çfarë të pyesësh",
+      "text": "Simptomat, sa kohë zgjat, ilaçet dhe Termin-i i radhës."
+    },
+    "c9": {
+      "href": "../compare/",
+      "topic": "Krahasimi",
+      "title": "Eduvia apo një chat me IA për gjermanishten e folur",
+      "text": "Çfarë di secili dhe kujt i përshtatet çfarë."
+    }
+  }
+}

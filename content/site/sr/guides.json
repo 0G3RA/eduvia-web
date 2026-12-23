@@ -1,0 +1,31 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Vodiči",
+    "titleLight": "Vodiči za razgovor",
+    "titleBold": "i Prüfung",
+    "lead": "Kratke analize zadataka usmenog dela i situacija iz života. Uz svaki ide vežba u Eduvii."
+  },
+  "cards": {
+    "c1": {
+      "href": "bild-beschreiben/",
+      "topic": "Opis slike",
+      "level": "B1",
+      "title": "Bild beschreiben: kako opisati fotografiju na usmenom delu",
+      "text": "Odakle početi, koje fraze uzeti i kako završiti sopstvenim mišljenjem."
+    },
+    "c5": {
+      "href": "beim-arzt/",
+      "topic": "Situacije",
+      "level": "A2",
+      "title": "Kod lekara: šta reći i šta pitati",
+      "text": "Simptomi, koliko to traje, lekovi i sledeći Termin."
+    },
+    "c9": {
+      "href": "../compare/",
+      "topic": "Poređenje",
+      "title": "Eduvia ili običan AI čet za govorni nemački",
+      "text": "Šta ko ume i kome šta odgovara."
+    }
+  }
+}

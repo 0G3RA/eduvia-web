@@ -1,0 +1,74 @@
+{
+  "metaTitle": "Talking with Thorsten · Eduvia",
+  "hero": {
+    "eyebrow": "Talking with Thorsten",
+    "titleLight": "You speak out loud.",
+    "titleBold": "About anything",
+    "lead": "Like calling a friend who speaks German. Thorsten listens, answers and adapts to your level, from A1 to C1.",
+    "button": "Download Eduvia",
+    "note": "First conversation is free"
+  },
+  "how": {
+    "eyebrow": "How a conversation goes",
+    "titleLight": "Everything to keep you talking",
+    "titleBold": "when words run out",
+    "text": "A conversation lasts up to 50 minutes. If you get stuck, translation, a hint and a slower pace are right at hand.",
+    "c1t": "Hands-free or tap to talk",
+    "c1d": "Speak freely, like on the phone, or tap the mic when you want to answer.",
+    "c2t": "Doesn't interrupt",
+    "c2d": "Thorsten waits until you finish, even while you search for a word.",
+    "c3t": "Translation in one tap",
+    "c3d": "Didn't catch what he said? The translation appears under the line.",
+    "c4t": "Hint",
+    "c4d": "Don't know what to answer? Thorsten suggests how to start.",
+    "c5t": "Speech speed",
+    "c5d": "Pick the pace that feels comfortable to listen to.",
+    "c6t": "Subtitles",
+    "c6d": "Every line from Thorsten appears as text. You can tap any word."
+  },
+  "fix": {
+    "eyebrow": "The moment you slip",
+    "titleLight": "A mistake?",
+    "titleBold": "Fixed right away",
+    "text": "You see what went wrong, the right version and the rule in one line. The mistake goes straight into your review.",
+    "r1n": "Quick fix",
+    "r1v": "mistake, right version, rule",
+    "r2n": "Sounds more natural",
+    "r2v": "how Germans would say it",
+    "r3n": "Several finds",
+    "r3v": "swipe through all of them, not just the first"
+  },
+  "words": {
+    "eyebrow": "New words",
+    "titleLight": "Add words",
+    "titleBold": "in one tap",
+    "text": "Tap a word in Thorsten's line. You see the translation, article and forms, and one more tap puts the word in your vocabulary.",
+    "link": "How the vocabulary works"
+  },
+  "recap": {
+    "eyebrow": "After the conversation",
+    "titleLight": "After the conversation",
+    "titleBold": "a full breakdown",
+    "text": "Four scores for how you sound, every mistake with an explanation, better phrasing and new words. The breakdown arrives in a few seconds.",
+    "r1n": "How you sound",
+    "r1v": "grammar, vocabulary, fluency, comprehension",
+    "r2n": "Mistakes",
+    "r2v": "with the rule and an example",
+    "r3n": "New words",
+    "r3v": "already in your vocabulary"
+  },
+  "next": {
+    "eyebrow": "What's next",
+    "titleLight": "Weak spots come back",
+    "titleBold": "in the next talk",
+    "text": "Thorsten remembers where you make mistakes and weaves those topics into new conversations until the mistake is gone.",
+    "s1t": "A mistake in conversation",
+    "s1d": "For example, Dativ after mit.",
+    "s2t": "Breakdown and rule",
+    "s2d": "You see what is right and why.",
+    "s3t": "A new conversation",
+    "s3d": "Thorsten asks questions where you will need that rule.",
+    "s4t": "The mistake is gone",
+    "s4d": "Progress shows it doesn't come back anymore."
+  }
+}

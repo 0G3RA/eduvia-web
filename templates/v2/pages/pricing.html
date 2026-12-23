@@ -1,0 +1,67 @@
+<section class="hero g-lilac">
+{{> hero-glows}}
+{{> header}}
+<div class="hero-in" id="main">
+<div class="pr-hero-t">
+<span class="eyebrow eyebrow--hero"><span class="dot" aria-hidden="true"></span>{{page.eyebrow}}</span>
+<h1 class="tt h1-inner"><span class="tt-l">{{page.titleLight}}</span><span class="tt-b">{{page.titleBold}}</span></h1>
+<p class="lead">{{page.lead}}</p>
+</div>
+</div>
+</section>
+<section class="sec pr-plans">
+<div class="pr-grid">
+<div class="pr-card">
+<span class="pr-name">{{page.free.name}}</span>
+<div class="pr-price pr-price--solo">{{page.free.price}}</div>
+<span class="pr-sub">{{page.free.sub}}</span>
+<div class="pr-list"><span>{{page.free.f1}}</span><span>{{page.free.f2}}</span><span>{{page.free.f3}}</span><span>{{page.free.f4}}</span></div>
+<a class="pr-btn-soft" href="{{$.dl}}">{{page.free.button}}</a>
+</div>
+<div class="pr-card pr-card--pro">
+<div class="pr-head"><span class="pr-name">{{page.annual.name}}</span><span class="pr-badge">{{page.annual.badge}}</span></div>
+<div class="pr-pline"><span class="pr-price">{{page.annual.price}}</span><span class="pr-per">{{page.annual.per}}</span></div>
+<span class="pr-sub">{{page.annual.sub}}</span>
+<div class="pr-list"><span>{{page.annual.f1}}</span><span>{{page.annual.f2}}</span><span>{{page.annual.f3}}</span><span>{{page.annual.f4}}</span></div>
+<a class="pr-btn-white" href="{{$.dl}}">{{page.annual.button}}<span class="arw arw--42">{{> i-arrow}}</span></a>
+</div>
+<div class="pr-card">
+<span class="pr-name">{{page.monthly.name}}</span>
+<div class="pr-pline"><span class="pr-price">{{page.monthly.price}}</span><span class="pr-per">{{page.monthly.per}}</span></div>
+<span class="pr-sub">{{page.monthly.sub}}</span>
+<div class="pr-list"><span>{{page.monthly.f1}}</span><span>{{page.monthly.f2}}</span></div>
+<a class="pr-btn-soft" href="{{$.dl}}">{{page.monthly.button}}</a>
+</div>
+</div>
+<p class="pr-note">{{page.renewNote}}</p>
+</section>
+<section class="sec">
+<div class="pr-shead"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.compare.eyebrow}}</span><h2 class="tt h2-sec"><span class="tt-l">{{page.compare.titleLight}}</span><span class="tt-b">{{page.compare.titleBold}}</span></h2></div></div>
+<div class="pr-table"><div class="pr-table-in" role="table" aria-label="{{page.compare.titleLight}} {{page.compare.titleBold}}">
+<div class="pr-th" role="row"><span role="columnheader">{{page.compare.colFeature}}</span><span class="pr-c" role="columnheader"><span class="pr-d">{{page.compare.colFree}}</span><span class="pr-m">{{page.compare.colFreeShort}}</span></span><span class="pr-c pr-th-pro" role="columnheader"><span class="pr-d">{{page.compare.colPro}}</span><span class="pr-m">{{page.compare.colProShort}}</span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r1}}</span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r2}}</span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r3}}</span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r4}}</span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r5}}</span><span class="pr-c" role="cell"><span class="pr-no" aria-label="{{page.compare.no}}">{{page.compare.none}}</span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r6}}</span><span class="pr-c" role="cell"><span class="pr-no" aria-label="{{page.compare.no}}">{{page.compare.none}}</span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r7}}</span><span class="pr-c" role="cell"><span class="pr-no" aria-label="{{page.compare.no}}">{{page.compare.none}}</span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r12}}</span><span class="pr-c" role="cell"><span class="pr-no" aria-label="{{page.compare.no}}">{{page.compare.none}}</span></span><span class="pr-c" role="cell"><span class="soon">{{common.soon}}</span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r8}}</span><span class="pr-c" role="cell"><span class="pr-no" aria-label="{{page.compare.no}}">{{page.compare.none}}</span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r9}}</span><span class="pr-c" role="cell"><span class="pr-no" aria-label="{{page.compare.no}}">{{page.compare.none}}</span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r10}}</span><span class="pr-c" role="cell"><span class="pr-first"><span class="pr-d">{{page.compare.firstOnly}}</span><span class="pr-m">{{page.compare.firstOnlyShort}}</span></span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+<div class="pr-row" role="row"><span class="pr-feat" role="rowheader">{{page.compare.r11}}</span><span class="pr-c" role="cell"><span class="pr-no" aria-label="{{page.compare.no}}">{{page.compare.none}}</span></span><span class="pr-c" role="cell"><span class="pr-yes"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="{{page.compare.yes}}"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></span></div>
+</div></div>
+</section>
+<section class="sec">
+<div class="pr-pay">
+<div class="pr-pay-l"><h2 class="pr-pay-h">{{page.faq.title}}</h2><a class="link-arw" href="{{$.to.help}}">{{page.faq.link}}{{> i-arrow}}</a></div>
+<div class="pr-faq">
+<div class="pr-qa"><h3 class="pr-q">{{page.faq.q1}}</h3><p class="pr-a">{{page.faq.a1}}</p></div>
+<div class="pr-qa"><h3 class="pr-q">{{page.faq.q2}}</h3><p class="pr-a">{{page.faq.a2}}</p></div>
+<div class="pr-qa"><h3 class="pr-q">{{page.faq.q3}}</h3><p class="pr-a">{{page.faq.a3}}</p></div>
+<div class="pr-qa"><h3 class="pr-q">{{page.faq.q4}}</h3><p class="pr-a">{{page.faq.a4}}</p></div>
+<div class="pr-qa"><h3 class="pr-q">{{page.faq.q5}}</h3><p class="pr-a">{{page.faq.a5}}</p></div>
+</div>
+</div>
+</section>

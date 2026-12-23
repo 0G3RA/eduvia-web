@@ -1,0 +1,127 @@
+S0 (110x): width: 7px; height: 7px; border-radius: 50%; background: #0E0D12; box-shadow: 0 0 0 4px rgba(14,13,18,.08)
+S1 (98x): font-size: 15px; line-height: 1.45; color: #4A4656; margin-top: 6px
+S2 (96x): padding: 26px 28px; border-radius: 28px; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(70,50,110,.05), 0 10px 24px rgba(70,50,110,.08)
+S3 (96x): display: flex; flex-direction: column; gap: 10px; margin-top: 16px
+S4 (96x): display: block; height: 10px; width: 100%; border-radius: 5px; background: #ECE8F4
+S5 (96x): display: block; height: 10px; width: 94%; border-radius: 5px; background: #ECE8F4
+S6 (94x): display: block; height: 10px; width: 62%; border-radius: 5px; background: #ECE8F4
+S7 (90x): display: flex; gap: 10px; padding: 7px 0; font-size: 14.5px; line-height: 1.35; color: #3B3846
+S8 (90x): flex: none; width: 22px; font-weight: 800; color: #8A8597
+S9 (90x): padding: 30px 0; border-top: 1px solid #ECE8F4
+S10 (90x): color: #8A8597; margin-right: 10px
+S11 (76x): display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: #66626F
+S12 (72x): margin: 18px 0 0; letter-spacing: -0.04em; line-height: 1.04
+S13 (64x): max-width: 1200px; margin: 0 auto; padding: 56px 20px 0; box-sizing: border-box
+S14 (58x): font-size: 16px; font-weight: 800; letter-spacing: -0.2px
+S15 (54x): font-size: 16px; font-weight: 700
+S16 (50x): font-size: 14px; color: #66626F; text-align: right
+S17 (49x): font-size: 17px; font-weight: 800; letter-spacing: -0.4px
+S18 (48x): font-size: 20px; font-weight: 800; letter-spacing: -0.4px
+S19 (48x): display: block; height: 10px; width: 88%; border-radius: 5px; background: #ECE8F4
+S20 (47x): max-width: 1200px; margin: 0 auto; padding: 80px 40px 0; box-sizing: border-box
+S21 (45x): display: block; font-size: 24px; font-weight: 400; color: #1B1823
+S22 (45x): margin: 0; font-size: 21px; font-weight: 800; letter-spacing: -0.7px; line-height: 1.2
+S23 (45x): margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.7px; line-height: 1.2
+S24 (44x): width: 100%; position: relative; overflow: hidden; background: #F7F5FC; font-family: Manrope, -apple-system, 'SF Pro Text', system-ui, sans-serif; color: #0E0D12; -webkit-font-smoothing: antialiased
+S25 (44x): display: block; font-size: 32px; font-weight: 800
+S26 (44x): display: block; font-size: 56px; font-weight: 800
+S27 (42x): position: absolute; left: -220px; top: -260px; width: 900px; height: 900px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.8), rgba(255,255,255,0))
+S28 (38x): padding: 22px; border-radius: 28px; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(70,50,110,.05), 0 10px 24px rgba(70,50,110,.08); display: flex; flex-direction: column; gap: 10px
+S29 (38x): width: 36px; height: 36px; border-radius: 50%; background: #0E0D12; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800
+S30 (38x): font-size: 14.5px; line-height: 1.45; color: #4A4656
+S31 (38x): display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; border-top: 1px solid #F0ECF5
+S32 (36x): display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: #3B3846
+S33 (34x): height: 22px; padding: 0 9px; border-radius: 7px; background: #F1ECF8; display: inline-flex; align-items: center; font-size: 11.5px; font-weight: 800; color: #3B3846
+S34 (32x): display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px
+S35 (32x): display: flex; flex-wrap: wrap; align-items: stretch; gap: 20px
+S36 (32x): height: 26px; padding: 0 10px; border-radius: 8px; background: #F1ECF8; display: flex; align-items: center; font-size: 12.5px; font-weight: 800; color: #3B3846
+S37 (31x): display: block; font-size: 40px; font-weight: 400; color: #1B1823
+S38 (30x): position: absolute; left: -160px; top: -200px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.7), rgba(255,255,255,0))
+S39 (30x): font-size: 16px; line-height: 1.55; color: #4A4656; margin-top: 8px
+S40 (30x): width: 28px; height: 28px; border-radius: 50%; background: #0E0D12; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center
+S41 (26x): position: absolute; right: -200px; bottom: -320px; width: 760px; height: 760px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.45), rgba(255,255,255,0))
+S42 (26x): padding: 24px 0; border-top: 1px solid #F0ECF5
+S43 (24x): font-size: 17px; font-weight: 800; letter-spacing: -0.2px
+S44 (24x): font-size: 16px; color: #4A4656
+S45 (24x): display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; border-top: 1px solid #F0ECF5; 
+S46 (22x): margin: 22px 0 0; letter-spacing: -0.04em; line-height: 1.04
+S47 (22x): font-size: 16px; font-weight: 800
+S48 (21x): position: relative; max-width: 1200px; margin: 0 auto; padding: 12px 12px 0; box-sizing: border-box
+S49 (21x): position: relative; max-width: 1200px; margin: 0 auto; padding: 24px 40px 0; box-sizing: border-box
+S50 (21x): font-size: 17px; font-weight: 800; letter-spacing: -0.3px
+S51 (20x): font-size: 16.5px; font-weight: 800
+S52 (20x): font-size: 17px; font-weight: 800; letter-spacing: -0.4px; margin-top: 8px
+S53 (20x): display: flex; flex-direction: column; margin-top: 28px; border-radius: 24px; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(70,50,110,.05), 0 10px 24px rgba(70,50,110,.08); padding: 4px 22px; max-width: 480px
+S54 (20x): display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px
+S55 (20x): font-size: 19px; font-weight: 800; letter-spacing: -0.4px; margin-top: 8px
+S56 (18x): display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(70,50,110,.05), 0 10px 24px rgba(70,50,110,.08)
+S57 (18x): display: flex; flex-direction: column; gap: 10px; padding: 22px 24px 24px
+S58 (18x): font-size: 21px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.2
+S59 (18x): font-size: 15px; line-height: 1.45; color: #4A4656
+S60 (18x): margin: 22px 0 0; font-size: 16.5px; line-height: 1.55; color: #4A4656; max-width: 460px
+S61 (18x): margin: 22px 0 0; font-size: 18px; line-height: 1.55; color: #4A4656; max-width: 460px
+S62 (18x): display: flex; align-items: center; gap: 8px; margin-top: 26px; font-size: 16px; font-weight: 800
+S63 (16x): display: flex; align-items: center; gap: 10px; padding: 14px 18px; border-radius: 18px; background: #F1ECF8; font-size: 14.5px; line-height: 1.45; color: #3B3846
+S64 (16x): flex: none; width: 7px; height: 7px; border-radius: 50%; background: #8B47B0
+S65 (16x): display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 700
+S66 (15x): position: relative; margin-bottom: -165px
+S67 (15x): font-size: 19px; font-weight: 800; letter-spacing: -0.3px
+S68 (14x): position: relative; margin-bottom: -90px
+S69 (14x): font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: #66626F
+S70 (14x): display: flex; gap: 12px; font-size: 16.5px; line-height: 1.5; color: #2B2833
+S71 (14x): flex: none; width: 7px; height: 7px; margin-top: 9px; border-radius: 50%; background: #0E0D12
+S72 (14x): flex: none; width: 32px; height: 32px; border-radius: 50%; background: #0E0D12; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 13.5px; font-weight: 800
+S73 (13x): position: relative; max-width: 1200px; margin: 0 auto; padding: 56px 20px 0; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 24px
+S74 (13x): position: relative; max-width: 1200px; margin: 0 auto; padding: 72px 40px 0; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 40px
+S75 (12x): margin: 26px 0 0; font-size: 17px; line-height: 1.5; color: #2B2833; max-width: 520px
+S76 (12x): height: 44px; padding: 0 18px; border-radius: 999px; display: flex; align-items: center; font-size: 14.5px; font-weight: 800; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(70,50,110,.06), 0 4px 12px rgba(70,50,110,.06)
+S77 (12x): display: block; font-size: 42px; font-weight: 400; color: #1B1823
+S78 (12x): margin: 26px 0 0; font-size: 20px; line-height: 1.5; color: #2B2833; max-width: 520px
+S79 (12x): border-top: 1px solid #F0ECF5; display: grid; grid-template-columns: 240px minmax(0, 1fr) minmax(0, 1fr); gap: 24px; padding: 22px 0
+S80 (12x): font-size: 15.5px; line-height: 1.5; color: #2B2833
+S81 (12x): font-size: 15.5px; line-height: 1.5; color: #4A4656
+S82 (12x): height: 56px; padding: 0 18px; border-radius: 16px; border: 1.5px solid #E7E2F0; background: #FFFFFF; font-family: inherit; font-size: 16px; color: #0E0D12; box-sizing: border-box; width: 100%
+S83 (12x): width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg,#E4B7F3,#A9C6FA); color: #0E0D12; display: flex; align-items: center; justify-content: center
+S84 (12x): display: flex; flex-direction: column; gap: 12px; font-size: 15px; font-weight: 600; color: #2B2833
+S85 (12x): font-size: 14.5px; line-height: 1.45; color: #4A4656; margin-top: 4px
+S86 (12x): display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 28px; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(70,50,110,.05), 0 10px 24px rgba(70,50,110,.08)
+S87 (12x): height: 22px; padding: 0 9px; border-radius: 7px; background: #F1ECF8; display: inline-flex; align-items: center; font-size: 11.5px; font-weight: 800; color: #3B3846; align-self: flex-start
+S88 (12x): font-size: 15px; color: #8A8597
+S89 (11x): border-top: 1px solid #F0ECF5; display: grid; grid-template-columns: minmax(0, 1fr) 180px 180px; align-items: center; min-height: 64px; gap: 12px
+S90 (11x): border-top: 1px solid #F0ECF5; display: grid; grid-template-columns: minmax(0, 1fr) 76px 52px; align-items: center; min-height: 64px; gap: 12px
+S91 (10x): position: relative; background: linear-gradient(165deg, #F3C6F7 0%, #CDBBFA 48%, #A9C9FB 100%); overflow: hidden
+S92 (10x): display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 44px
+S93 (10x): position: absolute; left: 50%; top: 0; margin-left: -160px
+S94 (10x): display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 20px; margin-top: 44px
+S95 (10x): display: inline-flex; align-items: center; justify-content: space-between; gap: 18px; height: 64px; padding: 0 8px 0 28px; border-radius: 999px; background: #0E0D12; color: #FFFFFF; font-size: 17px; font-weight: 800; box-shadow: 0 12px 26px rgba(14,13,18,.24); margin-top: 36px
+S96 (10x): margin: 20px 0 0; font-size: 14.5px; font-weight: 600; color: #3B3846
+S97 (10x): flex: 1 1 480px; display: flex; flex-direction: column; justify-content: center; padding: 24px 0 24px 44px; box-sizing: border-box
+S98 (10x): font-size: 12.5px; font-weight: 800; color: #66626F
+S99 (10x): flex: 1 1 100%; display: flex; flex-direction: column; justify-content: center; padding: 28px 0 0; box-sizing: border-box
+S100 (10x): max-width: 1200px; margin: 0 auto; padding: 76px 40px 0; box-sizing: border-box
+S101 (10x): margin: 18px 0 0; font-size: 15.5px; font-weight: 600; color: #3B3846
+S102 (10x): padding: 28px 0; border-top: 1px solid #ECE8F4
+S103 (10x): margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.6px
+S104 (10x): height: 26px; padding: 0 11px; border-radius: 8px; background: rgba(255,255,255,.8); display: inline-flex; align-items: center; font-size: 12.5px; font-weight: 800; color: #2B2833
+S105 (10x): display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 14px 0; border-top: 1px solid #F0ECF5
+S106 (10x): display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; padding: 16px 0; border-top: 1px solid #F0ECF5
+S107 (9x): flex: 1 1 100%; position: relative; height: 560px; min-width: 0
+S108 (9x): display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 48px; padding: 0 14px; border-radius: 14px; font-size: 15.5px; font-weight: 600; 
+S109 (8x): position: absolute; left: 0; top: 70px; transform: rotate(-5deg); transform-origin: 50% 60%
+S110 (8x): position: absolute; left: 228px; top: 0
+S111 (8x): position: relative; background: linear-gradient(165deg, #FAD3BD 0%, #EFC3EE 52%, #C9B8FA 100%); overflow: hidden
+S112 (8x): display: flex; align-items: center; height: 64px; padding: 0 32px; border-radius: 999px; background: #0E0D12; color: #FFFFFF; box-shadow: 0 12px 26px rgba(14,13,18,.24)
+S113 (8x): display: flex; flex-direction: column
+S114 (8x): font-size: 11.5px; font-weight: 600; opacity: .7
+S115 (8x): font-size: 14.5px; color: #4A4656; margin-top: 8px; line-height: 1.4
+S116 (8x): font-size: 14px; color: #66626F
+S117 (8x): font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: #3B3846
+S118 (8x): padding: 18px 20px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(70,50,110,.05), 0 8px 20px rgba(70,50,110,.07)
+S119 (8x): font-size: 14px; color: #66626F; margin-top: 4px; line-height: 1.4
+S120 (8x): font-size: 14.5px; color: #66626F; margin-top: 10px
+S121 (8x): display: flex; flex-direction: column; gap: 12px; margin-top: 26px; font-size: 15.5px; line-height: 1.4; color: #2B2833
+S122 (8x): display: flex; align-items: baseline; gap: 10px; margin-top: 18px
+S123 (8x): display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 60px; padding: 0 22px; border-radius: 20px; background: rgba(255,255,255,.72); border: 1px solid rgba(255,255,255,.95); font-size: 16px; font-weight: 800
+S124 (8x): display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(70,50,110,.05), 0 10px 24px rgba(70,50,110,.08)
+S125 (8x): padding: 4px 24px; border-radius: 28px; background: #FFFFFF; box-shadow: 0 0 0 1px rgba(70,50,110,.05), 0 10px 24px rgba(70,50,110,.08)
+S126 (8x): display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; 

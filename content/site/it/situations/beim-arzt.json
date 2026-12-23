@@ -1,0 +1,43 @@
+{
+  "sample": true,
+  "back": "Guide · Situazioni",
+  "chips": { "c1": "Situazioni", "c2": "A2", "c3": "Salute" },
+  "title": "Dal medico: cosa dire e cosa chiedere",
+  "lead": "Beim Arzt. Quattro cose da saper dire durante la visita, le frasi per ognuna e un breve dialogo.",
+  "needs": {
+    "h": "Cosa devi saper dire",
+    "n1": "Descrivere i sintomi",
+    "n2": "Dire da quanto dura",
+    "n3": "Chiedere dei farmaci",
+    "n4": "Fissare il prossimo Termin"
+  },
+  "phrases": {
+    "h": "Frasi per la visita",
+    "p1": { "de": "Ich habe seit drei Tagen …", "uk": "Da tre giorni ho …" },
+    "p2": { "de": "Mir ist schwindelig.", "uk": "Mi gira la testa." },
+    "p3": { "de": "Es tut hier weh.", "uk": "Mi fa male qui." },
+    "p4": { "de": "Wie oft soll ich das nehmen?", "uk": "Quante volte devo prenderlo?" },
+    "p5": { "de": "Brauche ich eine Krankschreibung?", "uk": "Mi serve un certificato di malattia?" },
+    "p6": { "de": "Wann soll ich wiederkommen?", "uk": "Quando devo tornare?" }
+  },
+  "dialog": {
+    "h": "Un breve dialogo",
+    "d1": { "role": "Medico", "de": "Was fehlt Ihnen?", "uk": "Che disturbi ha?" },
+    "d2": { "role": "Tu", "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber.", "uk": "Da tre giorni ho mal di gola e la febbre." },
+    "d3": { "role": "Medico", "de": "Haben Sie auch Husten?", "uk": "Ha anche la tosse?" },
+    "d4": { "role": "Tu", "de": "Ja, vor allem nachts.", "uk": "Sì, soprattutto di notte." },
+    "d5": { "role": "Medico", "de": "Ich verschreibe Ihnen etwas gegen die Schmerzen.", "uk": "Le prescrivo qualcosa contro il dolore." },
+    "d6": { "role": "Tu", "de": "Wie oft soll ich das Medikament nehmen?", "uk": "Quante volte devo prendere il farmaco?" }
+  },
+  "practice": {
+    "eyebrow": "Pratica in Eduvia",
+    "title": "Prova la visita dal medico",
+    "text": "Nel gioco di ruolo Thorsten fa il medico. Affronti la conversazione passo per passo e vedi cosa hai già detto e cosa no.",
+    "button": "Provala in Eduvia"
+  },
+  "more": {
+    "h": "Continua a leggere",
+    "r1": { "href": "../bild-beschreiben/", "chip": "Descrizione dell'immagine", "title": "Bild beschreiben: come descrivere una foto" },
+    "r2": { "href": "../../compare/", "chip": "Confronto", "title": "Eduvia o una chat con l'IA per il tedesco parlato" }
+  }
+}

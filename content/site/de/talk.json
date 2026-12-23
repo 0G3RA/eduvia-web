@@ -1,0 +1,74 @@
+{
+  "metaTitle": "Gespräch mit Thorsten · Eduvia",
+  "hero": {
+    "eyebrow": "Gespräch mit Thorsten",
+    "titleLight": "Du sprichst laut.",
+    "titleBold": "Über alles Mögliche",
+    "lead": "Wie ein Anruf bei einem Freund, der Deutsch spricht. Thorsten hört zu, antwortet und passt sich deinem Niveau an, von A1 bis C1.",
+    "button": "Eduvia laden",
+    "note": "Erstes Gespräch kostenlos"
+  },
+  "how": {
+    "eyebrow": "So läuft ein Gespräch",
+    "titleLight": "Alles, damit du nicht schweigst,",
+    "titleBold": "wenn dir Wörter fehlen",
+    "text": "Ein Gespräch dauert bis zu 50 Minuten. Wenn du hängen bleibst, helfen Übersetzung, Tipp und ein langsameres Tempo.",
+    "c1t": "Freihändig oder Tippen",
+    "c1d": "Sprich frei wie am Telefon oder drück auf das Mikrofon, wenn du antworten willst.",
+    "c2t": "Er unterbricht nicht",
+    "c2d": "Thorsten wartet, bis du fertig bist, auch wenn du ein Wort suchst.",
+    "c3t": "Übersetzung per Tipp",
+    "c3d": "Nicht verstanden, was er gesagt hat? Die Übersetzung erscheint unter dem Satz.",
+    "c4t": "Tipp",
+    "c4d": "Du weißt nicht, was du antworten sollst? Thorsten schlägt vor, wie du anfangen kannst.",
+    "c5t": "Sprechtempo",
+    "c5d": "Wähl das Tempo, in dem du gut zuhören kannst.",
+    "c6t": "Untertitel",
+    "c6d": "Jeden Satz von Thorsten siehst du als Text. Du kannst auf ein Wort tippen."
+  },
+  "fix": {
+    "eyebrow": "Im Moment des Fehlers",
+    "titleLight": "Ein Fehler?",
+    "titleBold": "Sofort korrigiert",
+    "text": "Du siehst, was falsch war, die richtige Variante und die Regel in einer Zeile. Der Fehler kommt sofort in deine Wiederholung.",
+    "r1n": "Schnelle Korrektur",
+    "r1v": "Fehler, richtig, Regel",
+    "r2n": "Klingt natürlicher",
+    "r2v": "wie Deutsche es sagen würden",
+    "r3n": "Mehrere Funde",
+    "r3v": "du blätterst durch alle, nicht nur den ersten"
+  },
+  "words": {
+    "eyebrow": "Neue Wörter",
+    "titleLight": "Wörter aus dem Gespräch",
+    "titleBold": "per Tipp sichern",
+    "text": "Tippe auf ein Wort in Thorstens Satz. Du siehst Übersetzung, Artikel und Formen, und mit einem Tipp ist das Wort in deinem Wörterbuch.",
+    "link": "So funktioniert das Wörterbuch"
+  },
+  "recap": {
+    "eyebrow": "Nach dem Gespräch",
+    "titleLight": "Nach dem Gespräch",
+    "titleBold": "die volle Analyse",
+    "text": "Vier Bewertungen, wie du klingst, jeder Fehler mit Erklärung, bessere Formulierungen und neue Wörter. Die Auswertung kommt in wenigen Sekunden.",
+    "r1n": "So klingst du",
+    "r1v": "Grammatik, Wortschatz, Flüssigkeit, Verstehen",
+    "r2n": "Fehler",
+    "r2v": "mit Regel und Beispiel",
+    "r3n": "Neue Wörter",
+    "r3v": "schon im Wörterbuch"
+  },
+  "next": {
+    "eyebrow": "Wie es weitergeht",
+    "titleLight": "Schwächen kommen zurück",
+    "titleBold": "im nächsten Gespräch",
+    "text": "Thorsten merkt sich, wo du Fehler machst, und baut diese Themen in neue Gespräche ein, bis der Fehler verschwindet.",
+    "s1t": "Fehler im Gespräch",
+    "s1d": "Zum Beispiel Dativ nach mit.",
+    "s2t": "Auswertung und Regel",
+    "s2d": "Du siehst, wie es richtig ist und warum.",
+    "s3t": "Neues Gespräch",
+    "s3d": "Thorsten stellt Fragen, bei denen du diese Regel brauchst.",
+    "s4t": "Der Fehler verschwindet",
+    "s4d": "Im Fortschritt siehst du, dass er sich nicht mehr wiederholt."
+  }
+}

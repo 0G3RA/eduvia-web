@@ -1,0 +1,31 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "titleLight": "Ratgeber für Gespräch",
+    "titleBold": "und Prüfung",
+    "lead": "Kurze Erklärungen zu Aufgaben aus dem mündlichen Teil und zu Situationen aus dem Alltag. Zu jeder gibt es Übungen in Eduvia."
+  },
+  "cards": {
+    "c1": {
+      "href": "bild-beschreiben/",
+      "topic": "Bild beschreiben",
+      "level": "B1",
+      "title": "Bild beschreiben: So gelingt die Fotobeschreibung",
+      "text": "Womit du anfängst, welche Wendungen du nimmst und wie du mit deiner Meinung endest."
+    },
+    "c5": {
+      "href": "beim-arzt/",
+      "topic": "Situationen",
+      "level": "A2",
+      "title": "Beim Arzt: Was du sagst und was du fragst",
+      "text": "Symptome, wie lange es schon dauert, Medikamente und der nächste Termin."
+    },
+    "c9": {
+      "href": "../compare/",
+      "topic": "Vergleich",
+      "title": "Eduvia oder normaler KI-Chat für gesprochenes Deutsch",
+      "text": "Was beide können und was zu wem passt."
+    }
+  }
+}

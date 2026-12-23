@@ -1,0 +1,74 @@
+{
+  "metaTitle": "Thorsten ile sohbet · Eduvia",
+  "hero": {
+    "eyebrow": "Thorsten ile sohbet",
+    "titleLight": "Yüksek sesle konuşursun.",
+    "titleBold": "Her konuda",
+    "lead": "Almanca konuşan bir arkadaşı aramak gibi. Thorsten dinler, cevap verir ve A1'den C1'e kadar seviyene uyum sağlar.",
+    "button": "Eduvia'yı indir",
+    "note": "İlk sohbet ücretsiz"
+  },
+  "how": {
+    "eyebrow": "Sohbet nasıl geçer",
+    "titleLight": "Kelimeler yetmediğinde",
+    "titleBold": "susmaman için her şey",
+    "text": "Bir sohbet 50 dakikaya kadar sürer. Takılırsan çeviri, ipucu ve daha yavaş tempo elinin altında.",
+    "c1t": "Sesli ya da dokunarak",
+    "c1d": "Telefondaymış gibi serbestçe konuş ya da cevap vermek istediğinde mikrofona bas.",
+    "c2t": "Sözünü kesmez",
+    "c2d": "Thorsten, kelime arıyor olsan bile sözünü bitirmeni bekler.",
+    "c3t": "Tek dokunuşla çeviri",
+    "c3d": "Ne dediğini anlamadın mı? Çeviri cümlenin altında belirir.",
+    "c4t": "İpucu",
+    "c4d": "Ne cevap vereceğini bilmiyor musun? Thorsten nereden başlayacağını önerir.",
+    "c5t": "Konuşma hızı",
+    "c5d": "Dinlemesi sana rahat gelen tempoyu seç.",
+    "c6t": "Altyazı",
+    "c6d": "Thorsten'in her cümlesi metin olarak görünür. Kelimeye dokunabilirsin."
+  },
+  "fix": {
+    "eyebrow": "Hata anında",
+    "titleLight": "Hata mı?",
+    "titleBold": "Hemen düzeltiriz",
+    "text": "Neyi yanlış söylediğini, doğrusunu ve kuralı tek satırda görürsün. Hata hemen tekrar listene eklenir.",
+    "r1n": "Hızlı düzeltme",
+    "r1v": "hata, doğrusu, kural",
+    "r2n": "Daha doğal duyulur",
+    "r2v": "Almanların söyleyeceği gibi",
+    "r3n": "Birden fazla bulgu",
+    "r3v": "sadece ilkini değil, hepsini kaydırırsın"
+  },
+  "words": {
+    "eyebrow": "Yeni kelimeler",
+    "titleLight": "Sohbetten kelimeleri",
+    "titleBold": "dokunarak ekle",
+    "text": "Thorsten'in cümlesindeki bir kelimeye dokun. Çevirisini, artikelini ve formlarını görürsün, tek dokunuşla da kelime sözlüğüne girer.",
+    "link": "Sözlük nasıl çalışır"
+  },
+  "recap": {
+    "eyebrow": "Sohbetten sonra",
+    "titleLight": "Sohbetten sonra",
+    "titleBold": "tam analiz",
+    "text": "Nasıl duyulduğuna dair dört puan, açıklamasıyla her hata, daha iyi ifadeler ve yeni kelimeler. Analiz birkaç saniyede gelir.",
+    "r1n": "Nasıl duyuluyorsun",
+    "r1v": "dilbilgisi, kelime, akıcılık, anlama",
+    "r2n": "Hatalar",
+    "r2v": "kural ve örnekle",
+    "r3n": "Yeni kelimeler",
+    "r3v": "zaten sözlükte"
+  },
+  "next": {
+    "eyebrow": "Sonra ne olur",
+    "titleLight": "Zayıf yanın geri gelir",
+    "titleBold": "bir sonraki sohbette",
+    "text": "Thorsten nerede hata yaptığını hatırlar ve hata kaybolana kadar bu konuları yeni sohbetlere yerleştirir.",
+    "s1t": "Sohbette hata",
+    "s1d": "Örneğin mit'ten sonra Dativ.",
+    "s2t": "Analiz ve kural",
+    "s2d": "Doğrusunu ve nedenini görürsün.",
+    "s3t": "Yeni sohbet",
+    "s3d": "Thorsten bu kuralın gerekeceği sorular sorar.",
+    "s4t": "Hata kaybolur",
+    "s4d": "İlerleme ekranında artık tekrarlanmadığı görünür."
+  }
+}

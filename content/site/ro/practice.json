@@ -1,0 +1,88 @@
+{
+  "metaTitle": "Practică · Eduvia",
+  "hero": {
+    "eyebrow": "Practică",
+    "titleLight": "Exersează conversații",
+    "titleBold": "din viața reală",
+    "lead": "Șase formate într-o singură filă, iar în curând încă unul. Alegi ce-ți trebuie azi: o conversație liberă, repetiția unei vizite la medic sau fraze gata făcute.",
+    "button": "Descarcă Eduvia",
+    "note": "Prima conversație e gratuită"
+  },
+  "formats": {
+    "eyebrow": "Formate",
+    "titleLight": "Conversație",
+    "titleBold": "și învățare",
+    "text": "Întâi vin formatele în care vorbești cu Thorsten. Apoi cele în care îți pregătești fraze pentru conversație.",
+    "c1t": "Conversație liberă",
+    "c1d": "Fără plan și fără cronometru, pe orice temă.",
+    "c2t": "Joc de rol",
+    "c2d": "Situații din viață: Jobcenter, medic, chirie.",
+    "c3t": "Eliminarea greșelilor",
+    "c3d": "O conversație cu Thorsten pe greșelile tale.",
+    "c4t": "Descrie o imagine",
+    "c4d": "Povestești ce vezi în fotografie.",
+    "c5t": "Întrebări rapide",
+    "c5d": "O scurtă încălzire, ca să te pornești.",
+    "c6t": "Redemittel",
+    "c6d": "Fraze gata făcute pentru conversație și Prüfung.",
+    "c7t": "Să planificăm împreună",
+    "c7d": "Cazi de acord cu Thorsten, replică după replică."
+  },
+  "free": {
+    "eyebrow": "Conversație liberă",
+    "titleLight": "Despre weekend, serviciu",
+    "titleBold": "sau știri",
+    "text": "Începi să vorbești, iar Thorsten preia tema. Aici petrec oamenii cel mai mult timp.",
+    "link": "Totul despre conversație"
+  },
+  "role": {
+    "eyebrow": "Joc de rol",
+    "titleLight": "Întâi aici,",
+    "titleBold": "apoi în realitate",
+    "text": "Programarea la Jobcenter, vizionarea unei locuințe, o discuție cu vecinul. Fiecare situație are pași și un obiectiv, iar după încercare îți vezi nota.",
+    "r1n": "Teme",
+    "r1v": "locuință, muncă, sănătate, instituții",
+    "r2n": "Pași",
+    "r2v": "vezi ce mai trebuie spus",
+    "r3n": "Încercări",
+    "r3v": "o poți relua și compara"
+  },
+  "plan": {
+    "eyebrow": "Să planificăm împreună",
+    "titleLight": "Propui, întrebi,",
+    "titleBold": "cădeți de acord",
+    "text": "Tu și Thorsten planificați o petrecere sau o excursie. Întrebare, propunere, o idee în schimb: exact cum se întâmplă la Prüfung.",
+    "r1n": "Niveluri",
+    "r1v": "A2, B1 și B2",
+    "r2n": "Înainte de conversație",
+    "r2v": "situația, obiectivul și fraze utile"
+  },
+  "bild": {
+    "eyebrow": "Descrie o imagine",
+    "titleLight": "Nu știi un cuvânt?",
+    "titleBold": "Atinge fotografia",
+    "text": "Fotografii din situații de zi cu zi: casa de marcat, gara, bucătăria. Atingi un obiect și vezi cuvântul cu articol. Apoi îi descrii totul lui Thorsten.",
+    "r1n": "Puncte pe fotografie",
+    "r1v": "cuvânt, articol, plural",
+    "r2n": "Conversația",
+    "r2v": "Thorsten întreabă, tu descrii"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "999",
+    "titleBold": "Redemittel",
+    "text": "Frazele vin pe porții. Asculți, repeți și le folosești imediat într-o conversație scurtă. Frazele vechi revin la recapitulare.",
+    "r1n": "Teme",
+    "r1v": "descrierea fotografiei, opinie, propunere, acord",
+    "r2n": "Exersare",
+    "r2v": "cu accent pe conversație",
+    "r3n": "Expresiile mele",
+    "r3v": "păstrează-le pe cele de care ai nevoie"
+  },
+  "warm": {
+    "eyebrow": "Întrebări rapide",
+    "titleLight": "Încălzire",
+    "titleBold": "de câteva minute",
+    "text": "Thorsten pune întrebări scurte una după alta, iar tu răspunzi cu voce tare. Bun ca să te pornești înaintea unei conversații lungi."
+  }
+}

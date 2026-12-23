@@ -1,0 +1,43 @@
+<section class="hero g-peach">
+{{> hero-glows}}
+{{> header}}
+<div class="hero-in" id="main">
+<div class="ab-hero-t">
+<span class="eyebrow eyebrow--hero"><span class="dot" aria-hidden="true"></span>{{page.eyebrow}}</span>
+<h1 class="tt ab-h1"><span class="tt-l">{{page.titleLight}}</span><span class="tt-b">{{page.titleBold}}</span></h1>
+<p class="lead">{{page.lead}}</p>
+</div>
+</div>
+</section>
+<section class="sec ab-story-sec">
+<div class="ab-story">
+<div class="ab-story-t">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.story.eyebrow}}</span>
+<h2 class="ab-h2">{{page.story.title}}</h2>
+<p class="ab-p ab-p1">{{page.story.p1}}</p>
+<p class="ab-p ab-p2">{{page.story.p2}}</p>
+<a class="ab-link" href="{{$.threads}}">{{page.story.link}}{{> i-arrow}}</a>
+</div>
+</div>
+</section>
+<section class="sec">
+<div class="ab-shead"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.path.eyebrow}}</span><h2 class="tt h2-sec"><span class="tt-l">{{page.path.titleLight}}</span><span class="tt-b">{{page.path.titleBold}}</span></h2></div></div>
+<ol class="ab-steps">
+<li class="ab-step"><span class="ab-num" aria-hidden="true">1</span><span class="ab-st">{{page.path.t1}}</span><span class="ab-sd">{{page.path.d1}}</span></li>
+<li class="ab-step"><span class="ab-num" aria-hidden="true">2</span><span class="ab-st">{{page.path.t2}}</span><span class="ab-sd">{{page.path.d2}}</span></li>
+<li class="ab-step"><span class="ab-num" aria-hidden="true">3</span><span class="ab-st">{{page.path.t3}}</span><span class="ab-sd">{{page.path.d3}}</span></li>
+<li class="ab-step"><span class="ab-num" aria-hidden="true">4</span><span class="ab-st">{{page.path.t4}}</span><span class="ab-sd">{{page.path.d4}}</span></li>
+<li class="ab-step"><span class="ab-num" aria-hidden="true">5</span><span class="ab-st">{{page.path.t5}}</span><span class="ab-sd">{{page.path.d5}}</span></li>
+</ol>
+</section>
+<section class="sec">
+<div class="ab-shead"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.values.eyebrow}}</span><h2 class="tt h2-sec"><span class="tt-l">{{page.values.titleLight}}</span><span class="tt-b">{{page.values.titleBold}}</span></h2></div></div>
+<div class="ab-grid">
+<div class="ab-card"><h3 class="ab-ct">{{page.values.t1}}</h3><p class="ab-cd">{{page.values.d1}}</p></div>
+<div class="ab-card"><h3 class="ab-ct">{{page.values.t2}}</h3><p class="ab-cd">{{page.values.d2}}</p></div>
+<div class="ab-card"><h3 class="ab-ct">{{page.values.t3}}</h3><p class="ab-cd">{{page.values.d3}}</p></div>
+<div class="ab-card"><h3 class="ab-ct">{{page.values.t4}}</h3><p class="ab-cd">{{page.values.d4}}</p></div>
+<div class="ab-card"><h3 class="ab-ct">{{page.values.t5}}</h3><p class="ab-cd">{{page.values.d5}}</p></div>
+<div class="ab-card"><h3 class="ab-ct">{{page.values.t6}}</h3><p class="ab-cd">{{page.values.d6}}</p></div>
+</div>
+</section>

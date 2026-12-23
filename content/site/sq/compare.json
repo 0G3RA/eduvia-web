@@ -1,0 +1,60 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Krahasimi",
+    "titleLight": "Eduvia apo një chat me IA",
+    "titleBold": "për gjermanishten",
+    "lead": "Chat-i di të flasë gjermanisht. Eduvia është bërë që nga këto biseda të mbetet diçka."
+  },
+  "table": {
+    "eduvia": "Eduvia",
+    "chat": "Chat i zakonshëm me IA",
+    "r1": {
+      "name": "Gabimet",
+      "eduvia": "I tregon menjëherë gjatë bisedës: çfarë nuk shkon, si është saktë dhe rregullin.",
+      "chat": "Ndreq nëse ia kërkon. Shpesh i përgjigjet përmbajtjes dhe gabimin e kapërcen."
+    },
+    "r2": {
+      "name": "Fjalë të reja",
+      "eduvia": "Shtohen në fjalor me format dhe frazën nga biseda. Pastaj përsëritje sipas planit.",
+      "chat": "Mbeten në chat. Kartat duhet t'i mbash veçmas."
+    },
+    "r3": {
+      "name": "Pikat e dobëta",
+      "eduvia": "Mban mend gabimet e tua dhe i fut këto tema në bisedat e radhës.",
+      "chat": "Në çdo bisedë duhet t'i shpjegosh nga e para çfarë të stërvitë."
+    },
+    "r4": {
+      "name": "Formatet e Prüfung",
+      "eduvia": "Përshkrimi i figurës, Redemittel, lojëra me role. Së shpejti: Planifikojmë bashkë.",
+      "chat": "Mund t'i ndërtosh vetë, nëse e njeh formatin dhe di të shkruash kërkesa."
+    },
+    "r5": {
+      "name": "Progresi",
+      "eduvia": "Niveli, vlerësimet e javës dhe trendi i gabimeve sipas rregullave.",
+      "chat": "Nuk ka."
+    },
+    "r6": {
+      "name": "Fleksibiliteti",
+      "eduvia": "Vetëm gjermanisht dhe vetëm praktikë e të folurit.",
+      "chat": "Çdo gjuhë dhe çdo detyrë: tekste, përkthime, shpjegime."
+    }
+  },
+  "fit": {
+    "eyebrow": "Kujt i përshtatet çfarë",
+    "titleLight": "Përgjigje e sinqertë",
+    "titleBold": "pa reklamë",
+    "c1": {
+      "title": "Zgjidh Eduvia, nëse",
+      "text": "Do të flasësh me zë çdo ditë, të shohësh gabimet e tua dhe të përgatitesh për pjesën me gojë."
+    },
+    "c2": {
+      "title": "Zgjidh chat-in, nëse",
+      "text": "Të duhet të përkthesh një letër, të shpjegosh një rregull ose të kontrollosh një tekst."
+    },
+    "c3": {
+      "title": "Mund edhe bashkë",
+      "text": "Chat-i për tekste dhe shpjegime, Eduvia për bisedën dhe kujtesën e gabimeve."
+    }
+  }
+}

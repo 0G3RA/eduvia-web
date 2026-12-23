@@ -1,0 +1,22 @@
+{
+  "metaTitle": "Nie znaleziono strony · Eduvia",
+  "metaDescription": "Tej strony nie ma. Wróć na stronę główną Eduvii albo wybierz, dokąd dalej.",
+  "code": "404",
+  "titleLight": "Błąd?",
+  "titleBold": "Poprawimy od razu",
+  "text": "Tej strony nie ma. Wróć na stronę główną albo wybierz, dokąd dalej.",
+  "home": "Na stronę główną",
+  "cardLabel": "Poprawka",
+  "cardTitle": "Adres · takiej strony nie ma",
+  "openedLabel": "Otwarto",
+  "openedHost": "geteduvia.com/",
+  "openedPath": "ta-strona",
+  "rightLabel": "Poprawnie",
+  "rightHost": "geteduvia.com",
+  "ruleLabel": "Reguła",
+  "ruleText": "Stronę przeniesiono albo w adresie jest literówka. Zdarza się nawet na C1.",
+  "practice": "Ćwiczenia",
+  "guides": "Poradniki",
+  "pricing": "Cennik",
+  "help": "Pomoc"
+}

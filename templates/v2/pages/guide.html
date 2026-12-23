@@ -1,0 +1,55 @@
+<section class="hero g-green">
+<div class="glow-a" aria-hidden="true"></div>
+{{> header}}
+<div class="ar-hero" id="main">
+<a class="ar-back" href="{{$.to.guides}}">{{page.back}}</a>
+<div class="ar-chips"><span class="ar-chip">{{page.chips.c1}}</span><span class="ar-chip">{{page.chips.c2}}</span></div>
+<h1 class="ar-h1">{{page.title}}</h1>
+<p class="ar-lead">{{page.lead}}</p>
+</div>
+</section>
+<article class="ar">
+<h2 class="ar-h2">{{page.parts.h}}</h2>
+<p class="ar-p">{{page.parts.text}}</p>
+<div class="ar-steps">
+<div class="ar-step"><span class="ar-num">1</span><div class="ar-step-t">{{page.parts.s1.title}}</div><div class="ar-step-d">{{page.parts.s1.text}}</div></div>
+<div class="ar-step"><span class="ar-num">2</span><div class="ar-step-t">{{page.parts.s2.title}}</div><div class="ar-step-d">{{page.parts.s2.text}}</div></div>
+<div class="ar-step"><span class="ar-num">3</span><div class="ar-step-t">{{page.parts.s3.title}}</div><div class="ar-step-d">{{page.parts.s3.text}}</div></div>
+</div>
+<h2 class="ar-h2">{{page.phrases.h}}</h2>
+<div class="ar-phrases">
+<div class="ar-row"><span lang="de" class="ar-de">{{page.phrases.p1.de}}</span><span class="ar-uk">{{page.phrases.p1.uk}}</span></div>
+<div class="ar-row"><span lang="de" class="ar-de">{{page.phrases.p2.de}}</span><span class="ar-uk">{{page.phrases.p2.uk}}</span></div>
+<div class="ar-row"><span lang="de" class="ar-de">{{page.phrases.p3.de}}</span><span class="ar-uk">{{page.phrases.p3.uk}}</span></div>
+<div class="ar-row"><span lang="de" class="ar-de">{{page.phrases.p4.de}}</span><span class="ar-uk">{{page.phrases.p4.uk}}</span></div>
+<div class="ar-row"><span lang="de" class="ar-de">{{page.phrases.p5.de}}</span><span class="ar-uk">{{page.phrases.p5.uk}}</span></div>
+<div class="ar-row"><span lang="de" class="ar-de">{{page.phrases.p6.de}}</span><span class="ar-uk">{{page.phrases.p6.uk}}</span></div>
+</div>
+<h2 class="ar-h2">{{page.example.h}}</h2>
+<div class="ar-example">
+<p lang="de" class="ar-ex-de">{{page.example.de}}</p>
+<p class="ar-ex-uk">{{page.example.uk}}</p>
+</div>
+<h2 class="ar-h2">{{page.mistakes.h}}</h2>
+<ul class="ar-list">
+<li><span class="ar-bullet" aria-hidden="true"></span><span>{{page.mistakes.m1}}</span></li>
+<li><span class="ar-bullet" aria-hidden="true"></span><span>{{page.mistakes.m2}}</span></li>
+<li><span class="ar-bullet" aria-hidden="true"></span><span>{{page.mistakes.m3}}</span></li>
+</ul>
+<div class="ar-practice g-green">
+<div class="ar-practice-txt">
+<div class="ar-practice-eb">{{page.practice.eyebrow}}</div>
+<div class="ar-practice-t">{{page.practice.title}}</div>
+<p class="ar-practice-p">{{page.practice.text}}</p>
+<a class="btn-dark60 ar-practice-btn" href="{{$.to.download}}">{{page.practice.button}}<span class="arw arw--44">{{> i-arrow}}</span></a>
+</div>
+<div class="ar-practice-ph">{{phone PhBild}}</div>
+</div>
+</article>
+<section class="sec ar-more">
+<h2 class="ar-more-h">{{page.more.h}}</h2>
+<div class="ar-more-grid">
+<a class="ar-more-card" href="{{page.more.r1.href}}"><span class="ar-more-chip">{{page.more.r1.chip}}</span><span class="ar-more-t">{{page.more.r1.title}}</span></a>
+<a class="ar-more-card" href="{{page.more.r2.href}}"><span class="ar-more-chip">{{page.more.r2.chip}}</span><span class="ar-more-t">{{page.more.r2.title}}</span></a>
+</div>
+</section>

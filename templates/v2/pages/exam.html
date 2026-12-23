@@ -1,0 +1,64 @@
+<section class="hero g-sky">
+{{> hero-glows}}
+{{> header}}
+<div class="hero-in" id="main">
+<div class="pp-hero-t">
+<span class="eyebrow eyebrow--hero"><span class="dot" aria-hidden="true"></span>{{page.eyebrow}}</span>
+<h1 class="tt h1-inner"><span class="tt-l">{{page.titleLight}}</span><span class="tt-b">{{page.titleBold}}</span></h1>
+<p class="lead">{{page.lead}}</p>
+<a class="btn-hero" href="{{$.dl}}">{{page.heroButton}}<span class="arw">{{> i-arrow}}</span></a>
+<p class="pp-note">{{page.heroNote}}</p>
+</div>
+{{phone-pair PhRede PhBild}}
+</div>
+</section>
+<section class="sec">
+<div class="pp-shead"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.tasks.eyebrow}}</span><h2 class="tt h2-sec"><span class="tt-l">{{page.tasks.titleLight}}</span><span class="tt-b">{{page.tasks.titleBold}}</span></h2></div><p class="pp-shead-p">{{page.tasks.text}}</p></div>
+<div class="pp-grid">
+<div class="pp-card"><h3 class="pp-ct">{{page.tasks.t1}}</h3><p class="pp-cd">{{page.tasks.d1}}</p></div>
+<div class="pp-card"><h3 class="pp-ct">{{page.tasks.t2}}</h3><p class="pp-cd">{{page.tasks.d2}}</p></div>
+<div class="pp-card"><h3 class="pp-ct">{{page.tasks.t3}}</h3><p class="pp-cd">{{page.tasks.d3}}</p></div>
+<div class="pp-card"><h3 class="pp-ct">{{page.tasks.t4}}</h3><p class="pp-cd">{{page.tasks.d4}}</p></div>
+<div class="pp-card"><h3 class="pp-ct">{{page.tasks.t5}}</h3><p class="pp-cd">{{page.tasks.d5}}</p></div>
+<div class="pp-card"><h3 class="pp-ct">{{page.tasks.t6}}</h3><p class="pp-cd">{{page.tasks.d6}}</p></div>
+</div>
+</section>
+<section class="sec">
+<div class="pp-row">
+<div class="pp-media g-green"><div class="pp-glow" aria-hidden="true"></div><div class="pp-phw">{{phone PhBild}}</div></div>
+<div class="pp-txt pp-txt--r">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.bild.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l" lang="de">{{page.bild.titleLight}}</span><span class="tt-b" lang="de">{{page.bild.titleBold}}</span></h2>
+<p class="para">{{page.bild.text}}</p>
+<a class="link-arw" href="{{$.to.practice}}#bild">{{page.bild.link}}{{> i-arrow}}</a>
+</div>
+</div>
+</section>
+<section class="sec">
+<div class="pp-row">
+<div class="pp-txt pp-txt--l">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.plan.eyebrow}}<span class="soon">{{common.soon}}</span></span>
+<h2 class="tt h2-sec"><span class="tt-l" lang="de">{{page.plan.titleLight}}</span><span class="tt-b" lang="de">{{page.plan.titleBold}}</span></h2>
+<p class="para">{{page.plan.text}}</p>
+<a class="link-arw" href="{{$.to.practice}}#plan">{{page.plan.link}}{{> i-arrow}}</a>
+</div>
+<div class="pp-media g-sky"><div class="pp-glow" aria-hidden="true"></div><div class="pp-phw">{{phone PhPlan}}</div></div>
+</div>
+</section>
+<section class="sec">
+<div class="pp-row">
+<div class="pp-media g-lilac"><div class="pp-glow" aria-hidden="true"></div><div class="pp-phw">{{phone PhRede}}</div></div>
+<div class="pp-txt pp-txt--r">
+<span class="eyebrow"><span class="dot" aria-hidden="true"></span>{{page.rede.eyebrow}}</span>
+<h2 class="tt h2-sec"><span class="tt-l">{{page.rede.titleLight}}</span><span class="tt-b">{{page.rede.titleBold}}</span></h2>
+<p class="para">{{page.rede.text}}</p>
+<a class="link-arw" href="{{$.to.practice}}#rede">{{page.rede.link}}{{> i-arrow}}</a>
+</div>
+</div>
+</section>
+<section class="sec">
+<div class="pp-dark">
+<div class="pp-dark-l"><span class="eyebrow eyebrow--dark"><span class="dot" aria-hidden="true"></span>{{page.limits.eyebrow}}</span><h2 class="pp-dark-h">{{page.limits.title}}</h2></div>
+<div class="pp-dark-r"><p>{{page.limits.p1}}</p><p>{{page.limits.p2}}</p><p>{{page.limits.p3}}</p></div>
+</div>
+</section>

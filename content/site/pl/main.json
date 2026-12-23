@@ -1,0 +1,165 @@
+{
+  "metaTitle": "Eduvia: głosowy lektor niemieckiego",
+  "hero": {
+    "eyebrow": "Mówiony niemiecki · A1–C1",
+    "titleLight": "Mów po niemiecku",
+    "titleBold": "już dziś",
+    "lead": "Rozmawiasz na głos z Thorstenem, o czym chcesz. Poprawia błędy od razu w rozmowie, a nowe słowa same trafiają do twojego słownika.",
+    "storeIn": "Pobierz z",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "qrText": "Pierwsza rozmowa bezpłatna · wyjaśnienia w 10 językach"
+  },
+  "stats": {
+    "n1": "50 min",
+    "t1": "jedna rozmowa bez przerw",
+    "n2": "200+",
+    "t2": "sytuacji z życia od A1 do C1",
+    "n3": "999",
+    "t3": "Redemittel do rozmowy i na Prüfung",
+    "n4": "10",
+    "t4": "języków, w których Thorsten tłumaczy"
+  },
+  "cycle": {
+    "eyebrow": "Jak to działa",
+    "title": "Każda rozmowa ulepsza następną",
+    "s1t": "Mówisz",
+    "s1d": "Na głos, jak przez telefon. Na dowolny temat albo według scenariusza.",
+    "s2t": "Widzisz błąd od razu",
+    "s2d": "Thorsten pokazuje, jak poprawnie, i krótko tłumaczy regułę.",
+    "s3t": "Dostajesz omówienie",
+    "s3d": "Po rozmowie: oceny, wszystkie błędy i lepsze sformułowania.",
+    "s4t": "Słowa trafiają do słownika",
+    "s4d": "Nowe słowa z rozmowy są już na fiszkach, z formami i przykładem.",
+    "s5t": "Słabe punkty wracają",
+    "s5d": "W następnej rozmowie Thorsten wplata to, w czym się mylisz."
+  },
+  "talk": {
+    "eyebrow": "Rozmowa z Thorstenem",
+    "titleLight": "Błąd?",
+    "titleBold": "Poprawimy od razu",
+    "text": "Thorsten nie czeka do końca rozmowy. Widzisz, co powiedziałeś źle, poprawną wersję i regułę w jednej linijce. Potem mówisz dalej.",
+    "r1n": "Szybka poprawka",
+    "r1v": "błąd, poprawnie, reguła",
+    "r2n": "Brzmi naturalniej",
+    "r2v": "jak powiedzieliby Niemcy",
+    "r3n": "Nowe słowo",
+    "r3v": "dotknij i jest w słowniku",
+    "r4n": "Tłumaczenie i podpowiedź",
+    "r4v": "gdy nie wiesz, co powiedzieć",
+    "link": "Wszystko o rozmowie"
+  },
+  "practice": {
+    "eyebrow": "Ćwiczenia",
+    "titleLight": "Przećwicz rozmowy",
+    "titleBold": "z codzienności",
+    "text": "Sześć formatów w jednej karcie, wkrótce kolejny. Wybierz, czego dziś potrzebujesz: swobodnie pogadać czy przećwiczyć wizytę u lekarza.",
+    "c1t": "Odgrywanie ról",
+    "c1d": "Jobcenter, lekarz, wynajem mieszkania. Najpierw tutaj, potem naprawdę.",
+    "c2t": "Opisz obrazek",
+    "c2d": "Nie znasz słowa? Dotknij zdjęcia, a ono podpowie.",
+    "c3t": "Zaplanujmy razem",
+    "c3d": "Proponujesz, pytasz, ustalasz. Kwestia po kwestii.",
+    "f1t": "Swobodna rozmowa",
+    "f1d": "O weekendzie, pracy czy wiadomościach. Bez planu i bez minutnika.",
+    "f2t": "Szybkie pytania",
+    "f2d": "Krótka rozgrzewka na kilka minut, żeby się rozgadać.",
+    "f3t": "Redemittel",
+    "f3d": "Gotowe zwroty w porcjach: słuchasz, powtarzasz, używasz w rozmowie.",
+    "link": "Wszystkie formaty ćwiczeń"
+  },
+  "exam": {
+    "eyebrow": "Przygotowanie do Prüfung",
+    "titleLight": "Część ustna",
+    "titleBold": "bez stresu",
+    "text": "Opis obrazka, odgrywanie ról i 999 Redemittel, a wkrótce także wspólne planowanie. Ćwiczysz dokładnie to, co trzeba będzie powiedzieć na egzaminie.",
+    "p1": "Opis obrazka",
+    "p2": "Zaplanujmy razem · wkrótce",
+    "p3": "Redemittel",
+    "button": "Przygotuj się z Eduvią"
+  },
+  "recap": {
+    "eyebrow": "Omówienie",
+    "titleLight": "Po rozmowie",
+    "titleBold": "pełne omówienie",
+    "text": "Jak brzmisz w czterech ocenach, każdy błąd z wyjaśnieniem i nowe słowa."
+  },
+  "words": {
+    "eyebrow": "Słówka",
+    "titleLight": "Słowa z rozmowy",
+    "titleBold": "po dotknięciu",
+    "text": "Każde słowo z rodzajnikiem, formami i zdaniem, w którym padło. Potem powtórki według planu.",
+    "link": "Jak działa słownik"
+  },
+  "progress": {
+    "eyebrow": "Postępy i plan na dzień",
+    "titleLight": "Widzisz swoje postępy",
+    "titleBold": "co tydzień",
+    "text": "Poziom rośnie dzięki rozmowom, a nie testom. Codziennie na ekranie głównym czeka krótki plan: słowa, rozgrzewka, zwroty i rozmowa.",
+    "m1t": "Poziom od A1 do C1",
+    "m1d": "i ile zostało do następnego",
+    "m2t": "Jak brzmisz",
+    "m2d": "gramatyka, słownictwo, płynność, rozumienie",
+    "m3t": "Błędy według reguł",
+    "m3d": "widać, co znika, a co się powtarza",
+    "m4t": "Seria dni",
+    "m4d": "i ile godzin już przegadanych",
+    "link": "Co pokazują postępy"
+  },
+  "founder": {
+    "eyebrow": "Kto to tworzy",
+    "quote": "Na kursach mówiono mi, żebym więcej mówił, a nie miałem z kim. Dlatego zrobiłem Eduvię, na początku dla siebie.",
+    "name": "Oleg, twórca Eduvii",
+    "about": "mieszka w Niemczech i sam przygotowuje się do Prüfung",
+    "link": "O projekcie"
+  },
+  "pricing": {
+    "eyebrow": "Cennik",
+    "title": "Zacznij za darmo",
+    "text": "Pierwsza rozmowa z Thorstenem i omówienie po niej są bezpłatne. Potem decydujesz, czy potrzebujesz Eduvia Pro.",
+    "free": {
+      "name": "Za darmo",
+      "price": "0 €",
+      "sub": "bez karty i bez limitu czasu",
+      "f1": "Pierwsza rozmowa i jej omówienie",
+      "f2": "Słownik i fiszki",
+      "f3": "Redemittel, do 20 odpowiedzi głosem dziennie",
+      "f4": "Postępy i historia rozmów",
+      "button": "Pobierz"
+    },
+    "annual": {
+      "name": "Pro na rok",
+      "badge": "{trialDays} dni za darmo",
+      "price": "{annualTotal}",
+      "per": "rocznie",
+      "sub": "to około {perMonth} miesięcznie, {savePct}% taniej",
+      "f1": "Wszystkie rozmowy z Thorstenem do 50 min",
+      "f2": "Odgrywanie ról, Opisz obrazek, Wykorzenianie błędów, Zaplanujmy razem (wkrótce)",
+      "f3": "Poprawki i nowe słowa w trakcie rozmowy",
+      "f4": "Thorsten wplata twoje słabe punkty",
+      "button": "Wypróbuj za darmo"
+    },
+    "monthly": {
+      "name": "Pro na miesiąc",
+      "price": "{monthly}",
+      "per": "miesięcznie",
+      "sub": "anulujesz w każdej chwili",
+      "f1": "Wszystko, co w rocznym Pro",
+      "f2": "Bez okresu próbnego",
+      "button": "Porównaj plany"
+    },
+    "renewNote": "Subskrypcja odnawia się automatycznie, dopóki nie anulujesz jej w App Store lub Google Play."
+  },
+  "reviews": {
+    "eyebrow": "Zaufanie",
+    "titleLight": "Warto wiedzieć",
+    "titleBold": "przed pobraniem",
+    "link": "Pytania i odpowiedzi",
+    "t1t": "Głos nie jest zapisywany",
+    "t1d": "Nie zapisujemy nagrań, tylko tekst rozmowy.",
+    "t2t": "Bez reklam",
+    "t2d": "Nie sprzedajemy twoich danych.",
+    "t3t": "Anulujesz w każdej chwili",
+    "t3d": "W ustawieniach App Store lub Google Play."
+  }
+}

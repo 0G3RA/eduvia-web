@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Reči · Eduvia",
+  "eyebrow": "Reči",
+  "titleLight": "Rečnik",
+  "titleBold": "iz tvojih razgovora",
+  "lead": "Ovde su reči koje su se stvarno čule u tvojim razgovorima. Sa članom, oblicima i rečenicom u kojoj si ih čuo.",
+  "heroButton": "Preuzmi Eduviu",
+  "heroNote": "Prvi razgovor je besplatan",
+  "how": {
+    "eyebrow": "Kako radi",
+    "titleLight": "Od razgovora",
+    "titleBold": "do pamćenja",
+    "t1": "Reč se pojavi u razgovoru",
+    "d1": "Thorsten je upotrebio novu reč ili ti je došapnuo.",
+    "t2": "Dodaješ dodirom",
+    "d2": "Ili se sama doda posle analize.",
+    "t3": "Ponavljaš po rasporedu",
+    "d3": "Kartice stižu baš kad reč počne da se zaboravlja.",
+    "t4": "Koristiš je ponovo",
+    "d4": "Thorsten vraća reč u sledećim razgovorima."
+  },
+  "page": {
+    "eyebrow": "Stranica reči",
+    "titleLight": "Svaka reč",
+    "titleBold": "sa svim oblicima",
+    "text": "Imenica ima član, množinu i padeže. Glagol ima tri osnovna oblika i promenu. Sve možeš da preslušaš.",
+    "k1": "Imenice",
+    "v1": "član, množina, padeži",
+    "k2": "Glagoli",
+    "v2": "Präsens, Präteritum, Perfekt",
+    "k3": "Primer",
+    "v3": "rečenica iz tvog razgovora"
+  },
+  "more": {
+    "eyebrow": "Šta još ima na kartici",
+    "titleLight": "Špilovi, članovi",
+    "titleBold": "i tvoje reči",
+    "t1": "Špilovi",
+    "d1": "Gotovi skupovi reči po temama i nivoima. Dodaješ one koji ti trebaju.",
+    "t2": "Članovi",
+    "d2": "Posebna vežba za der, die, das na rečima iz tvog rečnika.",
+    "t3": "Tvoje reči",
+    "d3": "Dodaj reč ručno, a Eduvia dopuni oblike i prevod. Za reči van njenog rečnika to je Pro funkcija.",
+    "t4": "Ponavljanje",
+    "d4": "Kartica, izbor između ponuđenih ili upisivanje reči.",
+    "t5": "Za danas",
+    "d5": "Vidi se koliko reči čeka na ponavljanje.",
+    "t6": "Pretraga",
+    "d6": "Nađi bilo koju reč u svom rečniku."
+  }
+}

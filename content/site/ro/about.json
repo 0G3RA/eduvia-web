@@ -1,0 +1,46 @@
+{
+  "metaTitle": "Despre proiect · Eduvia",
+  "eyebrow": "Despre proiect",
+  "titleLight": "Eduvia a făcut-o un cursant",
+  "titleBold": "nu o corporație",
+  "lead": "O scrie un singur dezvoltator, care învață și el germana în Germania și se pregătește singur pentru Prüfung.",
+  "story": {
+    "eyebrow": "Povestea",
+    "title": "Mi se spunea să vorbesc mai mult. Dar n-aveam cu cine.",
+    "p1": "Sunt Oleg, dezvoltator din Ucraina, locuiesc în Germania. La cursul de integrare, profesoara repeta mereu: exersați conversația. Doar că n-aveam cu cine.",
+    "p2": "Așa că mi-am făcut singur un partener de conversație. L-am arătat colegilor de curs și profesorilor, iar ei m-au întrebat când îl vor putea descărca. Așa a apărut Eduvia.",
+    "link": "Jurnalul dezvoltării pe Threads"
+  },
+  "path": {
+    "eyebrow": "Drumul",
+    "titleLight": "De la idee",
+    "titleBold": "la versiunea 2",
+    "t1": "Iulie 2026",
+    "d1": "Începutul dezvoltării. Primele conversații cu Thorsten.",
+    "t2": "Septembrie 2026",
+    "d2": "Lansarea în App Store.",
+    "t3": "Octombrie 2026",
+    "d3": "Lansarea pe Google Play.",
+    "t4": "Noiembrie 2026",
+    "d4": "Propriul model de detectare a greșelilor.",
+    "t5": "Decembrie 2026",
+    "d5": "Versiunea 2: design nou și formate noi de practică."
+  },
+  "values": {
+    "eyebrow": "Principii",
+    "titleLight": "Cum ne purtăm",
+    "titleBold": "cu tine și cu datele tale",
+    "t1": "Vocea nu se stochează",
+    "d1": "Nu păstrăm înregistrări ale vocii tale, doar textul conversației.",
+    "t2": "Fără reclame",
+    "d2": "Eduvia trăiește din abonamente. Nu îți vindem datele.",
+    "t3": "Preț corect",
+    "d3": "Abonamentul costă exact cât să poți vorbi aproape fără limite.",
+    "t4": "Propriul model de greșeli",
+    "d4": "E antrenat special pe germană, așa că observă ce scapă chaturilor generale.",
+    "t5": "Explicații în limba ta",
+    "d5": "10 limbi, printre ele ucraineana, engleza și turca.",
+    "t6": "Feedbackul devine funcții",
+    "d6": "Versiunea 2 a fost construită din feedbackul și cererile utilizatorilor."
+  }
+}

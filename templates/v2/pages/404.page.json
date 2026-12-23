@@ -1,0 +1,8 @@
+{
+  "route": "/404.html",
+  "title": "{{page.metaTitle}}",
+  "description": "{{page.metaDescription}}",
+  "cta": false,
+  "noPixel": true,
+  "noindex": true
+}

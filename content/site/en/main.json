@@ -1,0 +1,165 @@
+{
+  "metaTitle": "Eduvia: a voice tutor for German",
+  "hero": {
+    "eyebrow": "Spoken German · A1–C1",
+    "titleLight": "Start speaking German",
+    "titleBold": "today",
+    "lead": "Talk out loud with Thorsten about anything. He corrects your mistakes right in the conversation, and new words go straight into your vocabulary.",
+    "storeIn": "Download on the",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "qrText": "First conversation is free · explanations in 10 languages"
+  },
+  "stats": {
+    "n1": "50 min",
+    "t1": "one conversation without stopping",
+    "n2": "200+",
+    "t2": "real-life situations from A1 to C1",
+    "n3": "999",
+    "t3": "Redemittel for conversations and the Prüfung",
+    "n4": "10",
+    "t4": "languages Thorsten explains in"
+  },
+  "cycle": {
+    "eyebrow": "How it works",
+    "title": "Each talk makes the next one better",
+    "s1t": "You speak",
+    "s1d": "Out loud, like on a phone call. About any topic or in a scenario.",
+    "s2t": "You see the mistake right away",
+    "s2d": "Thorsten shows the right version and briefly explains the rule.",
+    "s3t": "You get a breakdown",
+    "s3d": "After the conversation: scores, every mistake and better phrasing.",
+    "s4t": "Words go into your vocabulary",
+    "s4d": "New words from the conversation are already on cards, with forms and an example.",
+    "s5t": "Weak spots come back",
+    "s5d": "In the next conversation, Thorsten weaves in what you get wrong."
+  },
+  "talk": {
+    "eyebrow": "Talking with Thorsten",
+    "titleLight": "A mistake?",
+    "titleBold": "Fixed right away",
+    "text": "Thorsten doesn't wait for the end of the conversation. You see what went wrong, the right version and the rule in one line. Then you keep talking.",
+    "r1n": "Quick fix",
+    "r1v": "mistake, right version, rule",
+    "r2n": "Sounds more natural",
+    "r2v": "how Germans would say it",
+    "r3n": "New word",
+    "r3v": "one tap and it's in your vocabulary",
+    "r4n": "Translation and hint",
+    "r4v": "when you don't know what to say",
+    "link": "All about the conversation"
+  },
+  "practice": {
+    "eyebrow": "Practice",
+    "titleLight": "Practice conversations",
+    "titleBold": "from real life",
+    "text": "Six formats in one tab, with one more coming soon. Pick what you need today: a free chat or a rehearsal of your doctor's visit.",
+    "c1t": "Role play",
+    "c1d": "Jobcenter, the doctor, renting a flat. First here, then for real.",
+    "c2t": "Describe a picture",
+    "c2d": "Don't know a word? Tap the photo and it will tell you.",
+    "c3t": "Let's plan together",
+    "c3d": "You suggest, ask and agree. Line by line.",
+    "f1t": "Free talk",
+    "f1d": "About your weekend, work or the news. No plan and no timer.",
+    "f2t": "Quick questions",
+    "f2d": "A short warm-up for a few minutes to get you talking.",
+    "f3t": "Redemittel",
+    "f3d": "Ready-made phrases in small batches: listen, repeat, use them in a conversation.",
+    "link": "All practice formats"
+  },
+  "exam": {
+    "eyebrow": "Prüfung prep",
+    "titleLight": "The speaking part",
+    "titleBold": "no surprises",
+    "text": "Describing a picture, role plays and 999 Redemittel, with planning together coming soon. You practice exactly what you will have to say in the exam.",
+    "p1": "Describing a picture",
+    "p2": "Let's plan together · coming soon",
+    "p3": "Redemittel",
+    "button": "Prepare with Eduvia"
+  },
+  "recap": {
+    "eyebrow": "Breakdown",
+    "titleLight": "After the conversation",
+    "titleBold": "a full breakdown",
+    "text": "How you sound across four scores, every mistake with an explanation, and new words."
+  },
+  "words": {
+    "eyebrow": "Words",
+    "titleLight": "Add words",
+    "titleBold": "in one tap",
+    "text": "Every word with its article, forms and the phrase it came up in. Then reviews on a schedule.",
+    "link": "How the vocabulary works"
+  },
+  "progress": {
+    "eyebrow": "Progress and daily plan",
+    "titleLight": "See your progress",
+    "titleBold": "every week",
+    "text": "Your level grows from conversations, not tests. Every day a short plan waits on the home screen: words, a warm-up, phrases and a conversation.",
+    "m1t": "Level from A1 to C1",
+    "m1d": "and how far to the next one",
+    "m2t": "How you sound",
+    "m2d": "grammar, vocabulary, fluency, comprehension",
+    "m3t": "Mistakes by rule",
+    "m3d": "see what is fading and what keeps coming back",
+    "m4t": "Day streak",
+    "m4d": "and how many hours you have spoken",
+    "link": "What progress shows"
+  },
+  "founder": {
+    "eyebrow": "Who makes it",
+    "quote": "In my course they told me to speak more, but I had no one to speak with. So I built Eduvia, at first just for myself.",
+    "name": "Oleh, Eduvia developer",
+    "about": "lives in Germany and is preparing for the Prüfung himself",
+    "link": "About the project"
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Start for free",
+    "text": "Your first conversation with Thorsten and the breakdown after it are free. Then you decide whether you need Eduvia Pro.",
+    "free": {
+      "name": "Free",
+      "price": "€0",
+      "sub": "no card, no time limit",
+      "f1": "First conversation and its breakdown",
+      "f2": "Vocabulary and cards",
+      "f3": "Redemittel, up to 20 spoken answers a day",
+      "f4": "Progress and conversation history",
+      "button": "Download"
+    },
+    "annual": {
+      "name": "Pro annual",
+      "badge": "{trialDays} days free",
+      "price": "{annualTotal}",
+      "per": "per year",
+      "sub": "about {perMonth} a month, {savePct}% cheaper",
+      "f1": "All conversations with Thorsten, up to 50 min",
+      "f2": "Role play, Describe a picture, Rooting out mistakes, Let's plan together (coming soon)",
+      "f3": "Corrections and new words during the conversation",
+      "f4": "Thorsten weaves in your weak spots",
+      "button": "Try for free"
+    },
+    "monthly": {
+      "name": "Pro monthly",
+      "price": "{monthly}",
+      "per": "per month",
+      "sub": "cancel any time",
+      "f1": "Everything in annual Pro",
+      "f2": "No free trial",
+      "button": "Compare plans"
+    },
+    "renewNote": "The subscription renews automatically until you cancel it in the App Store or Google Play."
+  },
+  "reviews": {
+    "eyebrow": "Trust",
+    "titleLight": "Good to know",
+    "titleBold": "before you download",
+    "link": "Questions and answers",
+    "t1t": "Your voice isn't stored",
+    "t1d": "We keep no recordings, only the text of the conversation.",
+    "t2t": "No ads",
+    "t2d": "We never sell your data.",
+    "t3t": "Cancel any time",
+    "t3d": "In your App Store or Google Play settings."
+  }
+}

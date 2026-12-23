@@ -1,0 +1,60 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Vergleich",
+    "titleLight": "Eduvia oder normaler KI-Chat",
+    "titleBold": "für Deutsch",
+    "lead": "Ein Chat kann Deutsch sprechen. Eduvia ist dafür gemacht, dass von diesen Gesprächen etwas bleibt."
+  },
+  "table": {
+    "eduvia": "Eduvia",
+    "chat": "Gewöhnlicher KI-Chat",
+    "r1": {
+      "name": "Fehler",
+      "eduvia": "Zeigt sie sofort im Gespräch: was falsch ist, wie es richtig heißt und die Regel.",
+      "chat": "Korrigiert, wenn man darum bittet. Antwortet oft auf den Inhalt und übersieht den Fehler."
+    },
+    "r2": {
+      "name": "Neue Wörter",
+      "eduvia": "Kommen ins Wörterbuch, mit Formen und dem Satz aus dem Gespräch. Danach Wiederholung nach Plan.",
+      "chat": "Bleiben im Chat. Karteikarten musst du selbst führen."
+    },
+    "r3": {
+      "name": "Schwachstellen",
+      "eduvia": "Merkt sich deine Fehler und baut diese Themen in die nächsten Gespräche ein.",
+      "chat": "In jedem Gespräch musst du neu erklären, was du üben willst."
+    },
+    "r4": {
+      "name": "Prüfungsformate",
+      "eduvia": "Bild beschreiben, Redemittel, Rollenspiele. Bald: Gemeinsam planen.",
+      "chat": "Kannst du selbst bauen, wenn du das Format kennst und gute Prompts schreibst."
+    },
+    "r5": {
+      "name": "Fortschritt",
+      "eduvia": "Niveau, Bewertungen pro Woche und Fehlertrend nach Regeln.",
+      "chat": "Gibt es nicht."
+    },
+    "r6": {
+      "name": "Flexibilität",
+      "eduvia": "Nur Deutsch und nur Sprechpraxis.",
+      "chat": "Jede Sprache und jede Aufgabe: Texte, Übersetzung, Erklärungen."
+    }
+  },
+  "fit": {
+    "eyebrow": "Was passt zu wem",
+    "titleLight": "Eine ehrliche Antwort",
+    "titleBold": "ohne Werbung",
+    "c1": {
+      "title": "Nimm Eduvia, wenn",
+      "text": "du jeden Tag laut sprechen, deine Fehler sehen und dich auf den mündlichen Teil vorbereiten willst."
+    },
+    "c2": {
+      "title": "Nimm einen Chat, wenn",
+      "text": "du einen Brief übersetzen, eine Regel erklären lassen oder einen Text prüfen willst."
+    },
+    "c3": {
+      "title": "Beides geht",
+      "text": "Der Chat für Texte und Erklärungen, Eduvia fürs Sprechen und als Gedächtnis für deine Fehler."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Poradniki",
+    "titleLight": "Poradniki do rozmowy",
+    "titleBold": "i na Prüfung",
+    "lead": "Krótkie omówienia zadań z części ustnej i sytuacji z życia. Do każdego jest ćwiczenie w Eduvii."
+  },
+  "cards": {
+    "c1": {
+      "href": "bild-beschreiben/",
+      "topic": "Opis obrazka",
+      "level": "B1",
+      "title": "Bild beschreiben: jak opisać zdjęcie w części ustnej",
+      "text": "Od czego zacząć, jakich zwrotów użyć i jak zakończyć własną opinią."
+    },
+    "c5": {
+      "href": "beim-arzt/",
+      "topic": "Sytuacje",
+      "level": "A2",
+      "title": "U lekarza: co powiedzieć i o co zapytać",
+      "text": "Objawy, jak długo to trwa, leki i kolejny Termin."
+    },
+    "c9": {
+      "href": "../compare/",
+      "topic": "Porównanie",
+      "title": "Eduvia czy zwykły czat z AI do mówienia po niemiecku",
+      "text": "Co potrafi każde z nich i komu co się przyda."
+    }
+  }
+}

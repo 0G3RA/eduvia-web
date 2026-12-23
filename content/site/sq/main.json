@@ -1,0 +1,165 @@
+{
+  "metaTitle": "Eduvia: tutor zanor i gjermanishtes",
+  "hero": {
+    "eyebrow": "Gjermanishtja e folur · A1–C1",
+    "titleLight": "Fol gjermanisht",
+    "titleBold": "që sot",
+    "lead": "Flet me zë me Thorsten për çfarëdo. Ai i ndreq gabimet menjëherë gjatë bisedës, dhe fjalët e reja shkojnë vetë në fjalorin tënd.",
+    "storeIn": "Shkarko në",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "qrText": "Biseda e parë është falas · shpjegime në 10 gjuhë"
+  },
+  "stats": {
+    "n1": "50 min",
+    "t1": "një bisedë pa ndalesë",
+    "n2": "200+",
+    "t2": "situata nga jeta, nga A1 te C1",
+    "n3": "999",
+    "t3": "Redemittel për bisedë dhe Prüfung",
+    "n4": "10",
+    "t4": "gjuhë në të cilat shpjegon Thorsten"
+  },
+  "cycle": {
+    "eyebrow": "Si funksionon",
+    "title": "Çdo bisedë e bën tjetrën më të mirë",
+    "s1t": "Flet",
+    "s1d": "Me zë, si në telefon. Për çdo temë ose sipas një skenari.",
+    "s2t": "E sheh gabimin menjëherë",
+    "s2d": "Thorsten të tregon formën e saktë dhe e shpjegon shkurt rregullin.",
+    "s3t": "Merr analizën",
+    "s3d": "Pas bisedës: vlerësimet, të gjitha gabimet dhe formulime më të mira.",
+    "s4t": "Fjalët shkojnë në fjalor",
+    "s4d": "Fjalët e reja nga biseda janë gati në karta, me format dhe një shembull.",
+    "s5t": "Të dobëtat kthehen",
+    "s5d": "Në bisedën e radhës Thorsten fut pikat ku gabon."
+  },
+  "talk": {
+    "eyebrow": "Bisedë me Thorsten",
+    "titleLight": "Gabim?",
+    "titleBold": "E ndreqim menjëherë",
+    "text": "Thorsten nuk pret fundin e bisedës. Sheh çfarë u tha gabim, formën e saktë dhe rregullin në një rresht. Pastaj vazhdon të flasësh.",
+    "r1n": "Ndreqje e shpejtë",
+    "r1v": "gabimi, forma e saktë, rregulli",
+    "r2n": "Tingëllon më natyrshëm",
+    "r2v": "si do ta thoshin gjermanët",
+    "r3n": "Fjalë e re",
+    "r3v": "një prekje dhe është në fjalor",
+    "r4n": "Përkthimi dhe ndihma",
+    "r4v": "kur nuk di çfarë të thuash",
+    "link": "Gjithçka për bisedën"
+  },
+  "practice": {
+    "eyebrow": "Praktikë",
+    "titleLight": "Ushtro biseda",
+    "titleBold": "nga jeta e vërtetë",
+    "text": "Gjashtë formate në një skedë, së shpejti edhe një. Zgjidh çfarë të duhet sot: të flasësh lirshëm apo të provosh vizitën te mjeku.",
+    "c1t": "Lojë me role",
+    "c1d": "Jobcenter, mjeku, qiraja e banesës. Fillimisht këtu, pastaj në jetë.",
+    "c2t": "Përshkruaj figurën",
+    "c2d": "Nuk e di fjalën? Prek foton dhe ajo ta thotë.",
+    "c3t": "Planifikojmë bashkë",
+    "c3d": "Propozon, pyet, merresh vesh. Replikë pas replike.",
+    "f1t": "Bisedë e lirë",
+    "f1d": "Për fundjavën, punën ose lajmet. Pa plan dhe pa kohëmatës.",
+    "f2t": "Pyetje të shpejta",
+    "f2d": "Një ngrohje e shkurtër prej disa minutash, për t'u çliruar.",
+    "f3t": "Redemittel",
+    "f3d": "Fraza të gatshme në pjesë: dëgjon, përsërit, i përdor në bisedë.",
+    "link": "Të gjitha formatet e praktikës"
+  },
+  "exam": {
+    "eyebrow": "Përgatitje për Prüfung",
+    "titleLight": "Pjesa me gojë",
+    "titleBold": "pa surpriza",
+    "text": "Përshkrimi i figurës, lojëra me role dhe 999 Redemittel, së shpejti edhe planifikimi i përbashkët. Stërvit pikërisht atë që do të duhet të thuash në provim.",
+    "p1": "Përshkrimi i figurës",
+    "p2": "Planifikojmë bashkë · së shpejti",
+    "p3": "Redemittel",
+    "button": "Si përgatitesh me Eduvia"
+  },
+  "recap": {
+    "eyebrow": "Analiza",
+    "titleLight": "Pas bisedës",
+    "titleBold": "analizë e plotë",
+    "text": "Si tingëllon sipas katër vlerësimeve, çdo gabim me shpjegim dhe fjalët e reja."
+  },
+  "words": {
+    "eyebrow": "Fjalët",
+    "titleLight": "Shto fjalë",
+    "titleBold": "me një prekje",
+    "text": "Çdo fjalë me nyjën, format dhe frazën ku u dëgjua. Pastaj përsëritje sipas planit.",
+    "link": "Si funksionon fjalori"
+  },
+  "progress": {
+    "eyebrow": "Progresi dhe plani i ditës",
+    "titleLight": "Sheh progresin tënd",
+    "titleBold": "çdo javë",
+    "text": "Niveli rritet nga bisedat, jo nga testet. Çdo ditë në faqen kryesore të pret një plan i shkurtër: fjalë, ngrohje, fraza dhe bisedë.",
+    "m1t": "Niveli nga A1 te C1",
+    "m1d": "dhe sa mbetet deri te tjetri",
+    "m2t": "Si tingëllon",
+    "m2d": "gramatika, fjalori, rrjedhshmëria, të kuptuarit",
+    "m3t": "Gabimet sipas rregullave",
+    "m3d": "sheh çfarë po zhduket dhe çfarë përsëritet",
+    "m4t": "Seria e ditëve",
+    "m4d": "dhe sa orë ke folur deri tani",
+    "link": "Çfarë tregon progresi"
+  },
+  "founder": {
+    "eyebrow": "Kush e bën",
+    "quote": "Në kurse më thoshin të flisja më shumë, por nuk kisha me kë të flisja. Prandaj bëra Eduvia, fillimisht për veten.",
+    "name": "Oleg, zhvilluesi i Eduvia",
+    "about": "jeton në Gjermani dhe përgatitet vetë për Prüfung",
+    "link": "Për projektin"
+  },
+  "pricing": {
+    "eyebrow": "Çmimet",
+    "title": "Fillo falas",
+    "text": "Biseda e parë me Thorsten dhe analiza pas saj janë falas. Pastaj vendos nëse të duhet Eduvia Pro.",
+    "free": {
+      "name": "Falas",
+      "price": "0 €",
+      "sub": "pa kartë dhe pa afat",
+      "f1": "Biseda e parë dhe analiza e saj",
+      "f2": "Fjalori dhe kartat",
+      "f3": "Redemittel, deri në 20 përgjigje me zë në ditë",
+      "f4": "Progresi dhe historiku i bisedave",
+      "button": "Shkarko"
+    },
+    "annual": {
+      "name": "Pro vjetor",
+      "badge": "{trialDays} ditë falas",
+      "price": "{annualTotal}",
+      "per": "në vit",
+      "sub": "rreth {perMonth} në muaj, {savePct}% më lirë",
+      "f1": "Të gjitha bisedat me Thorsten deri në 50 min",
+      "f2": "Lojë me role, Përshkruaj figurën, Shkulja e gabimeve, Planifikojmë bashkë (së shpejti)",
+      "f3": "Ndreqje dhe fjalë të reja gjatë bisedës",
+      "f4": "Thorsten fut pikat e tua të dobëta",
+      "button": "Provo falas"
+    },
+    "monthly": {
+      "name": "Pro mujor",
+      "price": "{monthly}",
+      "per": "në muaj",
+      "sub": "mund ta anulosh kurdo",
+      "f1": "Gjithçka që ka Pro vjetor",
+      "f2": "Pa periudhë prove",
+      "button": "Krahaso planet"
+    },
+    "renewNote": "Abonimi rinovohet automatikisht derisa ta anulosh në App Store ose Google Play."
+  },
+  "reviews": {
+    "eyebrow": "Besim",
+    "titleLight": "Mirë ta dish",
+    "titleBold": "para shkarkimit",
+    "link": "Pyetje dhe përgjigje",
+    "t1t": "Zëri nuk ruhet",
+    "t1d": "Nuk ruajmë regjistrime, vetëm tekstin e bisedës.",
+    "t2t": "Pa reklama",
+    "t2d": "Nuk i shesim të dhënat e tua.",
+    "t3t": "Mund ta anulosh kurdo",
+    "t3d": "Te cilësimet e App Store ose Google Play."
+  }
+}

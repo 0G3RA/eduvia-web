@@ -4,10 +4,13 @@
 // Routes mirror the URLs referenced inside the legal documents themselves:
 //   /privacy/  /privacy/de/  /terms/  /terms/de/  /impressum/  /third-party-notices/  /contact/  /contact/de/
 //   /delete-account/  /delete-account/de/  and 404.html
+//   site v2 (docs/site-v2/SPEC.md): templates/v2/pages/*.page.json, see buildV2 and README "Сайт v2"
 import { readFile, writeFile, mkdir, rm, cp, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { marked } from 'marked';
+import { legalV2Builds } from './build/legal-v2.mjs'; // site v2 legal pages (agent "legal")
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const CONTENT = path.join(ROOT, 'content');
@@ -822,8 +825,10 @@ ${scope ? card('card-blue', '', scope) : ''}
 <nav class="links-row" aria-label="Rechtliches"><a href="${p}privacy/de/">Datenschutz →</a><a href="${p}terms/de/">Nutzungsbedingungen →</a><a href="${p}third-party-notices/">Third-Party Notices →</a></nav>`;
 }
 
-async function buildLegal(partials) {
+async function buildLegal(partials, skip = new Set()) {
   for (const page of pages) {
+    // A legal route that site v2 turns into a redirect (/contact/ -> Help) is not built here.
+    if (skip.has('/' + page.out.replace(/index\.html$/, ''))) continue;
     const raw = await readFile(path.join(CONTENT, page.src), 'utf8');
     const h1 = raw.match(/^#\s+(.+)$/m);
     const title = h1 ? h1[1].trim() : 'Eduvia';
@@ -871,6 +876,329 @@ async function build404(partials) {
   console.log('built 404.html');
 }
 
+// ---------- site v2 (docs/site-v2/SPEC.md) ----------
+// One loop builds every v2 page from a manifest, so page implementers add files and never edit
+// this script:
+//   templates/v2/pages/<name>.page.json   manifest (route, title, description, cta, ...)
+//   templates/v2/pages/<name>.html        page body: hero (with {{> header}}) and sections
+//   content/site/<lang>/<name>.json       page texts, used as {{page.key}}
+//   content/site/<lang>/common.json       shared texts, used as {{common.key}}
+//   assets/v2/pages/<name>.css            page CSS, scoped under body.pg-<name>; bundled
+// The layout (templates/v2/layout.html) adds the final CTA (when "cta": true), the footer, the
+// mobile menu and the cookie banner. Partials live in templates/v2/partials, phone screens in
+// templates/v2/phones (see README "Сайт v2"). A language is built when content/site/<code>/ has
+// every key of the Ukrainian common.json and phones.json, each page when its JSON has every key of
+// the Ukrainian one; until then that language keeps the old landing.
+const V2_TEMPLATES = path.join(TEMPLATES, 'v2');
+const V2_CONTENT = path.join(CONTENT, 'site');
+const V2_ASSETS = path.join(ROOT, 'assets', 'v2');
+// Routes of the v2 pages (owner decision G-2); another language serves them under /<code>/.
+const V2_ROUTES = {
+  home: '/', talk: '/talk/', practice: '/practice/', words: '/words/', progress: '/progress/', exam: '/exam/',
+  pricing: '/pricing/', about: '/about/', help: '/help/', guides: '/guides/', schools: '/schools/',
+  compare: '/compare/', download: '/download/',
+};
+// /contact/ and /contact/de/ become redirects to Help's contact form (owner decision G-19b), but
+// only once a Ukrainian Help page exists, so the old form stays reachable until then.
+const V2_CONTACT_REDIRECTS = [
+  { from: '/contact/', lang: 'en', label: 'Contact form' },
+  { from: '/contact/de/', lang: 'de', label: 'Kontaktformular' },
+];
+const V2_HELP_ANCHOR = '#contact';
+const V2_NO_SITEMAP = new Set();
+const V2_ALTERNATES = new Map();
+const V2_FALLBACKS = new Set(); // "<lang>:<route key>" links that fell back to the Ukrainian page
+
+const v2Localize = (code, route) => (code === LANGS[0].code || route.endsWith('.html') ? route : `/${code}${route}`);
+const v2KeysOf = (o, p = '') => Object.entries(o).flatMap(([k, v]) => (v && typeof v === 'object' ? v2KeysOf(v, `${p}${k}.`) : [`${p}${k}`]));
+async function readJson(file) {
+  return existsSync(file) ? JSON.parse(await readFile(file, 'utf8')) : null;
+}
+
+// Reads manifests and texts and decides what gets built, before anything is written.
+async function planV2() {
+  const dir = path.join(V2_TEMPLATES, 'pages');
+  const files = existsSync(dir) ? (await readdir(dir)).filter((f) => f.endsWith('.page.json')).sort() : [];
+  const base = LANGS[0].code;
+  const langs = LANGS.filter((l) => existsSync(path.join(V2_CONTENT, l.code, 'common.json')));
+  const common = {};
+  for (const l of langs) common[l.code] = await readJson(path.join(V2_CONTENT, l.code, 'common.json'));
+  // UI texts of the phone screens (templates/v2/phones), used as {{phones.<Screen>.<key>}}; required
+  // in full like common.json, since every page may show a phone.
+  const phones = {};
+  for (const l of langs) phones[l.code] = (await readJson(path.join(V2_CONTENT, l.code, 'phones.json'))) || {};
+  const missingKeys = (have, want) => {
+    const h = new Set(v2KeysOf(have || {}));
+    return v2KeysOf(want || {}).filter((k) => !h.has(k));
+  };
+  const builds = [];
+  for (const f of files) {
+    const name = f.slice(0, -'.page.json'.length);
+    const m = JSON.parse(await readFile(path.join(dir, f), 'utf8'));
+    for (const k of ['route', 'title', 'description']) if (typeof m[k] !== 'string') throw new Error(`${f}: "${k}" is required`);
+    if (m.dev && process.env.V2_DEV !== '1') continue;
+    // A collection page is built once per content/site/<lang>/<collection>/<slug>.json, its
+    // route containing {slug}; the item's JSON is its {{page}} dictionary.
+    const items = async (code) => {
+      if (!m.collection) return [{ slug: null, dict: await readJson(path.join(V2_CONTENT, code, `${name}.json`)) }];
+      const cdir = path.join(V2_CONTENT, code, m.collection);
+      const list = existsSync(cdir) ? (await readdir(cdir)).filter((x) => x.endsWith('.json')).sort() : [];
+      return Promise.all(list.map(async (x) => ({ slug: x.slice(0, -5), dict: await readJson(path.join(cdir, x)) })));
+    };
+    const baseItems = await items(base);
+    for (const l of langs) {
+      if (l.code !== base && m.route.endsWith('.html')) continue;
+      if (l.code !== base) {
+        const miss = missingKeys(common[l.code], common[base]);
+        if (miss.length) { console.log(`skip v2 ${name} ${l.code}: common.json lacks ${miss.length} keys, e.g. ${miss.slice(0, 3).join(', ')}`); continue; }
+        const missPh = missingKeys(phones[l.code], phones[base]);
+        if (missPh.length) { console.log(`skip v2 ${name} ${l.code}: phones.json lacks ${missPh.length} keys, e.g. ${missPh.slice(0, 3).join(', ')}`); continue; }
+      }
+      for (const it of await items(l.code)) {
+        const ref = baseItems.find((b) => b.slug === it.slug);
+        if (l.code !== base) {
+          if (!ref) continue;
+          const miss = missingKeys(it.dict, ref.dict);
+          if (miss.length) { console.log(`skip v2 ${name}${it.slug ? `/${it.slug}` : ''} ${l.code}: ${miss.length} keys missing, e.g. ${miss.slice(0, 3).join(', ')}`); continue; }
+        }
+        const baseRoute = it.slug ? m.route.replace('{slug}', it.slug) : m.route;
+        builds.push({ name, manifest: m, lang: l, baseRoute, route: v2Localize(l.code, baseRoute), dict: { common: common[l.code], phones: phones[l.code], page: it.dict || {} } });
+      }
+    }
+  }
+  // --- site v2 legal hook (build/legal-v2.mjs): the legal pages of `pages` (not /contact/) in the
+  // v2 shell, same routes, texts from content/*.md. They replace the old legal pages buildLegal writes.
+  if (common[base]) {
+    // The legal shell speaks the document's language (en/de) once that language's v2 texts are
+    // complete, else Ukrainian.
+    const complete = (code) => code === base || (common[code] && !missingKeys(common[code], common[base]).length && !missingKeys(phones[code], phones[base]).length);
+    const shellFor = (docLang) => {
+      const l = langs.find((x) => x.code === docLang);
+      return l && complete(l.code) ? { lang: l, common: common[l.code] } : { lang: LANGS[0], common: common[base] };
+    };
+    builds.push(...(await legalV2Builds({
+      pages, contentDir: CONTENT, marked, UI, ROUTES, baseLang: LANGS[0], common: common[base], shellFor,
+      helpers: { takeMetaLine, splitH2, wrapTables, esc, stripTags },
+    })));
+  }
+  // --- end site v2 legal hook
+  const has = (route) => builds.some((b) => b.route === route);
+  const redirects = has(V2_ROUTES.help) ? V2_CONTACT_REDIRECTS : [];
+  return { builds, redirects, claims: has };
+}
+
+async function loadV2Partials() {
+  const partials = {};
+  for (const sub of ['partials', 'phones']) {
+    const dir = path.join(V2_TEMPLATES, sub);
+    if (!existsSync(dir)) continue;
+    for (const f of await readdir(dir)) {
+      if (!f.endsWith('.html')) continue;
+      const key = f.slice(0, -5);
+      if (key in partials) throw new Error(`v2 partial name used twice: ${key}`);
+      partials[key] = await readFile(path.join(dir, f), 'utf8');
+    }
+  }
+  return partials;
+}
+
+// {{phone PhTalk}} = one phone (P16 frame around templates/v2/phones/PhTalk.html);
+// {{phone-pair PhFix PhTalk}} = the hero pair (P15): back phone, front phone (mobile keeps the front).
+// A screen file may start with <!-- ph-offset: -289.2px --> to show a lower part (PhRecap).
+function expandPhones(tpl, partials) {
+  const frame = (name) => {
+    if (!(name in partials) || !/^Ph[A-Z]/.test(name)) throw new Error(`unknown phone screen ${name} (templates/v2/phones/${name}.html)`);
+    const screen = partials[name].trim();
+    const off = (screen.match(/^<!--\s*ph-offset:\s*(-?[\d.]+px)\s*-->/) || [])[1] || '0px';
+    return partials['phone-frame'].trim().replace('__PH_OFFSET__', () => off).replace('<!--ph-screen-->', () => screen);
+  };
+  return tpl
+    .replace(/\{\{phone-pair\s+(\w+)\s+(\w+)\s*\}\}/g, (m, a, b) => partials['phone-pair'].trim().replace('<!--ph-back-->', () => frame(a)).replace('<!--ph-front-->', () => frame(b)))
+    .replace(/\{\{phone\s+(\w+)\s*\}\}/g, (m, a) => frame(a));
+}
+
+// tokens + base (+ phones) + every page file, one stylesheet for the whole v2 site.
+async function bundleV2Css() {
+  const parts = ['tokens.css', 'base.css', 'phones.css'].filter((f) => existsSync(path.join(V2_ASSETS, f)));
+  const pdir = path.join(V2_ASSETS, 'pages');
+  const pageCss = existsSync(pdir) ? (await readdir(pdir)).filter((f) => f.endsWith('.css')).sort().map((f) => `pages/${f}`) : [];
+  let css = '';
+  for (const f of [...parts, ...pageCss]) css += `/* ---- ${f} ---- */\n${await readFile(path.join(V2_ASSETS, f), 'utf8')}\n`;
+  return css;
+}
+
+function v2Head({ lang, title, description, canonicalPath, u, fonts, alternates, og, noindex, langRedirect, cssHref }) {
+  const alt = alternates.length > 1 ? alternates.map((a) => `\n<link rel="alternate" hreflang="${a.hreflang}" href="${SITE}${a.path}">`).join('') : '';
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">${langRedirect}
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">${noindex ? '\n<meta name="robots" content="noindex">' : `\n<link rel="canonical" href="${SITE}${canonicalPath}">`}${alt}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Eduvia">
+<meta property="og:url" content="${SITE}${canonicalPath}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:locale" content="${og.locale}">
+<meta property="og:image" content="${og.image}">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E4B7F3">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="${u('/assets/img/favicon-96.png')}">
+<link rel="icon" type="image/png" sizes="192x192" href="${u('/assets/img/favicon-192.png')}">
+<link rel="apple-touch-icon" href="${u('/assets/img/apple-touch-icon.png')}">
+<link rel="manifest" href="/site.webmanifest">
+${fonts.map((f) => `<link rel="preload" href="${u(`/assets/fonts/manrope-${f}.woff2`)}" as="font" type="font/woff2" crossorigin>`).join('\n')}
+<link rel="stylesheet" href="${cssHref}">
+<script>document.documentElement.classList.add('js')</script>
+<script src="${u('/assets/v2/site.js')}" defer></script>${CONSENT_ENABLED ? `\n<script src="${u('/assets/cookies.js')}" data-pixel="${META_PIXEL_ID}" data-version="${CONSENT_VERSION}" defer></script>` : ''}
+</head>`;
+}
+
+async function buildV2(plan) {
+  const css = await bundleV2Css();
+  await mkdir(path.join(DIST, 'assets', 'v2'), { recursive: true });
+  await writeFile(path.join(DIST, 'assets', 'v2', 'site.css'), css);
+  const cssVersion = createHash('sha256').update(css).digest('hex').slice(0, 10);
+  const partials = await loadV2Partials();
+  const layout = await readFile(path.join(V2_TEMPLATES, 'layout.html'), 'utf8');
+
+  for (const b of plan.builds) {
+    const { name, manifest: m, lang, route, baseRoute, dict } = b;
+    const sameRoute = plan.builds.filter((x) => x.name === name && x.baseRoute === baseRoute);
+    const absolute = route.endsWith('.html');
+    const depth = absolute ? 0 : route.split('/').length - 2;
+    // Relative links (the site also works under a GitHub project-page prefix), except the 404
+    // page, which is served for any missing path and so links root-absolute.
+    const prefix = absolute ? '/' : '../'.repeat(depth);
+    const u = (sitePath) => (absolute ? sitePath : prefix + sitePath.replace(/^\//, '') || './');
+    // A v2 page of this language, or the Ukrainian one while that page is not built in this
+    // language yet (the home always exists: the old landing until v2 takes it over).
+    const to = (key) => {
+      const r = v2Localize(lang.code, V2_ROUTES[key]);
+      if (key === 'home' || lang.code === LANGS[0].code || plan.claims(r)) return u(r);
+      V2_FALLBACKS.add(`${lang.code}:${key}`);
+      return u(V2_ROUTES[key]);
+    };
+    const legal = ROUTES[lang.legal];
+    // Language menu: this page in another language when it is built there, else that
+    // language's landing (the old one until v2 is translated).
+    const langLinks = BUILT_LANGS.map((l) => {
+      const target = absolute ? null : sameRoute.find((x) => x.lang.code === l.code);
+      const alt = !absolute && b.langAlt ? b.langAlt[l.code] : null;
+      const href = u(alt || (target ? target.route : langPath(l.code)));
+      return `<a href="${href}" hreflang="${l.html}" lang="${l.html}"${l.code === lang.code ? ' aria-current="page"' : ''}><span>${esc(l.name)}</span><span>${l.chip}</span></a>`;
+    }).join('');
+    const vars = {
+      annualTotal: formatPrice(PRICES.annual, lang.code),
+      perMonth: formatPrice(round2(PRICES.annual / 12), lang.code),
+      monthly: formatPrice(PRICES.monthly, lang.code),
+      save: `−${SAVE_PCT}%`,
+      savePct: String(SAVE_PCT),
+      trialDays: String(TRIAL_DAYS),
+    };
+    const ctx = {
+      page: name,
+      root: prefix,
+      home: to('home'),
+      // Header "Download": on the main page its #download block, elsewhere /download/ (owner, G-17).
+      dl: route === v2Localize(lang.code, '/') ? '#download' : to('download'),
+      dlPage: to('download'),
+      langChip: lang.chip,
+      htmlLang: lang.html,
+      langLinks,
+      appStore: LINKS.appStore,
+      googlePlay: LINKS.googlePlay,
+      mail: LINKS.mail,
+      threads: LINKS.threads,
+      tmCredit: esc(TM_CREDIT),
+      priceMonthly: vars.monthly,
+      priceAnnualTotal: vars.annualTotal,
+      pricePerMonth: vars.perMonth,
+      save: vars.save,
+      savePct: vars.savePct,
+      trialDays: vars.trialDays,
+      footerCookies: CONSENT_ENABLED ? `<button class="ftr-btn" type="button" data-ck="settings">${esc(dict.common.footer.cookies)}</button>` : '',
+    };
+    for (const key of Object.keys(V2_ROUTES)) ctx[`to.${key}`] = to(key);
+    for (const key of ['privacy', 'terms', 'delete', 'impressum', 'notices']) ctx[`to.${key}`] = u(legal[key]);
+    const tplFile = path.join(V2_TEMPLATES, 'pages', `${m.template || name}.html`);
+    const body = fill(expandPhones(await readFile(tplFile, 'utf8'), partials), dict, ctx, partials, vars);
+    const isHome = route === v2Localize(lang.code, '/');
+    // The main page keeps the old landing's alternates (the other languages still serve the old
+    // landing); other pages list the languages they are built in.
+    const alternates = isHome
+      ? [...BUILT_LANGS.map((l) => ({ hreflang: l.html, path: langPath(l.code) })), { hreflang: 'x-default', path: '/' }]
+      : (() => {
+          const list = sameRoute.map((x) => ({ hreflang: x.lang.html, path: x.route }));
+          const def = sameRoute.find((x) => x.lang.code === LANGS[0].code);
+          return list.length > 1 && def ? [...list, { hreflang: 'x-default', path: def.route }] : list;
+        })();
+    if (!isHome && !absolute) V2_ALTERNATES.set(route, alternates);
+    if (m.noindex || m.dev) V2_NO_SITEMAP.add(route);
+    const fonts = ['latin', ...(['uk', 'ru'].includes(lang.code) ? ['cyrillic'] : []), ...(['tr', 'pl', 'ro', 'sq', 'sr'].includes(lang.code) ? ['latin-ext'] : [])];
+    ctx.head = v2Head({
+      lang: lang.html,
+      title: fill(m.title, dict, ctx, partials, vars),
+      description: fill(m.description, dict, ctx, partials, vars),
+      canonicalPath: route,
+      u,
+      fonts,
+      alternates,
+      og: { locale: lang.og, image: m.ogImage ? `${SITE}${m.ogImage}` : `${SITE}/assets/img/${existsSync(path.join(ROOT, 'assets', 'img', lang.code, 'screen-quick-fix.jpg')) ? lang.code : LANGS[0].code}/screen-quick-fix.jpg` },
+      noindex: Boolean(m.noindex || m.dev),
+      langRedirect: route === '/' ? langRedirectScript(BUILT_LANGS.map((l) => l.code)) : '',
+      cssHref: `${u('/assets/v2/site.css')}?v=${cssVersion}`,
+    });
+    ctx.body = body;
+    ctx.cta = m.cta ? fill(partials.cta, dict, ctx, partials, vars) : '';
+    ctx.cookie = CONSENT_ENABLED ? fill(partials.cookie, dict, ctx, partials, vars) : '';
+    // Pages with a form or a mistyped URL (404) never load the pixel (cookies.js reads this).
+    ctx.bodyAttrs = m.noPixel ? ' data-no-pixel' : '';
+    const html = fill(layout, dict, ctx, partials, vars);
+    const out = absolute ? route.slice(1) : `${route.slice(1)}index.html`;
+    const outPath = path.join(DIST, out);
+    const replaced = existsSync(outPath);
+    await mkdir(path.dirname(outPath), { recursive: true });
+    await writeFile(outPath, html);
+    console.log(`built v2 ${out}${replaced ? ' (replaces the old page)' : ''}`);
+  }
+
+  if (V2_FALLBACKS.size) console.log(`v2 links to Ukrainian pages (not built in that language yet): ${[...V2_FALLBACKS].sort().join(', ')}`);
+
+  for (const r of plan.redirects) {
+    // Owner 15.12: each old contact address opens Help's form in its own language (the Privacy
+    // Policy 3.10 and the Impressum link /contact/ for EN and /contact/de/ for DE).
+    const helpRoute = v2Localize(r.lang, V2_ROUTES.help);
+    const target = `${helpRoute}${V2_HELP_ANCHOR}`;
+    // Static redirect (GitHub Pages has no server redirects): meta refresh 0, which search engines
+    // treat as a permanent redirect, the canonical pointing at Help, and a plain link as fallback.
+    // Not listed in the sitemap.
+    const html = `<!doctype html>
+<html lang="${r.lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eduvia · ${esc(r.label)}</title>
+<link rel="canonical" href="${SITE}${helpRoute}">
+<meta http-equiv="refresh" content="0; url=${target}">
+<script>location.replace(${JSON.stringify(target.replace(/#.*$/, ''))}+location.search+${JSON.stringify(V2_HELP_ANCHOR)})</script>
+</head>
+<body>
+<p><a href="${target}">Eduvia · ${esc(r.label)}</a></p>
+</body>
+</html>
+`;
+    const outPath = path.join(DIST, r.from.slice(1), 'index.html');
+    await mkdir(path.dirname(outPath), { recursive: true });
+    await writeFile(outPath, html);
+    V2_NO_SITEMAP.add(r.from);
+    console.log(`built redirect ${r.from} -> ${target}`);
+  }
+}
+
 async function main() {
   if (existsSync(DIST)) await rm(DIST, { recursive: true });
   await mkdir(DIST, { recursive: true });
@@ -878,13 +1206,17 @@ async function main() {
 
   await buildLanding(partials);
   await loadLegalCookies();
-  await buildLegal(partials);
-  await build404(partials);
+  const v2 = await planV2();
+  await buildLegal(partials, new Set(v2.redirects.map((r) => r.from)));
+  if (!v2.claims('/404.html')) await build404(partials);
 
   await cp(path.join(ROOT, 'assets'), path.join(DIST, 'assets'), {
     recursive: true,
-    filter: (src) => CONSENT_ENABLED || path.basename(src) !== 'cookies.js',
+    // assets/v2/**/*.css are sources of the one bundle buildV2 writes (assets/v2/site.css).
+    filter: (src) => (CONSENT_ENABLED || path.basename(src) !== 'cookies.js')
+      && !(src.startsWith(path.join(ROOT, 'assets', 'v2') + path.sep) && (src.endsWith('.css') || src === path.join(ROOT, 'assets', 'v2', 'pages'))),
   });
+  await buildV2(v2);
   await writeFile(path.join(DIST, '.nojekyll'), '');
   await buildSitemap();
   console.log('done');
@@ -900,7 +1232,10 @@ async function buildSitemap() {
       if (e.name === 'assets') continue;
       const p = path.join(dir, e.name);
       if (e.isDirectory()) await walk(p);
-      else if (e.name === 'index.html') pages.push('/' + path.relative(DIST, dir).split(path.sep).join('/') + (dir === DIST ? '' : '/'));
+      else if (e.name === 'index.html') {
+        const sitePath = '/' + path.relative(DIST, dir).split(path.sep).join('/') + (dir === DIST ? '' : '/');
+        if (!V2_NO_SITEMAP.has(sitePath.replace(/^\/\//, '/'))) pages.push(sitePath);
+      }
     }
   };
   await walk(DIST);
@@ -910,7 +1245,12 @@ async function buildSitemap() {
   const alt = landing.map((l) => `<xhtml:link rel="alternate" hreflang="${l.hreflang}" href="${SITE}${l.path}"/>`).join('')
     + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/"/>`;
   const today = new Date().toISOString().slice(0, 10);
-  const urls = pages.map((p) => `<url><loc>${SITE}${p.replace(/^\/\//, '/')}</loc><lastmod>${today}</lastmod>${isLanding(p) ? alt : ''}</url>`).join('\n');
+  // Site v2 pages that exist in more than one language carry their own alternates.
+  const v2Alt = (p) => {
+    const a = V2_ALTERNATES.get(p);
+    return a && a.length > 1 ? a.map((l) => `<xhtml:link rel="alternate" hreflang="${l.hreflang}" href="${SITE}${l.path}"/>`).join('') : '';
+  };
+  const urls = pages.map((p) => `<url><loc>${SITE}${p.replace(/^\/\//, '/')}</loc><lastmod>${today}</lastmod>${isLanding(p) ? alt : v2Alt(p)}</url>`).join('\n');
   await writeFile(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls}\n</urlset>\n`);
   // favicon at the root: Google and browsers request /favicon.ico regardless of the <link> tags
   await cp(path.join(ROOT, 'assets/img/favicon.ico'), path.join(DIST, 'favicon.ico'));

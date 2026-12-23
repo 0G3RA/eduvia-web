@@ -1,0 +1,47 @@
+{
+  "metaTitle": "Sorular ve destek · Eduvia",
+  "eyebrow": "Sorular ve destek",
+  "titleLight": "Sorular",
+  "titleBold": "ve cevaplar",
+  "lead": "Eduvia hakkında en sık sorulan sorular. Cevabı burada bulamazsan aşağıdan bize yaz.",
+  "faq": {
+    "title": "Uygulama",
+    "q1": "Sıradan bir yapay zekâ sohbetinden farkı ne?",
+    "a1": "Eduvia hatayı sohbetin içinde hemen gösterir, yeni kelimeleri sözlüğe ekler ve zayıf yanlarını sonraki sohbetlere geri getirir. Bir sohbet botu bunu kendiliğinden yapmaz.",
+    "q2": "Ücretsiz neler var?",
+    "a2": "Analizli ilk sohbet, kartlı sözlük ve Redemittel. Sonraki sohbetleri Eduvia Pro açar. Redemittel'de günde 20 sesli cevaba kadar ücretsiz.",
+    "q3": "Mikrofon gerekli mi?",
+    "a3": "Evet. Eduvia yüksek sesle konuşmak için yapıldı, bu yüzden uygulama mikrofon erişimi ister.",
+    "q4": "Hangi seviyeden başlayabilirim?",
+    "a4": "Her seviyeden. İlk sohbette Thorsten seviyeni belirler ve sonra anlayabileceğin şekilde konuşur.",
+    "q5": "Eduvia Prüfung'a hazırlar mı?",
+    "a5": "Sözlü bölüme evet: Resim anlatma, rol oyunları ve Redemittel var. Ayrı bir sınav modu henüz yok. Yakında: Birlikte planlayalım.",
+    "q6": "Açıklamalar hangi dillerde?",
+    "a6": "On dilde: Ukraynaca, İngilizce, Almanca, Rusça, Türkçe, İtalyanca, Arnavutça, Lehçe, Romence ve Sırpça.",
+    "q7": "Bir sohbet ne kadar sürer?",
+    "a7": "İstediğin kadar, tek seferde 50 dakikaya kadar.",
+    "q8": "Sesim kaydediliyor mu?",
+    "a8": "Hayır. Ses kaydı saklamayız: ses yalnızca metne dönüştürülür. Sohbetlerin metni, hesabını silene kadar saklanır.",
+    "q9": "Abonelik nasıl iptal edilir?",
+    "a9": "App Store veya Google Play ayarlarından. Hesabı silmek aboneliği iptal etmez.",
+    "q10": "Hesabımı nasıl silerim?",
+    "a10": "Uygulamada: Profil, ardından “Hesabı sil”. Ya da “Hesabı sil” sayfasından talep gönder."
+  },
+  "support": {
+    "eyebrow": "Destek",
+    "titleLight": "Cevap bulamadın mı?",
+    "titleBold": "Bize yaz",
+    "text": "Geliştiricinin kendisi cevap verir, genellikle bir iki gün içinde. Sitenin on dilinden herhangi biriyle yazabilirsin.",
+    "deleteLink": "Hesabı sil"
+  },
+  "form": {
+    "name": "İsim (isteğe bağlı)",
+    "email": "Sana cevap verebilmemiz için e-posta",
+    "message": "Mesaj",
+    "send": "Gönder",
+    "note": "İsim, e-posta ve metin, sana cevap verebilmemiz için 60 gün saklanır.",
+    "noteMore": "IP adresini saklamıyoruz. Ayrıntılar şurada, bölüm 3.10: ",
+    "notePolicy": "Gizlilik Politikası",
+    "controller": "Sorumlu: Oleh Herasymenko, Röntgenstraße 5, 88048 Friedrichshafen, Deutschland. E-posta: "
+  }
+}

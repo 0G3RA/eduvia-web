@@ -1,0 +1,55 @@
+{
+  "metaTitle": "Przygotowanie do Prüfung · Eduvia",
+  "eyebrow": "Przygotowanie do Prüfung",
+  "titleLight": "Część ustna",
+  "titleBold": "bez stresu",
+  "lead": "Na egzaminie trzeba mówić na głos z żywym człowiekiem. W Eduvii ćwiczysz właśnie to: opisujesz zdjęcia, ustalasz plany i odpowiadasz na pytania.",
+  "heroButton": "Pobierz Eduvię",
+  "heroNote": "Pierwsza rozmowa bezpłatna",
+  "tasks": {
+    "eyebrow": "Co można ćwiczyć",
+    "titleLight": "Zadania, które czekają",
+    "titleBold": "w części ustnej",
+    "text": "Formaty opierają się na typowych zadaniach z ustnego egzaminu z niemieckiego.",
+    "t1": "Opowiadanie o sobie",
+    "d1": "W swobodnej rozmowie i szybkich pytaniach: kim jesteś, skąd, czym się zajmujesz.",
+    "t2": "Opis obrazka",
+    "d2": "Zdjęcia z codziennych sytuacji, słowa pod palcem i rozmowa z Thorstenem o tym, co widać.",
+    "t3": "Wspólne planowanie",
+    "d3": "Zaplanujmy razem (wkrótce): proponujesz, reagujesz, ustalasz.",
+    "t4": "Redemittel",
+    "d4": "Gotowe zwroty do opisu, opinii, zgody i propozycji.",
+    "t5": "Dialogi z życia",
+    "d5": "Odgrywanie ról: lekarz, Jobcenter, wynajem, praca.",
+    "t6": "Omówienie błędów",
+    "d6": "Po każdej rozmowie widać, co podciągnąć przed egzaminem."
+  },
+  "bild": {
+    "eyebrow": "Opis obrazka",
+    "titleLight": "Ein Foto",
+    "titleBold": "beschreiben",
+    "text": "Najpierw się przygotowujesz: dotykasz przedmiotów na zdjęciu i zbierasz słowa. Potem opisujesz zdjęcie Thorstenowi i odpowiadasz na jego pytania.",
+    "link": "Więcej o formacie"
+  },
+  "plan": {
+    "eyebrow": "Wspólne planowanie",
+    "titleLight": "Gemeinsam",
+    "titleBold": "etwas planen",
+    "text": "Thorsten gra twojego partnera na egzaminie. Planujecie imprezę, wyjazd albo prezent i musicie dojść do porozumienia.",
+    "link": "Więcej o formacie"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "Zwroty, od których",
+    "titleBold": "zaczyna się odpowiedź",
+    "text": "<span lang=\"de\">Auf dem Foto sehe ich, Ich schlage vor, Da bin ich anderer Meinung.</span> 999 zwrotów w porcjach, z treningiem w rozmowie.",
+    "link": "Więcej o formacie"
+  },
+  "limits": {
+    "eyebrow": "Uczciwie o granicach",
+    "title": "Czego w Eduvii na razie nie ma",
+    "p1": "Osobnego trybu egzaminacyjnego z oceną według skali egzaminu na razie nie ma.",
+    "p2": "Eduvia ćwiczy część ustną. Pisanie, czytanie i słuchanie przygotuj osobno.",
+    "p3": "Eduvia nie jest powiązana z organizatorami egzaminów i nie gwarantuje wyniku. Daje praktykę, której zwykle brakuje."
+  }
+}

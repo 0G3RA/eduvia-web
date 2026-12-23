@@ -1,0 +1,6 @@
+{
+  "route": "/pricing/",
+  "title": "{{page.metaTitle}}",
+  "description": "{{page.lead}}",
+  "cta": true
+}

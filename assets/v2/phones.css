@@ -1,0 +1,236 @@
+/* Eduvia site v2: the 12 phone screens (SPEC P16/P17), ported 1:1 from docs/site-v2/boards/Ph*.dc.html.
+   Generated mechanically from the boards' <style> blocks: each screen's rules sit under .phs-<name>
+   and its @keyframes carry the screen name, because boards reuse names with different values.
+   Screen markup (inline styles verbatim) lives in templates/v2/phones/Ph<Name>.html. */
+
+/* Boards freeze every animation at its end state (static phones). */
+.ph *,.ph *::before,.ph *::after{animation-duration:0.001s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}
+
+/* ---- PhBild ---- */
+.phs-bild a{color:inherit;text-decoration:none}
+.phs-bild .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat;display:block}
+@keyframes bild-eduWave{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+@keyframes bild-eduPulseRing{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.45);opacity:0}}
+@keyframes bild-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes bild-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes bild-eduBlink{50%{opacity:0}}
+@keyframes bild-pinkDrift{0%{transform:translate(0,0) scale(1)}25%{transform:translate(70px,50px) scale(1.12)}50%{transform:translate(30px,130px) scale(.95)}75%{transform:translate(-20px,60px) scale(1.06)}100%{transform:translate(0,0) scale(1)}}
+@keyframes bild-blueDrift{0%{transform:translate(0,0)}50%{transform:translate(-60px,-40px)}100%{transform:translate(0,0)}}
+@keyframes bild-eduSpeakGlow{0%,100%{filter: drop-shadow(0 0 0 rgba(214,170,245,0))}50%{filter: drop-shadow(0 0 16px rgba(200,160,245,.85))}}
+@keyframes bild-eduSpeakMark{0%,100%{transform: scale(1)}50%{transform: scale(1.08)}}
+@keyframes bild-eduThinkDot{0%,80%,100%{opacity: .25; transform: translateY(0)}40%{opacity: 1; transform: translateY(-4px)}}
+@keyframes bild-spinArc{to{transform:rotate(360deg)}}
+@keyframes bild-dotWave{0%,100%{transform:translateY(0);opacity:.35}50%{transform:translateY(-4px);opacity:1}}
+@keyframes bild-slideIn{from{opacity:0}to{opacity:1}}
+@keyframes bild-obRing{0%{transform:scale(1);opacity:.75}100%{transform:scale(1.18);opacity:0}}
+@media (prefers-reduced-motion: reduce){.phs-bild .obr{animation:none!important;opacity:0}}
+
+/* ---- PhFix ---- */
+.phs-fix a{color:inherit;text-decoration:none}
+.phs-fix .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat;display:block}
+@keyframes fix-eduWave{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+@keyframes fix-eduPulseRing{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.45);opacity:0}}
+@keyframes fix-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes fix-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes fix-eduBlink{50%{opacity:0}}
+@keyframes fix-pinkDrift{0%{transform:translate(0,0) scale(1)}25%{transform:translate(70px,50px) scale(1.12)}50%{transform:translate(30px,130px) scale(.95)}75%{transform:translate(-20px,60px) scale(1.06)}100%{transform:translate(0,0) scale(1)}}
+@keyframes fix-blueDrift{0%{transform:translate(0,0)}50%{transform:translate(-60px,-40px)}100%{transform:translate(0,0)}}
+@keyframes fix-vfA{0%,100%{transform:scaleY(.62)}25%{transform:scaleY(.84)}50%{transform:scaleY(.7)}75%{transform:scaleY(.92)}}
+@keyframes fix-vfB{0%,100%{transform:scaleY(.7)}30%{transform:scaleY(.9)}60%{transform:scaleY(.64)}85%{transform:scaleY(.82)}}
+@keyframes fix-vfDriftL{0%,100%{transform:translateX(-4%)}50%{transform:translateX(5%)}}
+@keyframes fix-vfDriftR{0%,100%{transform:translateX(4%)}50%{transform:translateX(-5%)}}
+@media (prefers-reduced-motion: reduce){.phs-fix .vf *{animation:none!important;transform:scaleY(.6)}}
+
+/* ---- PhHome ---- */
+.phs-home a{color:inherit;text-decoration:none}
+.phs-home a:hover{color:inherit}
+.phs-home button,.phs-home textarea{font-family:inherit}
+.phs-home a:focus-visible,.phs-home button:focus-visible{outline:2px solid #8B47B0;outline-offset:2px}
+@keyframes home-eduPulseRing{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.6);opacity:0}}
+@keyframes home-eduWave{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@keyframes home-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes home-eduFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes home-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes home-eduSway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(1deg)}}
+@keyframes home-eduMove{0%{left:0}70%,100%{left:calc(100% - 14px)}}
+@keyframes home-eduSlide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.phs-home .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat}
+.phs-home .eduWord{-webkit-mask:url(img/wordmark-mask.png) left center/contain no-repeat;mask:url(img/wordmark-mask.png) left center/contain no-repeat}
+@keyframes home-pBar{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes home-pBlink{50%{opacity:0}}
+@keyframes home-pGlow{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+
+/* ---- PhPlan ---- */
+.phs-plan a{color:inherit;text-decoration:none}
+.phs-plan a:hover{color:inherit}
+.phs-plan button,.phs-plan textarea{font-family:inherit}
+.phs-plan a:focus-visible,.phs-plan button:focus-visible{outline:2px solid #8B47B0;outline-offset:2px}
+@keyframes plan-eduPulseRing{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.6);opacity:0}}
+@keyframes plan-eduWave{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@keyframes plan-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes plan-eduFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes plan-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes plan-eduSway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(1deg)}}
+@keyframes plan-eduMove{0%{left:0}70%,100%{left:calc(100% - 14px)}}
+@keyframes plan-eduSlide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.phs-plan .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat}
+.phs-plan .eduWord{-webkit-mask:url(img/wordmark-mask.png) left center/contain no-repeat;mask:url(img/wordmark-mask.png) left center/contain no-repeat}
+@keyframes plan-pBar{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes plan-pBlink{50%{opacity:0}}
+@keyframes plan-pGlow{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes plan-obIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes plan-obFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes plan-obRec{0%,62%{max-width:60px;opacity:1}78%,100%{max-width:0;opacity:0}}
+@keyframes plan-obTxt{0%,62%{max-width:0;opacity:0}82%,100%{max-width:280px;opacity:1}}
+@keyframes plan-obPop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes plan-obUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.phs-plan [data-ob]{animation:plan-obIn .5s cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion: reduce){.phs-plan [data-ob],.phs-plan [data-fl],.phs-plan [data-tb],.phs-plan [data-sh]{animation:none!important}.phs-plan [data-tb=rec]{display:none!important}.phs-plan [data-tb=txt]{max-width:none!important;opacity:1!important}}
+
+/* ---- PhPractice ---- */
+.phs-practice a{color:inherit;text-decoration:none}
+.phs-practice a:hover{color:inherit}
+.phs-practice button,.phs-practice textarea{font-family:inherit}
+.phs-practice a:focus-visible,.phs-practice button:focus-visible{outline:2px solid #8B47B0;outline-offset:2px}
+@keyframes practice-eduPulseRing{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.6);opacity:0}}
+@keyframes practice-eduWave{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@keyframes practice-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes practice-eduFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes practice-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes practice-eduSway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(1deg)}}
+@keyframes practice-eduMove{0%{left:0}70%,100%{left:calc(100% - 14px)}}
+@keyframes practice-eduSlide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.phs-practice .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat}
+.phs-practice .eduWord{-webkit-mask:url(img/wordmark-mask.png) left center/contain no-repeat;mask:url(img/wordmark-mask.png) left center/contain no-repeat}
+@keyframes practice-pBar{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes practice-pBlink{50%{opacity:0}}
+@keyframes practice-pGlow{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+
+/* ---- PhProgress ---- */
+.phs-progress a{color:inherit;text-decoration:none}
+.phs-progress a:hover{color:inherit}
+.phs-progress button{font-family:inherit;color:inherit}
+.phs-progress a:focus-visible,.phs-progress button:focus-visible{outline:2px solid #8B47B0;outline-offset:2px}
+@keyframes progress-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes progress-edPop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+.phs-progress .ed-tap{transition:transform .14s cubic-bezier(.22,1,.36,1)}
+.phs-progress .ed-tap:active{transform:scale(.96);transition-duration:0s}
+
+/* ---- PhRecap ---- */
+.phs-recap a{color:inherit;text-decoration:none}
+.phs-recap .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat;display:block}
+@keyframes recap-eduWave{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+@keyframes recap-eduPulseRing{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.45);opacity:0}}
+@keyframes recap-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes recap-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes recap-eduBlink{50%{opacity:0}}
+@keyframes recap-pinkDrift{0%{transform:translate(0,0) scale(1)}25%{transform:translate(70px,50px) scale(1.12)}50%{transform:translate(30px,130px) scale(.95)}75%{transform:translate(-20px,60px) scale(1.06)}100%{transform:translate(0,0) scale(1)}}
+@keyframes recap-blueDrift{0%{transform:translate(0,0)}50%{transform:translate(-60px,-40px)}100%{transform:translate(0,0)}}
+
+/* ---- PhRede ---- */
+.phs-rede a{color:inherit;text-decoration:none}
+.phs-rede a:hover{color:inherit}
+.phs-rede button,.phs-rede textarea{font-family:inherit}
+.phs-rede a:focus-visible,.phs-rede button:focus-visible{outline:2px solid #8B47B0;outline-offset:2px}
+@keyframes rede-eduPulseRing{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.6);opacity:0}}
+@keyframes rede-eduWave{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@keyframes rede-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes rede-eduFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes rede-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes rede-eduSway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(1deg)}}
+@keyframes rede-eduMove{0%{left:0}70%,100%{left:calc(100% - 14px)}}
+@keyframes rede-eduSlide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.phs-rede .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat}
+.phs-rede .eduWord{-webkit-mask:url(img/wordmark-mask.png) left center/contain no-repeat;mask:url(img/wordmark-mask.png) left center/contain no-repeat}
+@keyframes rede-pBar{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes rede-pBlink{50%{opacity:0}}
+@keyframes rede-pGlow{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes rede-obIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes rede-obFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes rede-obRec{0%,62%{max-width:60px;opacity:1}78%,100%{max-width:0;opacity:0}}
+@keyframes rede-obTxt{0%,62%{max-width:0;opacity:0}82%,100%{max-width:280px;opacity:1}}
+@keyframes rede-obPop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes rede-obUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.phs-rede [data-ob]{animation:rede-obIn .5s cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion: reduce){.phs-rede [data-ob],.phs-rede [data-fl],.phs-rede [data-tb],.phs-rede [data-sh]{animation:none!important}.phs-rede [data-tb=rec]{display:none!important}.phs-rede [data-tb=txt]{max-width:none!important;opacity:1!important}}
+
+/* ---- PhScenes ---- */
+.phs-scenes a{color:inherit;text-decoration:none}
+.phs-scenes a:hover{color:inherit}
+.phs-scenes button,.phs-scenes textarea{font-family:inherit}
+.phs-scenes a:focus-visible,.phs-scenes button:focus-visible{outline:2px solid #8B47B0;outline-offset:2px}
+@keyframes scenes-eduPulseRing{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.6);opacity:0}}
+@keyframes scenes-eduWave{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@keyframes scenes-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes scenes-eduFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes scenes-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes scenes-eduSway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(1deg)}}
+@keyframes scenes-eduMove{0%{left:0}70%,100%{left:calc(100% - 14px)}}
+@keyframes scenes-eduSlide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.phs-scenes .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat}
+.phs-scenes .eduWord{-webkit-mask:url(img/wordmark-mask.png) left center/contain no-repeat;mask:url(img/wordmark-mask.png) left center/contain no-repeat}
+@keyframes scenes-pBar{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes scenes-pBlink{50%{opacity:0}}
+@keyframes scenes-pGlow{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes scenes-obIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes scenes-obFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes scenes-obRec{0%,62%{max-width:60px;opacity:1}78%,100%{max-width:0;opacity:0}}
+@keyframes scenes-obTxt{0%,62%{max-width:0;opacity:0}82%,100%{max-width:280px;opacity:1}}
+@keyframes scenes-obPop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes scenes-obUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.phs-scenes [data-ob]{animation:scenes-obIn .5s cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion: reduce){.phs-scenes [data-ob],.phs-scenes [data-fl],.phs-scenes [data-tb],.phs-scenes [data-sh]{animation:none!important}.phs-scenes [data-tb=rec]{display:none!important}.phs-scenes [data-tb=txt]{max-width:none!important;opacity:1!important}}
+
+/* ---- PhTalk ---- */
+.phs-talk a{color:inherit;text-decoration:none}
+.phs-talk .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat;display:block}
+@keyframes talk-eduWave{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+@keyframes talk-eduPulseRing{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.45);opacity:0}}
+@keyframes talk-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes talk-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes talk-eduBlink{50%{opacity:0}}
+@keyframes talk-pinkDrift{0%{transform:translate(0,0) scale(1)}25%{transform:translate(70px,50px) scale(1.12)}50%{transform:translate(30px,130px) scale(.95)}75%{transform:translate(-20px,60px) scale(1.06)}100%{transform:translate(0,0) scale(1)}}
+@keyframes talk-blueDrift{0%{transform:translate(0,0)}50%{transform:translate(-60px,-40px)}100%{transform:translate(0,0)}}
+@keyframes talk-liveBorder{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+@keyframes talk-liveGlow{0%,100%{box-shadow:0 0 0 0 rgba(214,170,245,.0),0 6px 18px rgba(139,71,176,.10)}50%{box-shadow:0 0 0 4px rgba(214,170,245,.22),0 8px 22px rgba(139,71,176,.16)}}
+@keyframes talk-liveRing{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion: reduce){.phs-talk .live,.phs-talk .live *{animation:none!important}}
+@keyframes talk-vfA{0%,100%{transform:scaleY(.62)}25%{transform:scaleY(.84)}50%{transform:scaleY(.7)}75%{transform:scaleY(.92)}}
+@keyframes talk-vfB{0%,100%{transform:scaleY(.7)}30%{transform:scaleY(.9)}60%{transform:scaleY(.64)}85%{transform:scaleY(.82)}}
+@keyframes talk-vfDriftL{0%,100%{transform:translateX(-4%)}50%{transform:translateX(5%)}}
+@keyframes talk-vfDriftR{0%,100%{transform:translateX(4%)}50%{transform:translateX(-5%)}}
+@media (prefers-reduced-motion: reduce){.phs-talk .vf *{animation:none!important;transform:scaleY(.6)}}
+
+/* ---- PhVerb ---- */
+.phs-verb a{color:inherit;text-decoration:none}
+.phs-verb a:hover{color:inherit}
+.phs-verb button,.phs-verb textarea{font-family:inherit}
+.phs-verb a:focus-visible,.phs-verb button:focus-visible{outline:2px solid #8B47B0;outline-offset:2px}
+@keyframes verb-eduPulseRing{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.6);opacity:0}}
+@keyframes verb-eduWave{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@keyframes verb-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes verb-eduFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes verb-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes verb-eduSway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(1deg)}}
+@keyframes verb-eduMove{0%{left:0}70%,100%{left:calc(100% - 14px)}}
+@keyframes verb-eduSlide{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.phs-verb .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat}
+@keyframes verb-pBar{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes verb-pBlink{50%{opacity:0}}
+@keyframes verb-pGlow{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+
+/* ---- PhWord ---- */
+.phs-word a{color:inherit;text-decoration:none}
+.phs-word .eduMark{-webkit-mask:url(img/e-mark.png) center/contain no-repeat;mask:url(img/e-mark.png) center/contain no-repeat;display:block}
+@keyframes word-eduWave{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+@keyframes word-eduPulseRing{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.45);opacity:0}}
+@keyframes word-eduTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@keyframes word-eduPulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes word-eduBlink{50%{opacity:0}}
+@keyframes word-pinkDrift{0%{transform:translate(0,0) scale(1)}25%{transform:translate(70px,50px) scale(1.12)}50%{transform:translate(30px,130px) scale(.95)}75%{transform:translate(-20px,60px) scale(1.06)}100%{transform:translate(0,0) scale(1)}}
+@keyframes word-blueDrift{0%{transform:translate(0,0)}50%{transform:translate(-60px,-40px)}100%{transform:translate(0,0)}}
+@keyframes word-vfA{0%,100%{transform:scaleY(.62)}25%{transform:scaleY(.84)}50%{transform:scaleY(.7)}75%{transform:scaleY(.92)}}
+@keyframes word-vfB{0%,100%{transform:scaleY(.7)}30%{transform:scaleY(.9)}60%{transform:scaleY(.64)}85%{transform:scaleY(.82)}}
+@keyframes word-vfDriftL{0%,100%{transform:translateX(-4%)}50%{transform:translateX(5%)}}
+@keyframes word-vfDriftR{0%,100%{transform:translateX(4%)}50%{transform:translateX(-5%)}}
+@media (prefers-reduced-motion: reduce){.phs-word .vf *{animation:none!important;transform:scaleY(.6)}}

@@ -1,0 +1,22 @@
+{
+  "metaTitle": "Pagina non trovata · Eduvia",
+  "metaDescription": "Questa pagina non esiste. Torna alla home di Eduvia o scegli dove andare.",
+  "code": "404",
+  "titleLight": "Un errore?",
+  "titleBold": "Lo correggiamo subito",
+  "text": "Questa pagina non esiste. Torna alla home o scegli dove andare.",
+  "home": "Vai alla home",
+  "cardLabel": "Correzione",
+  "cardTitle": "Indirizzo · questa pagina non esiste",
+  "openedLabel": "Aperto",
+  "openedHost": "geteduvia.com/",
+  "openedPath": "questa-pagina",
+  "rightLabel": "Corretto",
+  "rightHost": "geteduvia.com",
+  "ruleLabel": "Regola",
+  "ruleText": "La pagina è stata spostata o c'è un refuso nell'indirizzo. Succede anche al C1.",
+  "practice": "Pratica",
+  "guides": "Guide",
+  "pricing": "Prezzi",
+  "help": "Assistenza"
+}

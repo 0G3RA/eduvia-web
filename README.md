@@ -42,6 +42,71 @@ npm run serve     # локальний перегляд
 - Cookies і Meta Pixel: `META_PIXEL_ID` у `build.mjs`. Поки він порожній, банера, `cookies.js` і коду Meta
   немає. З ID банер з'являється, а піксель вантажиться лише після згоди на аналітику.
 
+## Сайт v2
+
+Контракт: `docs/site-v2/SPEC.md` (борди в `docs/site-v2/boards/`). v2 збирається тим самим `build.mjs`
+поряд зі старим сайтом; старі сторінки не змінюються, доки v2-сторінка не займе їхній маршрут.
+Мова збирається, коли в `content/site/<код>/` є всі ключі `common.json` і `phones.json`, що й в
+українських; кожна сторінка мови будується, коли її JSON має всі ключі українського. Мова без v2
+лишається на старому лендінгу `/<код>/`. Посилання шапки/футера на сторінку, якої ще немає в цій
+мові, ведуть на українську (збірка пише їх у лог), перемикач мов веде на ту саму сторінку іншою
+мовою або на головну тієї мови. 404 лише українська (GitHub Pages віддає тільки кореневий
+`404.html`). Legal-сторінки беруть оболонку `en`/`de` за мовою документа, коли ця мова зібрана,
+інакше українську.
+
+Як додати сторінку (`build.mjs` не редагувати):
+
+1. `templates/v2/pages/<name>.page.json`: маніфест.
+   ```json
+   { "route": "/talk/", "title": "{{page.metaTitle}}", "description": "{{page.lead}}", "cta": true }
+   ```
+   Жодного людського тексту в маніфесті: заголовок і опис беруться з JSON сторінки
+   (`metaTitle`, за потреби `metaDescription`), інакше інші мови отримають український `<title>`.
+   Необов'язкові поля: `template` (інша назва html), `noPixel` (сторінка з формою: Meta Pixel не
+   вантажиться ніколи), `noindex`, `ogImage` (шлях від кореня сайту), `dev` (будується лише з
+   `V2_DEV=1`, не в sitemap), `collection` (див. нижче). `title`/`description` можуть містити
+   `{{page.…}}`. Маршрут `/` отримує мовний редирект і hreflang старого лендінгу.
+2. `templates/v2/pages/<name>.html`: тіло сторінки від героя до останньої секції. Шапка стоїть
+   усередині героя, тому сторінка сама вставляє `{{> header}}`; один елемент з `id="main"`
+   (ціль посилання «Перейти до змісту»). Фінальний CTA (`"cta": true`), футер, мобільне меню і
+   cookie-банер додає `templates/v2/layout.html`.
+3. `content/site/uk/<name>.json`: тексти сторінки як `{{page.ключ}}`; спільні в
+   `content/site/uk/common.json` як `{{common.ключ}}`. Значення вставляються як HTML (без
+   екранування), відсутній ключ ламає збірку. У рядках працюють `{annualTotal}`, `{perMonth}`,
+   `{monthly}`, `{save}`, `{trialDays}` (з `PRICES`/`TRIAL_DAYS`).
+4. `assets/v2/pages/<name>.css`: стилі лише цієї сторінки, кожен селектор під `.pg-<name>`.
+   Збірка склеює `tokens.css` + `base.css` + `phones.css` + `pages/*.css` в один
+   `assets/v2/site.css`, тому `url(...)` у будь-якому файлі пишеться відносно `assets/v2/`.
+   Нові значення кольорів, тіней, радіусів лише в `assets/v2/tokens.css`.
+
+Що доступно в шаблонах:
+- Посилання `{{$.home}}`, `{{$.to.<key>}}` для `talk practice words progress exam pricing about help guides
+  schools compare download` і legal `privacy terms delete impressum notices`; `{{$.dl}}` (куди веде
+  «Завантажити» в шапці: `#download` на головній, інакше `/download/`), `{{$.appStore}}`,
+  `{{$.googlePlay}}`, `{{$.mail}}`, ціни `{{$.priceMonthly}}`, `{{$.priceAnnualTotal}}`,
+  `{{$.pricePerMonth}}`, `{{$.save}}`, `{{$.trialDays}}`.
+- Партіали `templates/v2/partials/`: `header`, `hero-glows`, `cta`, `footer`, `form-states`
+  (картки «Надіслано»/«Не вдалося», `hidden`, атрибути `data-form-state="ok|err"`, кнопка
+  `data-form-retry`), іконки `i-arrow` `i-arrow16` `i-chevron` `i-close` `i-burger` `i-cookie`.
+- Класи `assets/v2/base.css`: `.hero` + `.g-lilac|peach|sand|sky|mint|green`, `.hero-in` (S74), `.sec`
+  (S20), `.eyebrow` (`--hero`, `--dark`) з `.dot`, двоярусні заголовки `.tt` + `.tt-l`/`.tt-b` з ролями
+  `.h1-inner`, `.h2-sec`, `.lead` (S78), `.para` (S61), кнопки `.btn-hero` + `.arw`, `.btn-dark60`,
+  `.btn-plain`, `.btn-p52`, `.btn-tile`, `.link-arw`.
+- Телефони: екран `templates/v2/phones/Ph<Name>.html` = вміст масштабованого контейнера борда
+  (статус-бар можна вставити `{{> ph-status}}`); на сторінці `{{phone PhTalk}}` дає один телефон
+  у рамці (P16); тексти інтерфейсу телефонів (не німецькі приклади) лише з
+  `content/site/<мова>/phones.json` як `{{phones.<Екран>.sNN}}`, повторювані між екранами як
+  `{{phones.shared.sNN}}`, мова перекладу всередині німецького блоку `lang="{{$.htmlLang}}"`;
+  `{{phone-pair PhFix PhTalk}}` пару героя (P15: задній, передній; на мобільному
+  лишається передній). Якщо екран показує нижню частину, перший рядок файла
+  `<!-- ph-offset: -289.2px -->`.
+- `collection`: маніфест з `"route": "/guides/{slug}/", "collection": "guides"` збирається для кожного
+  `content/site/<мова>/guides/<slug>.json` (цей JSON і є `{{page}}`).
+
+`/contact/` і `/contact/de/` стають статичними редиректами на `/help/#contact` (форма Help повинна мати
+`id="contact"`), щойно існує українська сторінка з маршрутом `/help/`; доти працюють старі сторінки.
+Сторінка-полігон спільних частин: `V2_DEV=1 npm run build`, потім `/_kit/`.
+
 ## Одноразове налаштування GitHub Pages
 
 1. Створити репозиторій і запушити: `gh repo create 0G3RA/eduvia-web --private --source . --push`

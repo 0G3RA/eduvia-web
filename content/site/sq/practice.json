@@ -1,0 +1,88 @@
+{
+  "metaTitle": "Praktikë · Eduvia",
+  "hero": {
+    "eyebrow": "Praktikë",
+    "titleLight": "Ushtro biseda",
+    "titleBold": "nga jeta e vërtetë",
+    "lead": "Gjashtë formate në një skedë, së shpejti edhe një. Zgjidh çfarë të duhet sot: të flasësh lirshëm, të provosh vizitën te mjeku apo të mësosh fraza të gatshme.",
+    "button": "Shkarko Eduvia",
+    "note": "Biseda e parë është falas"
+  },
+  "formats": {
+    "eyebrow": "Formatet",
+    "titleLight": "Bisedë",
+    "titleBold": "dhe mësim",
+    "text": "Fillimisht vijnë formatet ku flet me Thorsten. Pastaj ato ku përgatit fraza për bisedë.",
+    "c1t": "Bisedë e lirë",
+    "c1d": "Pa plan dhe pa kohëmatës, për çdo temë.",
+    "c2t": "Lojë me role",
+    "c2d": "Situata nga jeta: Jobcenter, mjeku, qiraja.",
+    "c3t": "Shkulja e gabimeve",
+    "c3d": "Një bisedë me Thorsten mbi gabimet e tua.",
+    "c4t": "Përshkruaj figurën",
+    "c4d": "Tregon çfarë sheh në foto.",
+    "c5t": "Pyetje të shpejta",
+    "c5d": "Një ngrohje e shkurtër për t'u çliruar.",
+    "c6t": "Redemittel",
+    "c6d": "Fraza të gatshme për bisedë dhe Prüfung.",
+    "c7t": "Planifikojmë bashkë",
+    "c7d": "Merresh vesh me Thorsten replikë pas replike."
+  },
+  "free": {
+    "eyebrow": "Bisedë e lirë",
+    "titleLight": "Për fundjavën, punën",
+    "titleBold": "ose lajmet",
+    "text": "Fillon të flasësh dhe Thorsten e merr temën. Pikërisht këtu njerëzit kalojnë më shumë kohë.",
+    "link": "Gjithçka për bisedën"
+  },
+  "role": {
+    "eyebrow": "Lojë me role",
+    "titleLight": "Fillimisht këtu,",
+    "titleBold": "pastaj në jetë",
+    "text": "Termin në Jobcenter, vizita e një banese, bisedë me fqinjin. Çdo situatë ka hapa dhe një qëllim, dhe pas përpjekjes sheh vlerësimin.",
+    "r1n": "Temat",
+    "r1v": "banesa, puna, shëndeti, zyrat",
+    "r2n": "Hapat",
+    "r2v": "sheh çfarë mbetet për të thënë",
+    "r3n": "Përpjekjet",
+    "r3v": "mund ta bësh përsëri dhe të krahasosh"
+  },
+  "plan": {
+    "eyebrow": "Planifikojmë bashkë",
+    "titleLight": "Propozon, pyet,",
+    "titleBold": "merresh vesh",
+    "text": "Ti dhe Thorsten planifikoni një festë ose një udhëtim. Pyetje, propozim, ide në përgjigje: ashtu si ndodh në Prüfung.",
+    "r1n": "Nivelet",
+    "r1v": "A2, B1 dhe B2",
+    "r2n": "Para bisedës",
+    "r2v": "situata, qëllimi dhe fraza të dobishme"
+  },
+  "bild": {
+    "eyebrow": "Përshkruaj figurën",
+    "titleLight": "Nuk e di fjalën?",
+    "titleBold": "Prek foton",
+    "text": "Foto nga situata të përditshme: arka, stacioni, kuzhina. Prek një send dhe sheh fjalën me nyjën. Pastaj ia përshkruan gjithçka Thorsten.",
+    "r1n": "Pikat në foto",
+    "r1v": "fjala, nyja, shumësi",
+    "r2n": "Bisedë",
+    "r2v": "Thorsten pyet, ti përshkruan"
+  },
+  "rede": {
+    "eyebrow": "Redemittel",
+    "titleLight": "999",
+    "titleBold": "Redemittel",
+    "text": "Frazat vijnë në pjesë. Dëgjon, përsërit dhe i përdor menjëherë në një bisedë të shkurtër. Frazat e vjetra kthehen për përsëritje.",
+    "r1n": "Temat",
+    "r1v": "përshkrim fotoje, mendim, propozim, pajtim",
+    "r2n": "Stërvitja",
+    "r2v": "me theks te biseda",
+    "r3n": "Frazat e mia",
+    "r3v": "ruaj ato që të duhen"
+  },
+  "warm": {
+    "eyebrow": "Pyetje të shpejta",
+    "titleLight": "Ngrohje",
+    "titleBold": "për disa minuta",
+    "text": "Thorsten bën pyetje të shkurtra njëra pas tjetrës, ti përgjigjesh me zë. Të ndihmon të çlirohesh para një bisede të gjatë."
+  }
+}

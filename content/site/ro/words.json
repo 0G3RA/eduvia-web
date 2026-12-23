@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Cuvinte · Eduvia",
+  "eyebrow": "Cuvinte",
+  "titleLight": "Un vocabular",
+  "titleBold": "din conversații",
+  "lead": "Aici sunt cuvintele care chiar au apărut în conversațiile tale. Cu articol, forme și fraza în care le-ai auzit.",
+  "heroButton": "Descarcă Eduvia",
+  "heroNote": "Prima conversație e gratuită",
+  "how": {
+    "eyebrow": "Cum funcționează",
+    "titleLight": "De la conversație",
+    "titleBold": "la memorie",
+    "t1": "Cuvântul apare în conversație",
+    "d1": "Thorsten a folosit un cuvânt nou sau ți l-a sugerat.",
+    "t2": "Îl adaugi cu o atingere",
+    "d2": "Sau se adaugă singur după analiză.",
+    "t3": "Recapitulezi după program",
+    "d3": "Cartonașele vin atunci când cuvântul începe să se uite.",
+    "t4": "Îl folosești din nou",
+    "d4": "Thorsten readuce cuvântul în conversațiile următoare."
+  },
+  "page": {
+    "eyebrow": "Pagina cuvântului",
+    "titleLight": "Fiecare cuvânt",
+    "titleBold": "cu toate formele",
+    "text": "Substantivul are articol, plural și cazuri. Verbul are cele trei forme de bază și conjugarea. Totul se poate asculta.",
+    "k1": "Substantive",
+    "v1": "articol, plural, cazuri",
+    "k2": "Verbe",
+    "v2": "Präsens, Präteritum, Perfekt",
+    "k3": "Exemplu",
+    "v3": "fraza din conversația ta"
+  },
+  "more": {
+    "eyebrow": "Ce mai găsești în filă",
+    "titleLight": "Pachete, articole",
+    "titleBold": "și cuvintele tale",
+    "t1": "Pachete",
+    "d1": "Seturi gata făcute pe teme și niveluri. Adaugi ce-ți trebuie.",
+    "t2": "Articole",
+    "d2": "Exersare separată pentru der, die, das cu cuvintele din vocabularul tău.",
+    "t3": "Cuvintele tale",
+    "d3": "Adaugă un cuvânt manual, iar Eduvia completează formele și traducerea. Pentru cuvintele din afara dicționarului ei, cu Pro.",
+    "t4": "Recapitulare",
+    "d4": "Cartonaș, alegere din variante sau scrierea cuvântului.",
+    "t5": "Pentru azi",
+    "d5": "Vezi câte cuvinte așteaptă recapitularea.",
+    "t6": "Caută",
+    "d6": "Găsește orice cuvânt din vocabularul tău."
+  }
+}

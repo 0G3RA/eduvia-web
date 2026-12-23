@@ -1,0 +1,45 @@
+{
+  "metaTitle": "Für Schulen und Lehrkräfte · Eduvia",
+  "eyebrow": "Für Schulen und Lehrkräfte",
+  "titleLight": "Sprechpraxis",
+  "titleBold": "neben dem Kurs",
+  "lead": "Im Unterricht reicht die Zeit nicht, damit jeder spricht. Mit Eduvia sprechen die Lernenden zu Hause und kommen schon aufgewärmt in den Kurs.",
+  "gets": {
+    "eyebrow": "Was die Lernenden bekommen",
+    "titleLight": "Sie sprechen täglich",
+    "titleBold": "nicht einmal pro Woche",
+    "t1": "Sprechen ohne Angst",
+    "d1": "Vor Thorsten ist ein Fehler nicht peinlich. Er korrigiert ruhig und sofort.",
+    "t2": "Themen aus dem Buch",
+    "d2": "Rollenspiele aus dem Alltag: Arzt, Jobcenter, Wohnung, Arbeit.",
+    "t3": "Vorbereitung aufs Sprechen",
+    "d3": "Bild beschreiben, Rollenspiele und Redemittel. Bald: Gemeinsam planen.",
+    "t4": "Feedback nach jedem Gespräch",
+    "d4": "Die Lernenden sehen ihre Fehler und können die Auswertung der Lehrkraft zeigen.",
+    "t5": "In der Muttersprache erklärt",
+    "d5": "10 Sprachen, darunter Ukrainisch, Türkisch und Russisch.",
+    "t6": "Jedes Niveau",
+    "d6": "Von A1 bis C1. Thorsten passt sich selbst an."
+  },
+  "how": {
+    "eyebrow": "So läuft es im Kurs",
+    "titleLight": "Drei Schritte",
+    "titleBold": "ohne Einrichtung",
+    "t1": "Die Lernenden installieren die App",
+    "d1": "iOS oder Android. Das erste Gespräch ist kostenlos.",
+    "t2": "Sie geben das Thema vor",
+    "d2": "Zum Beispiel: „Macht zu Hause das Rollenspiel Beim Arzt“.",
+    "t3": "Im Unterricht besprechen Sie es",
+    "d3": "Die Lernenden bringen ihre Auswertung und Fragen zu ihren Fehlern mit."
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "titleLight": "Möchten Sie es testen",
+    "titleBold": "in der Gruppe?",
+    "text": "Schreiben Sie uns, wie viele Lernende Sie haben. Wir vereinbaren einen Promo-Code für die Gruppe und schicken eine kurze Anleitung für die Lernenden."
+  },
+  "mail": {
+    "note": "Schreiben Sie uns eine E-Mail: Name der Schule oder des Kurses, Zahl und Niveau der Lernenden. Es antwortet der Entwickler selbst.",
+    "button": "E-Mail schreiben"
+  }
+}

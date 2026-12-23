@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Postępy · Eduvia",
+  "eyebrow": "Postępy",
+  "titleLight": "Widzisz swoje postępy",
+  "titleBold": "co tydzień",
+  "lead": "Poziom rośnie dzięki rozmowom, a nie testom. Eduvia pokazuje, jak brzmisz, które błędy znikają i ile już przegadałeś.",
+  "heroButton": "Pobierz Eduvię",
+  "heroNote": "Pierwsza rozmowa bezpłatna",
+  "tab": {
+    "eyebrow": "Co widać w karcie",
+    "titleLight": "Jedna miara",
+    "titleBold": "na każdym ekranie",
+    "text": "Wszystkie liczby wynikają z twoich rozmów. Przełączaj tydzień, miesiąc albo cały czas.",
+    "t1": "Poziom",
+    "d1": "Od A1 do C1 i procent do następnego.",
+    "t2": "Jak brzmisz",
+    "d2": "Gramatyka, słownictwo, płynność i rozumienie w tym tygodniu.",
+    "t3": "Ten tydzień",
+    "d3": "Seria dni, czas rozmów i liczba rozmów.",
+    "t4": "Błędy",
+    "d4": "Pogrupowane według reguł, z trendem z tygodnia na tydzień.",
+    "t5": "Słowa i zwroty",
+    "d5": "Ile już jest w słowniku i ile opanowanych.",
+    "t6": "Historia rozmów",
+    "d6": "Każde omówienie możesz otworzyć ponownie."
+  },
+  "errors": {
+    "eyebrow": "Błędy",
+    "titleLight": "Wszystkie twoje błędy",
+    "titleBold": "według reguł",
+    "text": "Przypadki, rodzajniki, szyk zdania. Przy każdej regule widać, czy błąd jest nowy, powtarza się, czy już znika.",
+    "k1": "Kategorie",
+    "v1": "przypadki, czasowniki, rodzajniki i inne",
+    "k2": "Status",
+    "v2": "świeża, słabnie lub pokonana",
+    "k3": "Trend",
+    "v3": "ile razy w tygodniu"
+  },
+  "plan": {
+    "eyebrow": "Plan na dzień",
+    "titleLight": "Otwierasz aplikację",
+    "titleBold": "i wiesz, co robić",
+    "text": "Na ekranie głównym czeka krótki plan: słowa, rozgrzewka, zwroty, ćwiczenia i rozmowa. Kroki idą od prostych do rozmowy.",
+    "k1": "Słowa",
+    "v1": "najważniejsze na dziś",
+    "k2": "Szybkie pytania i Redemittel",
+    "v2": "rozgrzewka przed rozmową",
+    "k3": "Ćwiczenia i rozmowa",
+    "v3": "główna część dnia"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sample": true,
+  "back": "Udhëzues",
+  "chips": { "c1": "Përshkrimi i figurës", "c2": "B1" },
+  "title": "Bild beschreiben: si të përshkruash një foto",
+  "lead": "Të përshkruash një foto është më e lehtë se ç'duket, nëse di si të fillosh dhe si ta mbyllësh.",
+  "parts": {
+    "h": "Nga çfarë përbëhet përgjigjja",
+    "text": "Një përshkrim i mirë ka tri pjesë. Fillimisht thua çfarë ka në foto në përgjithësi. Pastaj përshkruan hollësitë: kush ku qëndron dhe çfarë bën. Në fund shton mendimin ose përvojën tënde.",
+    "s1": { "title": "Pamja e përgjithshme", "text": "Ku është dhe çfarë ndodh." },
+    "s2": { "title": "Hollësitë", "text": "Njerëzit, sendet, veprimet." },
+    "s3": { "title": "Mendimi yt", "text": "Një supozim ose përvoja jote." }
+  },
+  "phrases": {
+    "h": "Fraza me të cilat fillohet lehtë",
+    "p1": { "de": "Auf dem Foto sehe ich …", "uk": "Në foto shoh …" },
+    "p2": { "de": "Im Vordergrund steht …", "uk": "Në plan të parë qëndron …" },
+    "p3": { "de": "Im Hintergrund sieht man …", "uk": "Në sfond shihet …" },
+    "p4": { "de": "Links / rechts ist …", "uk": "Majtas / djathtas është …" },
+    "p5": { "de": "Ich vermute, dass …", "uk": "Supozoj se …" },
+    "p6": { "de": "Das Foto erinnert mich an …", "uk": "Fotoja më kujton …" }
+  },
+  "example": {
+    "h": "Shembull përshkrimi",
+    "de": "Auf dem Foto sehe ich einen Supermarkt. Im Vordergrund steht eine Kundin an der Kasse. Der Kassierer sitzt links und scannt die Waren. Auf dem Förderband liegen Brot, Milch und Äpfel. Ich vermute, dass die Frau für ihre Familie einkauft. Ich gehe auch meistens am Samstag einkaufen.",
+    "uk": "Në foto shoh një supermarket. Në plan të parë, te arka, qëndron një blerëse. Arkëtari ulet majtas dhe skanon mallrat. Në rripin transportues ka bukë, qumësht dhe mollë. Supozoj se gruaja bën pazar për familjen. Edhe unë zakonisht shkoj për pazar të shtunën."
+  },
+  "mistakes": {
+    "h": "Ku gabohet më shpesh",
+    "m1": "Numërohen sendet me fjalë të veçanta në vend të fjalive.",
+    "m2": "Harrohet pjesa e tretë: mendimi ose përvoja jote.",
+    "m3": "Ngatërrohet rasa: saktë është <span lang=\"de\"><b>auf dem</b> Foto</span> dhe <span lang=\"de\"><b>im</b> Vordergrund</span>, sepse këtu kemi Dativ."
+  },
+  "practice": {
+    "eyebrow": "Praktikë në Eduvia",
+    "title": "Përshkruaje këtë foto me zë",
+    "text": "Në formatin «Përshkruaj figurën» prek sendet, sheh fjalët dhe ia përshkruan foton Thorsten. Gabimet ai i ndreq menjëherë.",
+    "button": "Ushtro në Eduvia"
+  },
+  "more": {
+    "h": "Lexo më tej",
+    "r1": { "href": "../beim-arzt/", "chip": "Situata", "title": "Te mjeku: çfarë të thuash dhe çfarë të pyesësh" },
+    "r2": { "href": "../../compare/", "chip": "Krahasimi", "title": "Eduvia apo një chat me IA për gjermanishten e folur" }
+  }
+}

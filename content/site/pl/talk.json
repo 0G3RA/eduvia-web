@@ -1,0 +1,74 @@
+{
+  "metaTitle": "Rozmowa z Thorstenem · Eduvia",
+  "hero": {
+    "eyebrow": "Rozmowa z Thorstenem",
+    "titleLight": "Mówisz na głos.",
+    "titleBold": "O czym chcesz",
+    "lead": "Jak telefon do przyjaciela, który mówi po niemiecku. Thorsten słucha, odpowiada i dopasowuje się do twojego poziomu od A1 do C1.",
+    "button": "Pobierz Eduvię",
+    "note": "Pierwsza rozmowa bezpłatna"
+  },
+  "how": {
+    "eyebrow": "Jak wygląda rozmowa",
+    "titleLight": "Wszystko, żeby nie milczeć,",
+    "titleBold": "gdy brakuje słów",
+    "text": "Rozmowa trwa do 50 minut. Jeśli utkniesz, masz pod ręką tłumaczenie, podpowiedź i wolniejsze tempo.",
+    "c1t": "Bez rąk lub dotykiem",
+    "c1d": "Mów swobodnie, jak przez telefon, albo naciskaj mikrofon, gdy chcesz odpowiedzieć.",
+    "c2t": "Nie przerywa",
+    "c2d": "Thorsten czeka, aż skończysz, nawet jeśli szukasz słowa.",
+    "c3t": "Tłumaczenie dotykiem",
+    "c3d": "Nie wiesz, co powiedział? Tłumaczenie pojawi się pod kwestią.",
+    "c4t": "Podpowiedź",
+    "c4d": "Nie wiesz, co odpowiedzieć? Thorsten podsunie, od czego zacząć.",
+    "c5t": "Tempo mówienia",
+    "c5d": "Wybierz tempo, w którym wygodnie ci się słucha.",
+    "c6t": "Napisy",
+    "c6d": "Każda kwestia Thorstena jest widoczna jako tekst. Słowo możesz dotknąć."
+  },
+  "fix": {
+    "eyebrow": "W chwili błędu",
+    "titleLight": "Błąd?",
+    "titleBold": "Poprawimy od razu",
+    "text": "Widzisz, co powiedziałeś źle, poprawną wersję i regułę w jednej linijce. Błąd od razu trafia do powtórek.",
+    "r1n": "Szybka poprawka",
+    "r1v": "błąd, poprawnie, reguła",
+    "r2n": "Brzmi naturalniej",
+    "r2v": "jak powiedzieliby Niemcy",
+    "r3n": "Kilka znalezisk",
+    "r3v": "przeglądasz wszystkie, nie tylko pierwsze"
+  },
+  "words": {
+    "eyebrow": "Nowe słowa",
+    "titleLight": "Słowa z rozmowy",
+    "titleBold": "po dotknięciu",
+    "text": "Dotknij słowa w kwestii Thorstena. Zobaczysz tłumaczenie, rodzajnik i formy, a jednym dotknięciem słowo trafi do twojego słownika.",
+    "link": "Jak działa słownik"
+  },
+  "recap": {
+    "eyebrow": "Po rozmowie",
+    "titleLight": "Po rozmowie",
+    "titleBold": "pełne omówienie",
+    "text": "Cztery oceny tego, jak brzmisz, każdy błąd z wyjaśnieniem, lepsze sformułowania i nowe słowa. Omówienie przychodzi w kilka sekund.",
+    "r1n": "Jak brzmisz",
+    "r1v": "gramatyka, słownictwo, płynność, rozumienie",
+    "r2n": "Błędy",
+    "r2v": "z regułą i przykładem",
+    "r3n": "Nowe słowa",
+    "r3v": "już w słowniku"
+  },
+  "next": {
+    "eyebrow": "Co dalej",
+    "titleLight": "Słabe punkty wracają",
+    "titleBold": "w następnej rozmowie",
+    "text": "Thorsten pamięta, w czym się mylisz, i wplata te tematy w nowe rozmowy, aż błąd zniknie.",
+    "s1t": "Błąd w rozmowie",
+    "s1d": "Na przykład Dativ po mit.",
+    "s2t": "Omówienie i reguła",
+    "s2d": "Widzisz, jak poprawnie i dlaczego.",
+    "s3t": "Nowa rozmowa",
+    "s3d": "Thorsten zadaje pytania, przy których ta reguła się przyda.",
+    "s4t": "Błąd znika",
+    "s4d": "W postępach widać, że już się nie powtarza."
+  }
+}

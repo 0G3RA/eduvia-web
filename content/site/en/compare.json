@@ -1,0 +1,60 @@
+{
+  "sample": true,
+  "hero": {
+    "eyebrow": "Comparison",
+    "titleLight": "Eduvia or a regular AI chat",
+    "titleBold": "for German",
+    "lead": "A chat can talk in German. Eduvia is built so that something stays with you from those conversations."
+  },
+  "table": {
+    "eduvia": "Eduvia",
+    "chat": "A regular AI chat",
+    "r1": {
+      "name": "Mistakes",
+      "eduvia": "Shows them right in the conversation: what's wrong, what's right and the rule.",
+      "chat": "Corrects you if you ask. Often answers the content and skips the mistake."
+    },
+    "r2": {
+      "name": "New words",
+      "eduvia": "Go into your vocabulary with forms and the phrase from the conversation. Then reviews on a schedule.",
+      "chat": "Stay in the chat. You have to keep flashcards separately."
+    },
+    "r3": {
+      "name": "Weak spots",
+      "eduvia": "Remembers your mistakes and weaves those topics into your next conversations.",
+      "chat": "Every conversation you have to explain again what to practice."
+    },
+    "r4": {
+      "name": "Prüfung formats",
+      "eduvia": "Describe a picture, Redemittel, role plays. Coming soon: Let's plan together.",
+      "chat": "You can set them up yourself if you know the format and can write prompts."
+    },
+    "r5": {
+      "name": "Progress",
+      "eduvia": "Level, weekly scores and a mistake trend by rule.",
+      "chat": "None."
+    },
+    "r6": {
+      "name": "Flexibility",
+      "eduvia": "Only German and only speaking practice.",
+      "chat": "Any language and any task: texts, translation, explanations."
+    }
+  },
+  "fit": {
+    "eyebrow": "Which one suits whom",
+    "titleLight": "An honest answer",
+    "titleBold": "without the ads",
+    "c1": {
+      "title": "Choose Eduvia if",
+      "text": "You want to speak out loud every day, see your mistakes and prepare for the speaking part."
+    },
+    "c2": {
+      "title": "Choose a chat if",
+      "text": "You need to translate a letter, explain a rule or check a text."
+    },
+    "c3": {
+      "title": "Use both",
+      "text": "A chat for texts and explanations, Eduvia for speaking and remembering your mistakes."
+    }
+  }
+}
