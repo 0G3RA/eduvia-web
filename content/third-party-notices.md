@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-Last updated: 2026-10-17
+Last updated: 2026-12-25
 
 Eduvia (the iOS app and its backend service) includes the open-source components listed below. We are grateful to their authors and maintainers.
 
@@ -14,6 +14,10 @@ Exact version numbers are pinned in the project lockfiles (Package.resolved for 
 | eSpeak NG (used by Piper for phonemization) | GPL-3.0 | <https://github.com/espeak-ng/espeak-ng> |
 | ONNX Runtime | MIT | <https://github.com/microsoft/onnxruntime> |
 | Voice model de_DE-thorsten-medium | Training dataset released under CC0 by the Thorsten-Voice project; distributed via rhasspy/piper-voices | <https://github.com/rhasspy/piper-voices> and <https://www.thorsten-voice.de> |
+| kikiri-de v3.0, voice "Heinrich" (German speech model; compressed by us) | Apache-2.0, Copyright 2026 semidark and kikiri-de contributors. Trained by its authors on the HUI-Audio-Corpus-German and on speech generated with Qwen-TTS | <https://huggingface.co/junkstage/kikiri-de> and <https://github.com/ichDaheim/kikiri-german-inference> |
+| mideki (German pronunciation for kikiri-de, derived from misaki) | Apache-2.0 | <https://github.com/ichDaheim/mideki> |
+| Kokoro (model architecture and inference layout) | Apache-2.0 | <https://github.com/hexgrad/kokoro> |
+| StyleTTS 2 and PL-BERT (model architecture) | MIT, Copyright (c) 2023 Aaron (Yinghao) Li | <https://github.com/yl4579/StyleTTS2> and <https://github.com/yl4579/PL-BERT> |
 
 ## Server
 
