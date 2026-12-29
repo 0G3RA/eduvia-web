@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective Date: 2026-12-23 · Version 1.6
+Effective Date: 2026-12-29 · Version 1.7
 
 This Privacy Policy ("Policy") explains how Oleh Herasymenko ("we", "us", "our") collects, uses and protects your personal information when you use the mobile application Eduvia (the "App").
 
@@ -24,7 +24,7 @@ Website: <https://geteduvia.com>
 - **Conversations are saved as text** for as long as your account exists. In the App you cannot currently delete a single conversation yourself. Write to us and we will delete a specific conversation or a Tutor Memory entry for you, usually within a few days and within one month at the latest. You can delete your whole account yourself in the App at any time.
 - **The tutor remembers you.** After the placement conversation and after each free conversation, the AI saves short personal facts you shared (for example, about your job or family) so the next conversation can continue naturally.
 - **Your conversations and learning data live in Frankfurt, Germany (EU).** Google's Gemini model, which generates the tutor's replies, runs in the EU too, and Google does not train models on it. Processed outside the EU are: turning your speech into text in the new version of the App (OpenRouter and ElevenLabs, Section 4), your sign-in (Firebase Authentication), crash reports, analytics (only with your consent), push delivery and subscription management (RevenueCat); the safeguards are listed in Section 5.
-- **Analytics are off** until you switch them on. **Crash reports are on** by default, and you can switch them off.
+- **We record how you use the App only if you say yes.** The newest version of the App counts basic steps without conversation content, and crash reports are on; you can switch both off in your profile (Section 7).
 - **The website uses the Meta Pixel only if you agree** in its cookie banner, to measure our ads. The App does not use it.
 - **Reminders are scheduled on your phone.** If you allow notifications, our server also stores your device's push token so that we can send you notifications (Section 6).
 - We **do not sell** your data and **do not share it** with examination organizations or language schools. We hand data to an authority only where a law or a court order obliges us to in an individual case; we do not report anything to immigration offices, the Jobcenter or BAMF on our own initiative.
@@ -59,7 +59,8 @@ Eduvia is an independent practice tool. It is not connected to any examination p
 - Your interface language, time zone, tutor voice, daily learning goal in minutes, and the adaptive learning pause setting.
 - Your reminder settings: whether reminders are on, the daily reminder with its hour and minute, streak reminders, weekly progress, words due for review, and quiet hours; also your word-trainer settings (new words and reviews per day, the size of a round, and the hour your learning day starts).
 - Your tutor settings: speech speed, automatic audio for word cards, and microphone mode (hands-free or push-to-talk); in the new version of the App also your conversation settings: how corrections are shown, whether hints and automatic translations are on, volume, turn sound and noise suppression.
-- Your two privacy decisions with their dates: analytics on or off, and crash reports on or off (Section 7).
+- Your privacy decisions with their dates: App usage, helping to improve (in older versions: analytics) and crash reports, each on or off (Section 7).
+- In the newest version of the App, while you have not finished onboarding: your answers so far (name, level, interests, daily time) and how far you got, so that you can continue there, also on another device.
 - Your acknowledgement of the voice processing notice that the new version of the App shows before you first speak: the version of the notice, the time (our server's time), the language it was shown in, and the app version. We store the first acknowledgement of each version of the notice as proof that we informed you (Sections 4 and 9).
 - Your interests. They shape the topics of your conversations.
 - Your learning goal: the type of goal you pursue (everyday life, work, exam, or maintaining the language); if you add a description or an exam name, they are stored too. The exam name only guides conversation topics; exercises in exam format are training, not an official exam (Section 2).
@@ -239,7 +240,8 @@ We use the following providers to run the App.
 | Google: Vertex AI (Gemini) | Tutor replies, session analysis; speech understanding wherever speech recognition through OpenRouter is not used or fails (Section 4) | Text of your utterances or, in the cases named in Section 4, their audio, plus the context listed in Section 4 | EU region; Google Cloud DPA; no model training; cache up to 24 hours, abuse log up to 90 days only if the safety filters are triggered (Section 4) |
 | OpenRouter, Inc. | Routing of speech recognition in the new version of the App: forwards the audio of your utterances to ElevenLabs and the text back (Section 4) | Only the audio of your utterances, without name, email address, user ID, session ID, IP address or device identifier | USA; Data Processing Agreement (Art. 28 GDPR) with Standard Contractual Clauses (Module 2); Zero Data Retention: nothing kept after the response; no model training |
 | Eleven Labs Inc. (ElevenLabs), sub-processor of OpenRouter | Speech recognition: turning your speech into text (Section 4) | The audio forwarded by OpenRouter, without account or device identifiers | USA or United Kingdom, exact location not committed; listed at OpenRouter as a provider without data retention; no model training; EU-US Data Privacy Framework (certified by its own account), adequacy decision for the United Kingdom |
-| Google: Firebase Analytics | Product analytics | App events, only if you consent (Section 7) | DPA, SCCs, DPF |
+| Google Cloud: BigQuery (Frankfurt) | Storage for our own usage statistics | Steps in the App with a random identifier, without name, email address or conversation content (Section 7) | DPA, stored in the EU, SCCs, DPF |
+| Google: Firebase Analytics | Product analytics in older versions of the App | App events, only if you consent (Section 7) | DPA, SCCs, DPF |
 | Google: Firebase Cloud Messaging (Android) and Apple: push service APNs (iOS) | Delivery of push notifications, only if you allow notifications (Section 6) | Your device's push token and the content of the notification | Google: DPA, SCC, DPF; Apple: USA, under Apple's own terms |
 | Google: Firebase Crashlytics | Crash reports | Crash and non-fatal error reports: stack traces, device model, OS and App version, the state of the device at that moment, breadcrumb events (the latest screens and App events) and technical context keys including user and session IDs (Section 7); plus, at each App launch, a Firebase installation identifier that the Firebase SDKs create to identify this installation. Turning crash reports off stops the reports; the installation identifier may still be created by the Firebase SDKs | DPA, SCCs, DPF |
 | Hetzner Online GmbH | Hosting of our API, voice synthesis and our grammar checker | Traffic in transit (including IP addresses at the load balancer), plus our servers' technical logs of Section 3.6 (no IP addresses; possibly short conversation excerpts), kept 7 days; no database of your data | Germany and Finland, EU; data processing agreement (AV-Vertrag) |
@@ -262,11 +264,39 @@ You control the notification permission at any time in your phone's settings: on
 
 ## 7. Analytics and crash reports
 
-These are two different things with two different rules.
+These are different things with different rules.
 
-### Firebase Analytics: off until you say yes
+### App usage: our own statistics
 
-- **Off by default.** Nothing is collected until you actively agree.
+This section applies from the App version that asks you during onboarding "Will you help make Eduvia better?" or shows you these statistics after the update. Before that, we count nothing in this way. There are two separate parts, both without the content of your conversations, your name, your email address or advertising.
+
+**1. Basic steps: on, and you can turn them off.**
+
+- Our server counts which steps are reached: pages of the onboarding and the introduction, the start and end of a conversation (with its type and number of turns), exercises, opened reviews, the subscription page, and the start, renewal and end of a subscription. It uses requests that the App sends anyway in order to work.
+- With them we store the time, platform, App version, App language, level, days since sign-up and the test group (see below).
+- Purpose: to find weak spots of the App and compare improvements. Legal basis: our legitimate interest in this (Art. 6(1)(f) GDPR).
+- **You can object at any time**, without giving reasons: with the "App usage" switch in your profile. If you said no to analytics earlier, we count nothing until you turn the switch on yourself.
+
+**2. How you use the App: off until you say yes.**
+
+- Only if you say yes during onboarding or in your profile ("Help improve Eduvia") does the App also send which screens you open, what you tap and how long you stay there, together with a random identifier of the installation.
+- Legal basis: your consent (Art. 6(1)(a) GDPR and §25(1) TDDDG). You can withdraw it in your profile at any time. A no ends only this part; the basic steps are turned off with the "App usage" switch.
+
+**For both parts:**
+
+- Entries carry a random identifier instead of your user ID. The link between them exists only in your account; we need it for the switch, the test group and deletion. We look only at totals and do not build profiles of individual people.
+- Entries are stored in Google Cloud BigQuery in Frankfurt (Germany, EU) and deleted after 90 days. Daily totals without an identifier may stay longer. If you delete your account, we delete your entries too.
+- All features and your subscription are independent of these switches.
+
+### Comparing two versions (A/B tests)
+
+Sometimes we show two versions of a screen, for example the subscription page, to see which one is easier to understand. Your account is assigned to a group at random; we store the group and the time in your account and compare only totals of the groups, including purchases. Prices and what you get are the same in both groups. Legal basis: our legitimate interest in improving the App (Art. 6(1)(f) GDPR); you can object by writing to us (Section 17).
+
+### Firebase Analytics: only in older versions of the App
+
+The newest version of the App no longer sends anything to Firebase Analytics. In older versions the following still applies:
+
+- **Off by default.** Firebase Analytics collects nothing until you actively agree.
 - You decide during onboarding, and you can change your mind at any time with the switch in your Profile.
 - Legal basis: your consent (Art. 6(1)(a) GDPR and §25(1) TDDDG).
 - If you agree, Firebase Analytics collects:
@@ -292,11 +322,11 @@ These are two different things with two different rules.
 ## 8. Legal bases at a glance
 
 - **Contract (Art. 6(1)(b) GDPR)**: everything needed to provide the service you asked for: Practice Sessions including the processing of your Voice Data (also turning it into text through OpenRouter and ElevenLabs), Transcripts, Tutor Memory, feedback and analysis, vocabulary and progress, personalization, subscription management, and the in-app export and deletion. Voice processing is technically necessary for a voice tutor, and every recording happens inside a session you started.
-- **Consent (Art. 6(1)(a) GDPR, §25(1) TDDDG)**: Firebase Analytics, which is a separate decision you make on its own screen; the Meta Pixel on this website, which you decide on in the cookie banner (Section 3.11). **Explicit consent (Art. 9(2)(a) GDPR)**: sensitive information you choose to share in conversation; you give the consent when you sign in, by agreeing to this Policy, and Section 3.5 tells you exactly what happens (you decide what to say).
-- **Legitimate interests (Art. 6(1)(f) GDPR)**: crash reports (with your right to object), security and abuse protection, server logs, and internal AI usage records for cost control, the proof that we informed you about voice processing before you first spoke (Section 3.1), and the analysis of how the App is used and, where needed, of individual conversations, to improve Eduvia and to understand why people end their subscription (Section 13).
+- **Consent (Art. 6(1)(a) GDPR, §25(1) TDDDG)**: how you use the App (in older versions Firebase Analytics), which is a separate decision you make on its own screen; the Meta Pixel on this website, which you decide on in the cookie banner (Section 3.11). **Explicit consent (Art. 9(2)(a) GDPR)**: sensitive information you choose to share in conversation; you give the consent when you sign in, by agreeing to this Policy, and Section 3.5 tells you exactly what happens (you decide what to say).
+- **Legitimate interests (Art. 6(1)(f) GDPR)**: crash reports and the basic steps of our usage statistics (both with a switch to object), the comparison of two versions of the App (Section 7), security and abuse protection, server logs, and internal AI usage records for cost control, the proof that we informed you about voice processing before you first spoke (Section 3.1), and the analysis of how the App is used and, where needed, of individual conversations, to improve Eduvia and to understand why people end their subscription (Section 13).
 - **Legal obligation (Art. 6(1)(c) GDPR)**: where the law requires processing.
 
-How to withdraw or object: analytics with the switch in your Profile; the Meta Pixel through the "Cookies" link at the bottom of every page of this website; crash reports under Profile → Privacy; notifications and the microphone in your phone's settings (without the microphone, voice features stop working and everything else keeps working); sensitive topics by not raising them, by asking us to delete individual conversations, or by deleting your account. Withdrawal takes effect for the future; processing up to that point remains lawful.
+How to withdraw or object: App usage, helping to improve and analytics in older versions with the switches in your Profile; the Meta Pixel through the "Cookies" link at the bottom of every page of this website; crash reports under Profile → Privacy; notifications and the microphone in your phone's settings (without the microphone, voice features stop working and everything else keeps working); sensitive topics by not raising them, by asking us to delete individual conversations, or by deleting your account. Withdrawal takes effect for the future; processing up to that point remains lawful.
 
 You are under no statutory or contractual obligation to give us data. Without signing in (Apple or Google) and without the microphone, however, we cannot provide the service. Everything else, such as analytics, notifications, interests or personal topics in conversation, is voluntary.
 
@@ -320,7 +350,8 @@ Your account data is stored in Google Cloud Firestore in Frankfurt, Germany (EU)
 | Audio and recognized text at OpenRouter and ElevenLabs | Nothing kept after the response (Zero Data Retention), with the exceptions named in Section 4 |
 | Technical details of each request at OpenRouter (time, our server's IP address, model, provider, duration; no content) | For as long as reasonably necessary; OpenRouter states no fixed period |
 | Your acknowledgement of the voice processing notice (Section 3.1) | While your account exists; deleted with the account |
-| Analytics data (only if you consented) | 2 months at Google |
+| Our own usage statistics (Section 7) | 90 days in BigQuery; daily totals without an identifier may stay longer |
+| Firebase Analytics data from older versions (only if you consented) | 2 months at Google |
 | Crash reports | 90 days at Google |
 | Meta Pixel cookies _fbp and _fbc in your browser (only if you consented) | Up to 90 days, or until you withdraw consent or clear them |
 | Your cookie consent decision, in your browser's local storage | Until you clear your browser data |
@@ -430,6 +461,8 @@ Email: <thevaltorna@gmail.com>
 Website: <https://geteduvia.com>
 
 ## 18. Changelog
+
+**Version 1.7 (2026-12-29)**: New version of the App: Firebase Analytics is gone there. Our own statistics in Google Cloud BigQuery in Frankfurt take its place: basic steps based on our legitimate interest, with a switch to object, and how you use the App only with your consent (Sections 5, 7 and 8). Also newly described: comparing two versions of a screen (Section 7), and that we store your answers from an onboarding you have not finished yet, so that you can continue there (Section 3.1).
 
 **Version 1.6 (2026-12-23)**: Our own grammar checker now runs on two Hetzner servers, one in Helsinki (Finland) and one in Germany, instead of only in Helsinki (Section 4). What it processes does not change: it still neither stores nor logs your sentences.
 

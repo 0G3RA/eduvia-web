@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Gültig ab: 2026-12-23 · Version 1.6
+Gültig ab: 2026-12-29 · Version 1.7
 
 Diese Datenschutzerklärung ("Erklärung") beschreibt, wie Oleh Herasymenko ("wir", "uns", "unser") Ihre personenbezogenen Daten verarbeitet und schützt, wenn Sie die mobile Anwendung Eduvia (die "App") nutzen.
 
@@ -24,7 +24,7 @@ Website: <https://geteduvia.com>
 - **Gespräche werden als Text gespeichert**, solange Ihr Konto besteht. In der App können Sie ein einzelnes Gespräch derzeit nicht selbst löschen. Schreiben Sie uns, und wir löschen ein bestimmtes Gespräch oder einen Eintrag im Tutor-Gedächtnis für Sie, in der Regel innerhalb weniger Tage, spätestens innerhalb eines Monats. Ihr ganzes Konto können Sie jederzeit selbst in der App löschen.
 - **Der Tutor merkt sich Sie.** Nach dem Einstufungsgespräch und nach jedem freien Gespräch speichert die KI kurze persönliche Fakten, die Sie erzählt haben (zum Beispiel über Ihre Arbeit oder Familie), damit das nächste Gespräch natürlich weitergehen kann.
 - **Ihre Gespräche und Lerndaten liegen in Frankfurt (Deutschland, EU).** Googles Gemini-Modell, das die Antworten des Tutors erzeugt, arbeitet ebenfalls in der EU, und Google trainiert damit keine Modelle. Außerhalb der EU verarbeitet werden: die Umwandlung Ihrer Sprache in Text in der neuen Version der App (OpenRouter und ElevenLabs, Abschnitt 4), Ihre Anmeldung (Firebase Authentication), Absturzberichte, Analyse (nur mit Ihrer Einwilligung), Push-Zustellung und die Abonnementverwaltung (RevenueCat); die Garantien dafür stehen in Abschnitt 5.
-- **Analyse ist aus**, bis Sie sie einschalten. **Absturzberichte sind an** und können ausgeschaltet werden.
+- **Wie Sie die App bedienen, erfassen wir nur mit Ihrem Ja.** Die neueste Version der App zählt grundlegende Schritte ohne Gesprächsinhalte, und Absturzberichte sind an; beides können Sie im Profil ausschalten (Abschnitt 7).
 - **Die Website nutzt das Meta Pixel nur, wenn Sie zustimmen**, im Cookie-Banner, um unsere Werbung zu messen. Die App nutzt es nicht.
 - **Erinnerungen werden auf Ihrem Telefon geplant.** Wenn Sie Mitteilungen erlauben, speichert unser Server außerdem das Push-Token Ihres Geräts, damit wir Ihnen Mitteilungen senden können (Abschnitt 6).
 - Wir **verkaufen Ihre Daten nicht** und geben sie **nicht an Prüfungsanbieter oder Sprachschulen** weiter. An Behörden geben wir Daten nur heraus, wenn uns ein Gesetz oder eine gerichtliche Anordnung im Einzelfall dazu verpflichtet; von uns aus melden wir nichts an Ausländerbehörde, Jobcenter oder BAMF.
@@ -59,7 +59,8 @@ Eduvia ist ein unabhängiges Übungswerkzeug. Die App ist mit keinem Prüfungsan
 - Ihre Oberflächensprache, Ihre Zeitzone, die Tutor-Stimme, Ihr tägliches Lernziel in Minuten und die Einstellung der adaptiven Lernpause.
 - Ihre Erinnerungseinstellungen: ob Erinnerungen an sind, die tägliche Erinnerung mit Stunde und Minute, Streak-Erinnerungen, Wochenfortschritt, fällige Wörter zur Wiederholung und Ruhezeiten; außerdem die Einstellungen Ihres Worttrainers (neue Wörter und Wiederholungen pro Tag, Größe einer Runde und die Stunde, zu der Ihr Lerntag beginnt).
 - Ihre Tutor-Einstellungen: Sprechgeschwindigkeit, automatisches Vorlesen der Wortkarten und Mikrofonmodus (freihändig oder Push-to-talk); in der neuen Version der App außerdem Ihre Gesprächseinstellungen: wie Korrekturen angezeigt werden, ob Hinweise und automatische Übersetzungen an sind, Lautstärke, Signalton und Geräuschunterdrückung.
-- Ihre zwei Datenschutz-Entscheidungen mit Datum: Analyse an oder aus, Absturzberichte an oder aus (Abschnitt 7).
+- Ihre Datenschutz-Entscheidungen mit Datum: App-Nutzung, Hilfe beim Verbessern (in älteren Versionen: Analyse) und Absturzberichte, jeweils an oder aus (Abschnitt 7).
+- In der neuesten Version der App, solange Sie das Onboarding nicht beendet haben: Ihre bisherigen Angaben (Name, Niveau, Interessen, Lernzeit) und wie weit Sie gekommen sind, damit Sie dort weitermachen können, auch auf einem anderen Gerät.
 - Ihre Bestätigung des Hinweises zur Sprachverarbeitung, den die neue Version der App vor dem ersten Sprechen zeigt: die Version des Hinweises, den Zeitpunkt (Zeit unseres Servers), die Sprache, in der er angezeigt wurde, und die App-Version. Wir speichern die erste Bestätigung jeder Version des Hinweises als Nachweis, dass wir Sie informiert haben (Abschnitte 4 und 9).
 - Ihre Interessen. Sie prägen die Gesprächsthemen.
 - Ihr Lernziel: die Art des Ziels (Alltag, Arbeit, Prüfung oder Sprache erhalten); wenn Sie eine Beschreibung oder einen Prüfungsnamen hinzufügen, werden auch diese gespeichert. Der Prüfungsname steuert nur die Gesprächsthemen; Übungen im Prüfungsformat sind Training, keine offizielle Prüfung (Abschnitt 2).
@@ -239,7 +240,8 @@ Wir setzen die folgenden Anbieter ein, um die App zu betreiben.
 | Google: Vertex AI (Gemini) | Tutor-Antworten, Sitzungsauswertung; Sprachverstehen überall dort, wo die Spracherkennung über OpenRouter nicht zum Einsatz kommt oder fehlschlägt (Abschnitt 4) | Text Ihrer Äußerungen oder, in den in Abschnitt 4 genannten Fällen, ihr Audio, sowie der in Abschnitt 4 genannte Kontext | EU-Region; Google Cloud DPA; kein Modelltraining; Zwischenspeicher bis 24 Stunden, Missbrauchsprotokoll bis 90 Tage nur bei Treffer der Sicherheitsfilter (Abschnitt 4) |
 | OpenRouter, Inc. | Vermittlung der Spracherkennung in der neuen Version der App: leitet das Audio Ihrer Äußerungen an ElevenLabs weiter und den Text zurück (Abschnitt 4) | Nur das Audio Ihrer Äußerungen, ohne Name, E-Mail-Adresse, Nutzerkennung, Sitzungskennung, IP-Adresse oder Gerätekennung | USA; Data Processing Agreement (Art. 28 DSGVO) mit Standardvertragsklauseln (Modul 2); Zero Data Retention: keine Aufbewahrung nach der Antwort; kein Modelltraining |
 | Eleven Labs Inc. (ElevenLabs), Unterauftragsverarbeiter von OpenRouter | Spracherkennung: Umwandlung Ihrer Sprache in Text (Abschnitt 4) | Das von OpenRouter weitergeleitete Audio, ohne Konto- oder Gerätekennungen | USA oder Vereinigtes Königreich, genauer Ort nicht zugesagt; bei OpenRouter als Anbieter ohne Datenspeicherung eingetragen; kein Modelltraining; EU-US Data Privacy Framework (nach eigenen Angaben zertifiziert), für das Vereinigte Königreich Angemessenheitsbeschluss |
-| Google: Firebase Analytics | Produktanalyse | App-Ereignisse, nur mit Ihrer Einwilligung (Abschnitt 7) | DPA, SCC, DPF |
+| Google Cloud: BigQuery (Frankfurt) | Speicher für unsere eigene Nutzungsstatistik | Schritte in der App mit einer zufälligen Kennung, ohne Name, E-Mail-Adresse und Gesprächsinhalte (Abschnitt 7) | DPA, Speicherung in der EU, SCC, DPF |
+| Google: Firebase Analytics | Produktanalyse in älteren Versionen der App | App-Ereignisse, nur mit Ihrer Einwilligung (Abschnitt 7) | DPA, SCC, DPF |
 | Google: Firebase Cloud Messaging (Android) und Apple: Push-Dienst APNs (iOS) | Zustellung von Push-Mitteilungen, nur wenn Sie Mitteilungen erlauben (Abschnitt 6) | Das Push-Token Ihres Geräts und den Inhalt der Mitteilung | Google: DPA, SCC, DPF; Apple: USA, nach Apples eigenen Bedingungen |
 | Google: Firebase Crashlytics | Absturzberichte | Absturz- und Fehlerberichte: Stacktraces, Gerätemodell, OS- und App-Version, Zustand des Geräts in diesem Moment, Breadcrumb-Ereignisse (die letzten Bildschirme und App-Ereignisse) und technische Kontextschlüssel einschließlich Nutzer- und Sitzungskennung (Abschnitt 7); dazu bei jedem App-Start eine Firebase-Installationskennung, die die Firebase-SDKs zur Identifizierung dieser Installation erzeugen. Das Abschalten der Absturzberichte beendet die Berichte; die Installationskennung kann von den Firebase-SDKs weiterhin erzeugt werden | DPA, SCC, DPF |
 | Hetzner Online GmbH | Hosting unserer API, der Sprachsynthese und unserer Grammatikprüfung | Datenverkehr während der Übertragung (einschließlich der IP-Adressen am Load Balancer) sowie die technischen Protokolle unserer Server aus Abschnitt 3.6 (ohne IP-Adressen; möglicherweise kurze Gesprächsausschnitte), 7 Tage aufbewahrt; keine Datenbank mit Ihren Daten | Deutschland und Finnland, EU; Auftragsverarbeitungsvertrag (AV-Vertrag) |
@@ -262,11 +264,39 @@ Die Mitteilungserlaubnis steuern Sie jederzeit in den Einstellungen Ihres Telefo
 
 ## 7. Analyse und Absturzberichte
 
-Das sind zwei verschiedene Dinge mit zwei verschiedenen Regeln.
+Das sind verschiedene Dinge mit verschiedenen Regeln.
 
-### Firebase Analytics: aus, bis Sie zustimmen
+### Nutzung der App: unsere eigene Statistik
 
-- **Standardmäßig aus.** Es wird nichts erhoben, bis Sie aktiv zustimmen.
+Dieser Abschnitt gilt ab der App-Version, die Sie im Onboarding fragt: „Hilfst du uns, Eduvia besser zu machen?“ oder Ihnen diese Statistik nach dem Update anzeigt. Vorher zählen wir auf diese Weise nichts. Es gibt zwei getrennte Teile, beide ohne Gesprächsinhalte, ohne Ihren Namen, ohne E-Mail-Adresse und ohne Werbung.
+
+**1. Grundlegende Schritte: an, abschaltbar.**
+
+- Unser Server zählt, welche Schritte erreicht werden: Seiten des Onboardings und der Einführung, Beginn und Ende eines Gesprächs (mit Art und Zahl der Äußerungen), Übungen, geöffnete Auswertungen, die Abo-Seite sowie Beginn, Verlängerung und Ende eines Abonnements. Er nutzt dafür Anfragen, die die App für ihre Funktion ohnehin sendet.
+- Dazu gehören: Zeitpunkt, Plattform, App-Version, App-Sprache, Niveau, Tage seit der Anmeldung und die Testgruppe (siehe unten).
+- Zweck: Schwachstellen der App finden und Verbesserungen vergleichen. Rechtsgrundlage: unser berechtigtes Interesse daran (Art. 6 Abs. 1 lit. f DSGVO).
+- **Sie können jederzeit widersprechen**, ohne Gründe: mit dem Schalter „App-Nutzung“ in Ihrem Profil. Wenn Sie der Analyse früher widersprochen haben, zählen wir nichts, bis Sie den Schalter selbst einschalten.
+
+**2. Wie Sie die App bedienen: aus, bis Sie zustimmen.**
+
+- Nur wenn Sie im Onboarding oder im Profil („Eduvia verbessern helfen“) Ja sagen, sendet die App auch, welche Bildschirme Sie öffnen, was Sie antippen und wie lange Sie dort bleiben, zusammen mit einer zufälligen Kennung der Installation.
+- Rechtsgrundlage: Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG). Sie können sie jederzeit im Profil widerrufen. Ein Nein beendet nur diesen Teil; die grundlegenden Schritte schalten Sie mit dem Schalter „App-Nutzung“ aus.
+
+**Für beide Teile gilt:**
+
+- Die Einträge tragen eine zufällige Kennung statt Ihrer Nutzerkennung. Die Zuordnung liegt nur in Ihrem Konto; wir brauchen sie für den Schalter, die Testgruppe und die Löschung. Wir werten nur Summen aus und erstellen keine Profile einzelner Personen.
+- Die Einträge liegen in Google Cloud BigQuery in Frankfurt (Deutschland, EU) und werden nach 90 Tagen gelöscht. Tagessummen ohne Kennung können länger bleiben. Wenn Sie Ihr Konto löschen, löschen wir auch Ihre Einträge.
+- Alle Funktionen und Ihr Abonnement sind unabhängig von diesen Schaltern.
+
+### Vergleich zweier Versionen (A/B-Tests)
+
+Manchmal zeigen wir zwei Versionen eines Bildschirms, zum Beispiel der Abo-Seite, um zu sehen, welche verständlicher ist. Ihr Konto wird dafür zufällig einer Gruppe zugeordnet; wir speichern die Gruppe und den Zeitpunkt in Ihrem Konto und vergleichen nur Summen der Gruppen, auch der Käufe. Preise und Leistungen sind in beiden Gruppen gleich. Rechtsgrundlage: unser berechtigtes Interesse, die App zu verbessern (Art. 6 Abs. 1 lit. f DSGVO); Sie können widersprechen, indem Sie uns schreiben (Abschnitt 17).
+
+### Firebase Analytics: nur in älteren Versionen der App
+
+Die neueste Version der App sendet nichts mehr an Firebase Analytics. In älteren Versionen gilt weiterhin:
+
+- **Standardmäßig aus.** Firebase Analytics erhebt nichts, bis Sie aktiv zustimmen.
 - Sie entscheiden im Onboarding und können Ihre Meinung jederzeit mit dem Schalter in Ihrem Profil ändern.
 - Rechtsgrundlage: Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und §25 Abs. 1 TDDDG).
 - Wenn Sie zustimmen, erhebt Firebase Analytics:
@@ -292,11 +322,11 @@ Das sind zwei verschiedene Dinge mit zwei verschiedenen Regeln.
 ## 8. Rechtsgrundlagen im Überblick
 
 - **Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO)**: alles, was nötig ist, um den von Ihnen gewünschten Dienst zu erbringen: Übungssitzungen einschließlich der Verarbeitung Ihrer Sprachdaten (auch ihrer Umwandlung in Text über OpenRouter und ElevenLabs), Transkripte, Tutor-Gedächtnis, Rückmeldungen und Auswertungen, Wortschatz und Fortschritt, Personalisierung, Abonnementverwaltung sowie Export und Löschung in der App. Die Sprachverarbeitung ist für einen Sprachtutor technisch notwendig, und jede Aufnahme geschieht innerhalb einer Sitzung, die Sie gestartet haben.
-- **Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, §25 Abs. 1 TDDDG)**: Firebase Analytics, eine eigene Entscheidung auf einem eigenen Bildschirm; das Meta Pixel auf dieser Website, über das Sie im Cookie-Banner entscheiden (Abschnitt 3.11). **Ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO)**: sensible Informationen, die Sie im Gespräch von sich aus teilen; Sie erteilen die Einwilligung bei der Anmeldung, indem Sie dieser Erklärung zustimmen, und wir sagen Ihnen in Abschnitt 3.5 genau, was passiert (Sie entscheiden, was Sie sagen).
-- **Berechtigte Interessen (Art. 6 Abs. 1 lit. f DSGVO)**: Absturzberichte (mit Ihrem Widerspruchsrecht), Sicherheit und Missbrauchsschutz, Server-Protokolle und interne KI-Nutzungsdaten zur Kostenkontrolle, der Nachweis, dass wir Sie vor dem ersten Sprechen über die Sprachverarbeitung informiert haben (Abschnitt 3.1), sowie die Auswertung der Nutzung der App und, wo nötig, einzelner Gespräche, um Eduvia zu verbessern und zu verstehen, warum Menschen ihr Abonnement beenden (Abschnitt 13).
+- **Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, §25 Abs. 1 TDDDG)**: wie Sie die App bedienen (in älteren Versionen Firebase Analytics), eine eigene Entscheidung auf einem eigenen Bildschirm; das Meta Pixel auf dieser Website, über das Sie im Cookie-Banner entscheiden (Abschnitt 3.11). **Ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO)**: sensible Informationen, die Sie im Gespräch von sich aus teilen; Sie erteilen die Einwilligung bei der Anmeldung, indem Sie dieser Erklärung zustimmen, und wir sagen Ihnen in Abschnitt 3.5 genau, was passiert (Sie entscheiden, was Sie sagen).
+- **Berechtigte Interessen (Art. 6 Abs. 1 lit. f DSGVO)**: Absturzberichte und die grundlegenden Schritte unserer Nutzungsstatistik (beide mit Schalter für Ihren Widerspruch), der Vergleich zweier Versionen der App (Abschnitt 7), Sicherheit und Missbrauchsschutz, Server-Protokolle und interne KI-Nutzungsdaten zur Kostenkontrolle, der Nachweis, dass wir Sie vor dem ersten Sprechen über die Sprachverarbeitung informiert haben (Abschnitt 3.1), sowie die Auswertung der Nutzung der App und, wo nötig, einzelner Gespräche, um Eduvia zu verbessern und zu verstehen, warum Menschen ihr Abonnement beenden (Abschnitt 13).
 - **Rechtliche Verpflichtung (Art. 6 Abs. 1 lit. c DSGVO)**: soweit Gesetze eine Verarbeitung verlangen.
 
-So widerrufen oder widersprechen Sie: Analyse über den Schalter in Ihrem Profil; das Meta Pixel über den Link „Cookies“ unten auf jeder Seite dieser Website; Absturzberichte im Profil unter Datenschutz; Mitteilungen und Mikrofon in den Einstellungen Ihres Telefons (ohne Mikrofon funktionieren die Sprachfunktionen nicht mehr, alles andere weiter); sensible Themen, indem Sie sie nicht ansprechen, uns um die Löschung einzelner Gespräche bitten oder Ihr Konto löschen. Ein Widerruf wirkt für die Zukunft; die Verarbeitung bis dahin bleibt rechtmäßig.
+So widerrufen oder widersprechen Sie: App-Nutzung, Hilfe beim Verbessern und Analyse in älteren Versionen über die Schalter in Ihrem Profil; das Meta Pixel über den Link „Cookies“ unten auf jeder Seite dieser Website; Absturzberichte im Profil unter Datenschutz; Mitteilungen und Mikrofon in den Einstellungen Ihres Telefons (ohne Mikrofon funktionieren die Sprachfunktionen nicht mehr, alles andere weiter); sensible Themen, indem Sie sie nicht ansprechen, uns um die Löschung einzelner Gespräche bitten oder Ihr Konto löschen. Ein Widerruf wirkt für die Zukunft; die Verarbeitung bis dahin bleibt rechtmäßig.
 
 Sie sind weder gesetzlich noch vertraglich verpflichtet, uns Daten zu geben. Ohne Anmeldung (Apple oder Google) und ohne Mikrofon können wir den Dienst aber nicht erbringen. Alles andere, etwa Analyse, Mitteilungen, Interessen oder persönliche Themen im Gespräch, ist freiwillig.
 
@@ -320,7 +350,8 @@ Ihre Kontodaten werden in Google Cloud Firestore in Frankfurt (Deutschland, EU) 
 | Audio und erkannter Text bei OpenRouter und ElevenLabs | Keine Aufbewahrung nach der Antwort (Zero Data Retention), mit den in Abschnitt 4 genannten Ausnahmen |
 | Technische Angaben zu jeder Anfrage bei OpenRouter (Zeitpunkt, IP-Adresse unseres Servers, Modell, Anbieter, Dauer; ohne Inhalt) | So lange, wie es vernünftigerweise nötig ist; OpenRouter nennt keine feste Frist |
 | Ihre Bestätigung des Hinweises zur Sprachverarbeitung (Abschnitt 3.1) | Solange Ihr Konto besteht; wird mit dem Konto gelöscht |
-| Analysedaten (nur mit Ihrer Einwilligung) | 2 Monate bei Google |
+| Unsere eigene Nutzungsstatistik (Abschnitt 7) | 90 Tage in BigQuery; Tagessummen ohne Kennung können länger bleiben |
+| Daten aus Firebase Analytics in älteren Versionen (nur mit Ihrer Einwilligung) | 2 Monate bei Google |
 | Absturzberichte | 90 Tage bei Google |
 | Cookies des Meta Pixels _fbp und _fbc in Ihrem Browser (nur mit Ihrer Einwilligung) | Bis zu 90 Tage, oder bis Sie die Einwilligung widerrufen oder die Cookies löschen |
 | Ihre Cookie-Entscheidung im lokalen Speicher Ihres Browsers | Bis Sie Ihre Browserdaten löschen |
@@ -430,6 +461,8 @@ E-Mail: <thevaltorna@gmail.com>
 Website: <https://geteduvia.com>
 
 ## 18. Änderungsprotokoll
+
+**Version 1.7 (2026-12-29)**: Neue Version der App: Firebase Analytics entfällt dort. An seine Stelle tritt eine eigene Statistik in Google Cloud BigQuery in Frankfurt: grundlegende Schritte auf Grundlage unseres berechtigten Interesses mit einem Schalter zum Widerspruch, Bedienung der App nur mit Ihrer Einwilligung (Abschnitte 5, 7 und 8). Neu beschrieben sind außerdem der Vergleich zweier Versionen eines Bildschirms (Abschnitt 7) und dass wir Ihre Angaben aus einem noch nicht beendeten Onboarding speichern, damit Sie dort weitermachen können (Abschnitt 3.1).
 
 **Version 1.6 (2026-12-23)**: Unsere eigene Grammatikprüfung läuft jetzt auf zwei Hetzner-Servern, einem in Helsinki (Finnland) und einem in Deutschland, statt nur in Helsinki (Abschnitt 4). An der Verarbeitung ändert sich nichts: Sie speichert und protokolliert Ihre Sätze weiterhin nicht.
 
